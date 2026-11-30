@@ -1987,3 +1987,103 @@
 .itsdesk-split__panel .itsdesk-btn {
 	justify-self: start;
 }
+
+/* First-run setup (Overview) and the category editor (Widget screen, setup step 3). */
+.itsdesk-setup {
+	margin-top: 16px;
+	border-color: var(--dk-accent);
+	box-shadow: 0 0 0 3px var(--dk-accent-soft);
+}
+
+.itsdesk-setup .itsdesk-card__head {
+	align-items: flex-start;
+}
+
+.itsdesk-setup__count {
+	margin: 0 0 2px;
+	font-size: var(--dk-text-xs);
+	font-weight: 600;
+	letter-spacing: 0.02em;
+	text-transform: uppercase;
+	color: var(--dk-accent);
+}
+
+.itsdesk-setup__dots {
+	display: flex;
+	gap: 6px;
+	margin: 0 0 14px;
+	padding: 0;
+	list-style: none;
+}
+
+.itsdesk-setup__dots li {
+	flex: 1 1 0;
+	height: 4px;
+	border-radius: 999px;
+	background: var(--dk-line);
+}
+
+.itsdesk-setup__dots li.is-on {
+	background: var(--dk-accent);
+}
+
+.itsdesk-setup__error {
+	margin: 0 0 12px;
+	padding: 8px 12px;
+	border-radius: 8px;
+	background: var(--dk-danger-soft);
+	color: var(--dk-danger);
+}
+
+.itsdesk-cats {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+	gap: 16px;
+	margin-top: 8px;
+}
+
+.itsdesk-cats__group {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	min-width: 0;
+}
+
+.itsdesk-cats__group legend {
+	margin-bottom: 8px;
+	font-weight: 600;
+	color: var(--dk-label);
+}
+
+.itsdesk-cats__check {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 4px 0;
+	cursor: pointer;
+}
+
+.itsdesk-cats__row {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+	margin-bottom: 8px;
+}
+
+.itsdesk-cats__row .itsdesk-input {
+	flex: 1 1 auto;
+	min-width: 0;
+}
+
+.itsdesk-setup .itsdesk-card__head h3 {
+	margin: 0;
+	font-size: var(--dk-text-lg);
+	font-weight: 650;
+	letter-spacing: normal;
+	text-transform: none;
+	color: var(--dk-ink);
+}
+
+.itsdesk-setup__dots li {
+	margin: 0;
+}

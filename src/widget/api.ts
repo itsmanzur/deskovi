@@ -97,8 +97,12 @@ export function replyTicket( id: string, body: string ): Promise< Ticket > {
 	);
 }
 
-export function fetchCategories(): Promise< { categories: Category[] } > {
-	return request( 'itsdesk/v1/tickets/categories' );
+export async function fetchCategories(): Promise< { categories: Category[] } > {
+	const res = await request< { categories: Array< Category & { hidden?: boolean } > } >(
+		'itsdesk/v1/tickets/categories'
+	);
+	// Categories the store hid stay valid for old tickets but are not offered to customers.
+	return { categories: ( res.categories || [] ).filter( ( c ) => ! c.hidden ) };
 }
 
 export function fetchOrders(): Promise< {

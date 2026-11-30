@@ -283,12 +283,23 @@ final class TicketController {
 	 * GET categories.
 	 */
 	public function get_categories(): WP_REST_Response {
-		$items = array();
-		foreach ( Categories::all() as $id => $label ) {
+		$items   = array();
+		$offered = Categories::all();
+		foreach ( $offered as $id => $label ) {
 			$items[] = array(
 				'id'    => $id,
 				'label' => $label,
 			);
+		}
+		// Hidden ones come last, flagged, so agent screens can still label and filter older tickets.
+		foreach ( Categories::known() as $id => $label ) {
+			if ( ! isset( $offered[ $id ] ) ) {
+				$items[] = array(
+					'id'     => $id,
+					'label'  => $label,
+					'hidden' => true,
+				);
+			}
 		}
 		return new WP_REST_Response( array( 'categories' => $items ), 200 );
 	}

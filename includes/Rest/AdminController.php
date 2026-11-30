@@ -11,10 +11,12 @@ namespace Itsdesk\Rest;
 defined( 'ABSPATH' ) || exit;
 
 use Itsdesk\Admin\Capabilities;
+use Itsdesk\Admin\Setup;
 use Itsdesk\Diagnostics\ActivityLogger;
 use Itsdesk\Diagnostics\EnvironmentReport;
 use Itsdesk\Privacy\Settings as PrivacySettings;
 use Itsdesk\Tickets\CannedReplies;
+use Itsdesk\Tickets\Categories;
 use Itsdesk\Tickets\NotificationSettings;
 use Itsdesk\Tickets\TicketService;
 use Itsdesk\Widget\Settings as WidgetSettings;
@@ -139,6 +141,33 @@ final class AdminController {
 
 		register_rest_route(
 			self::REST_NAMESPACE,
+			'/setup',
+			array(
+				'methods'             => WP_REST_Server::CREATABLE,
+				'callback'            => array( $this, 'update_setup' ),
+				'permission_callback' => array( $this, 'can_manage' ),
+			)
+		);
+
+		register_rest_route(
+			self::REST_NAMESPACE,
+			'/categories',
+			array(
+				array(
+					'methods'             => WP_REST_Server::READABLE,
+					'callback'            => array( $this, 'get_categories' ),
+					'permission_callback' => array( $this, 'can_manage' ),
+				),
+				array(
+					'methods'             => WP_REST_Server::EDITABLE,
+					'callback'            => array( $this, 'update_categories' ),
+					'permission_callback' => array( $this, 'can_manage' ),
+				),
+			)
+		);
+
+		register_rest_route(
+			self::REST_NAMESPACE,
 			'/diagnostics',
 			array(
 				'methods'             => WP_REST_Server::READABLE,
@@ -177,6 +206,7 @@ final class AdminController {
 				'widget'  => $widget,
 				'privacy' => $privacy,
 				'desk'    => $this->desk_stats(),
+				'setup'   => $this->setup_info(),
 			),
 			200
 		);
@@ -312,7 +342,18 @@ final class AdminController {
 	 * GET /notifications
 	 */
 	public function get_notifications(): WP_REST_Response {
-		return new WP_REST_Response( ( new NotificationSettings() )->get(), 200 );
+		return new WP_REST_Response( $this->notifications_payload( ( new NotificationSettings() )->get() ), 200 );
+	}
+
+	/**
+	 * Toggles plus the extra alert address.
+	 *
+	 * @param array<string, mixed> $settings Toggles.
+	 * @return array<string, mixed>
+	 */
+	private function notifications_payload( array $settings ): array {
+		$settings['team_email'] = NotificationSettings::team_email();
+		return $settings;
 	}
 
 	/**
@@ -322,12 +363,17 @@ final class AdminController {
 	 * @return WP_REST_Response|WP_Error
 	 */
 	public function update_notifications( WP_REST_Request $request ) {
-		$result = ( new NotificationSettings() )->update( $request->get_json_params() ?: array() );
-		if ( is_wp_error( $result ) ) {
-			return $result;
+		$params = $request->get_json_params() ?: array();
+		if ( array_key_exists( 'team_email', $params ) ) {
+			$saved = NotificationSettings::set_team_email( (string) $params['team_email'] );
+			if ( is_wp_error( $saved ) ) {
+				return $saved;
+			}
+			unset( $params['team_email'] );
 		}
+		$result = ( new NotificationSettings() )->update( $params );
 
-		return new WP_REST_Response( $result, 200 );
+		return new WP_REST_Response( $this->notifications_payload( $result ), 200 );
 	}
 
 	/**
@@ -387,6 +433,66 @@ final class AdminController {
 		}
 
 		return new WP_REST_Response( array( 'deleted' => true ), 200 );
+	}
+
+	/**
+	 * What the first-run setup needs on the Overview.
+	 *
+	 * @return array{state: string, agents: int}
+	 */
+	private function setup_info(): array {
+		$state = Setup::state();
+		if ( 'pending' !== $state ) {
+			return array(
+				'state'  => $state,
+				'agents' => 0,
+			);
+		}
+		$agents = get_users(
+			array(
+				'capability' => Capabilities::CAP,
+				'fields'     => 'ID',
+			)
+		);
+		return array(
+			'state'  => $state,
+			'agents' => count( $agents ),
+		);
+	}
+
+	/**
+	 * POST /setup {state: done|dismissed}
+	 *
+	 * @param WP_REST_Request $request Request.
+	 * @return WP_REST_Response|WP_Error
+	 */
+	public function update_setup( WP_REST_Request $request ) {
+		$state = (string) ( $request->get_param( 'state' ) ?? '' );
+		if ( ! Setup::set( $state ) ) {
+			return new WP_Error( 'itsdesk_setup_state', __( 'Unknown setup state.', 'deskovi' ), array( 'status' => 400 ) );
+		}
+		return new WP_REST_Response( array( 'state' => $state ), 200 );
+	}
+
+	/**
+	 * GET /categories
+	 */
+	public function get_categories(): WP_REST_Response {
+		return new WP_REST_Response( Categories::for_admin(), 200 );
+	}
+
+	/**
+	 * POST /categories {disabled: string[], custom: {id?, label}[]}
+	 *
+	 * @param WP_REST_Request $request Request.
+	 * @return WP_REST_Response|WP_Error
+	 */
+	public function update_categories( WP_REST_Request $request ) {
+		$result = Categories::update( $request->get_json_params() ?: array() );
+		if ( is_wp_error( $result ) ) {
+			return $result;
+		}
+		return new WP_REST_Response( Categories::for_admin(), 200 );
 	}
 
 	/**

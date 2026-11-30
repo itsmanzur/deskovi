@@ -27,6 +27,9 @@ $itsdesk_options = array(
 	'itsdesk_tickets_db_version',
 	'itsdesk_caps_granted',
 	'itsdesk_account_rewrite',
+	'itsdesk_setup',
+	'itsdesk_categories',
+	'itsdesk_team_email',
 );
 
 foreach ( $itsdesk_options as $itsdesk_option ) {

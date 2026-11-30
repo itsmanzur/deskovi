@@ -101,6 +101,8 @@ export type TicketOrderResponse = {
 };
 
 export type TicketCategory = {
+	/** Hidden from forms by the store; still used to label and filter older tickets. */
+	hidden?: boolean;
 	id: string;
 	label: string;
 };
@@ -126,6 +128,19 @@ export type NotificationSettings = {
 	agent_new_reply: boolean;
 	customer_reply: boolean;
 	agent_assigned: boolean;
+	/** Extra address (shared inbox) that gets the same alerts as the agents; '' for none. */
+	team_email?: string;
+};
+
+export type CategoryConfig = {
+	builtin: Array< { id: string; label: string; enabled: boolean } >;
+	custom: Array< { id: string; label: string } >;
+	max_custom: number;
+};
+
+export type SetupInfo = {
+	state: 'pending' | 'done' | 'dismissed';
+	agents: number;
 };
 
 export type PrivacySettings = {
@@ -141,6 +156,7 @@ export type OverviewData = {
 	widget: WidgetSettings;
 	privacy: PrivacySettings;
 	desk?: DeskStats;
+	setup?: SetupInfo;
 };
 
 export type DeskStats = {

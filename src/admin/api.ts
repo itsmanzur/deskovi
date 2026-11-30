@@ -3,6 +3,7 @@ import type {
 	ActivityData,
 	Agent,
 	CannedReply,
+	CategoryConfig,
 	DiagnosticsData,
 	NotificationSettings,
 	OrderSnapshot,
@@ -74,6 +75,21 @@ export function saveNotificationSettings(
 		method: 'POST',
 		data,
 	} );
+}
+
+export function saveSetupState( state: 'done' | 'dismissed' ): Promise< { state: string } > {
+	return apiFetch( { path: `${ base }/setup`, method: 'POST', data: { state } } );
+}
+
+export function fetchCategoryConfig(): Promise< CategoryConfig > {
+	return apiFetch( { path: `${ base }/categories` } );
+}
+
+export function saveCategoryConfig( data: {
+	disabled: string[];
+	custom: Array< { id?: string; label: string } >;
+} ): Promise< CategoryConfig > {
+	return apiFetch( { path: `${ base }/categories`, method: 'POST', data } );
 }
 
 export function fetchMacros(): Promise< CannedReply[] > {

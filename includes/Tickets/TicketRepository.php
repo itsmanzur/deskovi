@@ -23,6 +23,16 @@ final class TicketRepository {
 	public const OPTION_KEY = 'itsdesk_tickets';
 
 	/**
+	 * Whether the site has at least one ticket.
+	 */
+	public function has_any(): bool {
+		global $wpdb;
+		$table = Schema::tickets_table();
+		// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared, WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- table name is internal constant, no core caching API applies to custom tables.
+		return null !== $wpdb->get_var( "SELECT id FROM {$table} LIMIT 1" );
+	}
+
+	/**
 	 * @return array<int, array<string, mixed>>
 	 */
 	public function all(): array {

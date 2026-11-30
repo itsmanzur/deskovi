@@ -364,6 +364,12 @@ final class Notifications {
 			}
 		}
 
+		// The shared inbox from setup / Notifications gets the same alerts as the agents.
+		$team = NotificationSettings::team_email();
+		if ( '' !== $team && ! in_array( strtolower( $team ), array_map( 'strtolower', $emails ), true ) ) {
+			$emails[] = $team;
+		}
+
 		return $emails;
 	}
 

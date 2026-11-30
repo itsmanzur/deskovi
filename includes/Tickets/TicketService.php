@@ -881,7 +881,7 @@ final class TicketService {
 			'id'                    => 'tkt_' . wp_generate_uuid4(),
 			'status'                => in_array( $status, array( 'open', 'pending', 'resolved', 'closed' ), true ) ? $status : 'closed',
 			'priority'              => in_array( $priority, array( 'low', 'normal', 'high', 'urgent' ), true ) ? $priority : 'normal',
-			'category'              => isset( Categories::all()[ $category ] ) ? $category : null,
+			'category'              => isset( Categories::known()[ $category ] ) ? $category : null,
 			'subject'               => '' !== $subject ? $subject : __( '(no subject)', 'deskovi' ),
 			'customer_user_id'      => $user ? (int) $user->ID : 0,
 			'customer_email'        => $email,

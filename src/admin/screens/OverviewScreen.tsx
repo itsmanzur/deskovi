@@ -3,6 +3,7 @@ import { __, _n, sprintf } from '@wordpress/i18n';
 import { fetchTickets } from '../api';
 import { Slot } from '../extensions';
 import { MetricCard } from '../components/MetricCard';
+import { SetupCard } from '../components/SetupCard';
 import { IconCart, IconCheck, IconPulse, IconShield, IconTicket, IconWidget } from '../components/Icons';
 import type { DeskStats, OverviewData, Screen, Ticket } from '../types';
 
@@ -89,6 +90,7 @@ export function OverviewScreen( { data, onNavigate, onRefresh }: Props ) {
 	}, [ data ] );
 
 	const waiting = desk ? desk.open + desk.pending : 0;
+	const setupPending = data.setup?.state === 'pending';
 
 	return (
 		<div className="itsdesk-admin__panel-inner">
@@ -106,9 +108,13 @@ export function OverviewScreen( { data, onNavigate, onRefresh }: Props ) {
 				</button>
 			</div>
 
+			{ setupPending && data.setup && (
+				<SetupCard info={ data.setup } widget={ widget } onClose={ onRefresh } />
+			) }
+
 			<Slot name="overview.top" context={ { navigate: onNavigate } } />
 
-			{ ! widget.enabled && (
+			{ ! widget.enabled && ! setupPending && (
 				<div className="itsdesk-callout">
 					<div>
 						<strong>{ __( 'Customers cannot reach you yet', 'deskovi' ) }</strong>

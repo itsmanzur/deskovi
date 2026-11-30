@@ -1,6 +1,7 @@
 import { useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';
 import { saveWidget } from '../api';
+import { CategoriesCard } from '../components/Categories';
 import { Toggle } from '../components/Toggle';
 import type { WidgetSettings } from '../types';
 
@@ -8,9 +9,10 @@ type Props = {
 	initial: WidgetSettings;
 	onSaved: ( settings: WidgetSettings ) => void;
 	onError: ( message: string ) => void;
+	onToast: ( message: string, tone?: 'ok' | 'danger' ) => void;
 };
 
-export function WidgetScreen( { initial, onSaved, onError }: Props ) {
+export function WidgetScreen( { initial, onSaved, onError, onToast }: Props ) {
 	const [ settings, setSettings ] = useState< WidgetSettings >( initial );
 	const [ saving, setSaving ] = useState( false );
 
@@ -199,6 +201,8 @@ export function WidgetScreen( { initial, onSaved, onError }: Props ) {
 						: __( 'Save widget settings', 'deskovi' ) }
 				</button>
 			</div>
+
+			<CategoriesCard onToast={ onToast } />
 		</div>
 	);
 }

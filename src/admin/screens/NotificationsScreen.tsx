@@ -122,6 +122,28 @@ export function NotificationsScreen( { onToast }: Props ) {
 						setSettings( { ...settings, agent_assigned } )
 					}
 				/>
+
+				<div className="itsdesk-field" style={ { marginTop: 14 } }>
+					<label htmlFor="itsdesk-notif-team-email">
+						{ __( 'Also send agent alerts to', 'deskovi' ) }
+					</label>
+					<input
+						id="itsdesk-notif-team-email"
+						type="email"
+						className="itsdesk-input"
+						placeholder="support@example.com"
+						value={ settings.team_email || '' }
+						onChange={ ( e ) =>
+							setSettings( { ...settings, team_email: ( e.target as HTMLInputElement ).value } )
+						}
+					/>
+					<p className="itsdesk-admin__muted">
+						{ __(
+							'Optional. A shared inbox that gets new ticket and reply emails along with the agents. Leave empty for none.',
+							'deskovi'
+						) }
+					</p>
+				</div>
 			</div>
 
 			<div className="itsdesk-admin__actions">

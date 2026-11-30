@@ -1097,7 +1097,7 @@ export function TicketsScreen( { onToast }: Props ) {
 										setCategory( ( e.target as HTMLSelectElement ).value )
 									}
 								>
-									{ categories.map( ( c ) => (
+									{ categories.filter( ( c ) => ! c.hidden ).map( ( c ) => (
 										<option key={ c.id } value={ c.id }>
 											{ c.label }
 										</option>

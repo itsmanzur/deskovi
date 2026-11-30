@@ -144,6 +144,7 @@ export function App() {
 							showToast( __( 'Widget settings saved.', 'deskovi' ) );
 						} }
 						onError={ ( msg ) => showToast( msg, 'danger' ) }
+						onToast={ showToast }
 					/>
 				);
 				break;
