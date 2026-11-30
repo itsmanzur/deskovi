@@ -2,6 +2,7 @@ import { useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';
 import { saveWidget } from '../api';
 import { CategoriesCard } from '../components/Categories';
+import { FormFieldsCard } from '../components/FormFields';
 import { Toggle } from '../components/Toggle';
 import type { WidgetSettings } from '../types';
 
@@ -203,6 +204,7 @@ export function WidgetScreen( { initial, onSaved, onError, onToast }: Props ) {
 			</div>
 
 			<CategoriesCard onToast={ onToast } />
+			<FormFieldsCard onToast={ onToast } />
 		</div>
 	);
 }

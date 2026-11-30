@@ -10,6 +10,7 @@ namespace Itsdesk\Privacy;
 
 defined( 'ABSPATH' ) || exit;
 
+use Itsdesk\Tickets\FormFields;
 use Itsdesk\Tickets\TicketRepository;
 
 /**
@@ -113,6 +114,13 @@ final class PersonalData {
 					'value' => (string) ( $ticket['created_at'] ?? '' ),
 				),
 			);
+
+			foreach ( FormFields::from_storage( $ticket['form_answers'] ?? array() ) as $answer ) {
+				$fields[] = array(
+					'name'  => $answer['label'],
+					'value' => FormFields::display_value( $answer ),
+				);
+			}
 
 			foreach ( (array) ( $ticket['messages'] ?? array() ) as $message ) {
 				if ( ! is_array( $message ) || ! empty( $message['internal'] ) ) {

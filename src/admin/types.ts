@@ -39,6 +39,7 @@ export type Ticket = {
 	subject: string;
 	order_id?: number | null;
 	order_snapshot?: OrderSnapshot | null;
+	form_answers?: FormAnswer[];
 	customer_user_id: number;
 	customer_email: string;
 	customer_name: string;
@@ -136,6 +137,31 @@ export type CategoryConfig = {
 	builtin: Array< { id: string; label: string; enabled: boolean } >;
 	custom: Array< { id: string; label: string } >;
 	max_custom: number;
+};
+
+export type FormFieldType = 'text' | 'select' | 'checkbox';
+
+/** An extra question customers answer on the new ticket form. */
+export type FormField = {
+	id?: string;
+	label: string;
+	type: FormFieldType;
+	options: string[];
+	required: boolean;
+};
+
+export type FormFieldConfig = {
+	fields: FormField[];
+	max_fields: number;
+	max_options: number;
+};
+
+/** A customer's answer, stored on the ticket with the question as it was then. */
+export type FormAnswer = {
+	id: string;
+	label: string;
+	type: string;
+	value: string;
 };
 
 export type SetupInfo = {

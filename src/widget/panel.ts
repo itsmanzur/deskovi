@@ -10,7 +10,7 @@ import {
 	isAuthed,
 	replyTicket,
 } from './api';
-import type { Category, OrderDetail, OrderSummary, Ticket, WidgetConfig } from './types';
+import type { Category, FormField, OrderDetail, OrderSummary, Ticket, WidgetConfig } from './types';
 import { getSlots, slotApi } from './extensions';
 import type { CreateForm } from './extensions';
 import { panelStyles } from './panel-styles';
@@ -21,6 +21,9 @@ type PanelState = {
 	view: View;
 	tickets: Ticket[];
 	categories: Category[];
+	/** The store's extra questions on the new ticket form, and the customer's answers by field id. */
+	fields: FormField[];
+	answers: Record< string, string >;
 	orders: OrderSummary[];
 	orderDetail: OrderDetail | null;
 	selected: Ticket | null;
@@ -120,6 +123,8 @@ export function mountPanel(
 		view: isAuthed( cfg ) ? 'list' : 'welcome',
 		tickets: [],
 		categories: [],
+		fields: [],
+		answers: {},
 		orders: [],
 		orderDetail: null,
 		selected: null,
@@ -248,13 +253,20 @@ export function mountPanel(
 			state.selected = null;
 		} );
 
+	/** Categories and extra questions for a fresh form; earlier answers are cleared. */
+	const useFormOptions = ( opts: { categories: Category[]; fields: FormField[] } ) => {
+		state.categories = opts.categories || [];
+		state.fields = opts.fields || [];
+		state.answers = {};
+	};
+
 	const openCreate = () =>
 		withBusy( async () => {
 			const [ cats, orders ] = await Promise.all( [
 				fetchCategories(),
 				fetchOrders(),
 			] );
-			state.categories = cats.categories || [];
+			useFormOptions( cats );
 			state.orders = orders.orders || [];
 			if ( state.categories[ 0 ] ) {
 				state.category = state.categories[ 0 ].id;
@@ -276,7 +288,7 @@ export function mountPanel(
 				fetchOrders(),
 			] );
 			state.tickets = list.tickets || [];
-			state.categories = cats.categories || [];
+			useFormOptions( cats );
 			state.orders = orders.orders || [];
 			let order = state.orders.find( ( o ) => o.id === orderId ) || null;
 			if ( ! order ) {
@@ -318,9 +330,12 @@ export function mountPanel(
 				fetchCategories(),
 				fetchOrders(),
 			] );
-			state.categories = cats.categories || [];
+			useFormOptions( cats );
 			state.orders = orders.orders || [];
-			state.category = kind;
+			// The store may have turned the return or cancel category off.
+			state.category = state.categories.some( ( c ) => c.id === kind )
+				? kind
+				: state.categories[ 0 ]?.id || 'other';
 			state.orderId = String( order.id );
 			state.subject =
 				kind === 'cancel'
@@ -347,15 +362,31 @@ export function mountPanel(
 				state.error = t( cfg, 'error' );
 				return;
 			}
+			const missing = state.fields.find(
+				( f ) => f.required && ! ( state.answers[ f.id ] || '' ).trim()
+			);
+			if ( missing ) {
+				state.error = ( t( cfg, 'answerRequired' ) || '%s' ).replace( '%s', missing.label );
+				return;
+			}
+			const fields: Record< string, string > = {};
+			state.fields.forEach( ( f ) => {
+				const value = ( state.answers[ f.id ] || '' ).trim();
+				if ( value ) {
+					fields[ f.id ] = value;
+				}
+			} );
 			const payload: {
 				subject: string;
 				body: string;
 				category: string;
 				order_id?: number;
+				fields?: Record< string, string >;
 			} = {
 				subject: state.subject.trim(),
 				body: state.body.trim(),
 				category: state.category,
+				fields,
 			};
 			if ( state.orderId ) {
 				payload.order_id = parseInt( state.orderId, 10 );
@@ -627,6 +658,60 @@ export function mountPanel(
 		`;
 	}
 
+	/** One of the store's extra questions. Answers live in state.answers, keyed by field id. */
+	function renderFormField( field: FormField ): string {
+		const value = state.answers[ field.id ] || '';
+		const attr = `data-answer="${ esc( field.id ) }"${ field.required ? ' required aria-required="true"' : '' }`;
+		if ( field.type === 'checkbox' ) {
+			return `
+				<div class="dk-field">
+					<label class="dk-check">
+						<input type="checkbox" ${ attr } ${ value ? 'checked' : '' } />
+						<span>${ esc( field.label ) }</span>
+					</label>
+				</div>`;
+		}
+		const req = field.required
+			? ` <span class="dk-req">(${ esc( t( cfg, 'required' ) || 'required' ) })</span>`
+			: '';
+		if ( field.type === 'select' ) {
+			const opts =
+				`<option value="">${ esc( t( cfg, 'choose' ) || '' ) }</option>` +
+				field.options
+					.map(
+						( o ) =>
+							`<option value="${ esc( o ) }" ${ o === value ? 'selected' : '' }>${ esc( o ) }</option>`
+					)
+					.join( '' );
+			return `
+				<div class="dk-field">
+					<label>${ esc( field.label ) }${ req }</label>
+					<select ${ attr }>${ opts }</select>
+				</div>`;
+		}
+		return `
+			<div class="dk-field">
+				<label>${ esc( field.label ) }${ req }</label>
+				<input type="text" maxlength="500" ${ attr } value="${ esc( value ) }" />
+			</div>`;
+	}
+
+	/** The customer's own answers at the top of a ticket. */
+	function renderAnswers( ticket: Ticket ): string {
+		const answers = ticket.form_answers || [];
+		if ( ! answers.length ) {
+			return '';
+		}
+		return `<dl class="dk-answers">${ answers
+			.map(
+				( a ) =>
+					`<div><dt>${ esc( a.label ) }:</dt><dd>${ esc(
+						a.type === 'checkbox' ? t( cfg, 'yes' ) || '✓' : a.value
+					) }</dd></div>`
+			)
+			.join( '' ) }</dl>`;
+	}
+
 	function renderCreate(): string {
 		const catOpts = state.categories
 			.map(
@@ -666,6 +751,7 @@ export function mountPanel(
 					<label>${ esc( t( cfg, 'order' ) ) }</label>
 					<select data-field="orderId">${ orderOpts }</select>
 				</div>
+				${ state.fields.map( renderFormField ).join( '' ) }
 				<div class="dk-field">
 					<label>${ esc( t( cfg, 'message' ) ) }</label>
 					<textarea data-field="body">${ esc( state.body ) }</textarea>
@@ -715,6 +801,7 @@ export function mountPanel(
 				<p class="dk-muted">${ esc( ticket.status ) }${
 					ticket.order_id ? ` · Order #${ ticket.order_id }` : ''
 				}</p>
+				${ renderAnswers( ticket ) }
 				${ bubbles || `<p class="dk-muted">${ esc( t( cfg, 'loading' ) ) }</p>` }
 			</div>
 			<div class="dk-foot">
@@ -865,6 +952,17 @@ export function mountPanel(
 		}
 	} );
 
+	/** Store an answer to one of the extra questions; false when the control is not one. */
+	const readAnswer = ( target: Element ): boolean => {
+		const id = target.getAttribute( 'data-answer' );
+		if ( ! id ) {
+			return false;
+		}
+		const input = target as HTMLInputElement;
+		state.answers[ id ] = input.type === 'checkbox' ? ( input.checked ? '1' : '' ) : input.value;
+		return true;
+	};
+
 	panel.addEventListener( 'input', ( ev ) => {
 		const target = ev.target as
 			| HTMLInputElement
@@ -872,6 +970,9 @@ export function mountPanel(
 			| HTMLSelectElement
 			| null;
 		if ( ! target ) {
+			return;
+		}
+		if ( readAnswer( target ) ) {
 			return;
 		}
 		const field = target.getAttribute( 'data-field' );
@@ -897,7 +998,7 @@ export function mountPanel(
 
 	panel.addEventListener( 'change', ( ev ) => {
 		const target = ev.target as HTMLSelectElement | null;
-		if ( ! target ) {
+		if ( ! target || readAnswer( target ) ) {
 			return;
 		}
 		const field = target.getAttribute( 'data-field' );

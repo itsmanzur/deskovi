@@ -84,7 +84,7 @@ final class Notifications {
 			$subject_line,
 			(string) ( $ticket['customer_name'] ?? '' ),
 			(string) ( $ticket['customer_email'] ?? '' ),
-			$this->excerpt( $first_body ),
+			$this->excerpt( $first_body ) . $this->answers_text( $ticket ),
 			admin_url( 'admin.php?page=' . AdminMenu::PAGE_SLUG )
 		);
 
@@ -408,6 +408,19 @@ final class Notifications {
 			),
 			'OK'
 		);
+	}
+
+	/**
+	 * The customer's answers to the form's extra questions, as lines for an email.
+	 *
+	 * @param array<string, mixed> $ticket Ticket.
+	 */
+	private function answers_text( array $ticket ): string {
+		$lines = array();
+		foreach ( FormFields::from_storage( $ticket['form_answers'] ?? array() ) as $answer ) {
+			$lines[] = $answer['label'] . ': ' . $this->excerpt( FormFields::display_value( $answer ) );
+		}
+		return array() === $lines ? '' : "\n\n" . implode( "\n", $lines );
 	}
 
 	/**

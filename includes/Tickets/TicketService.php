@@ -269,6 +269,12 @@ final class TicketService {
 			);
 		}
 
+		// Agents and add-ons (email, API) may open a ticket without the customer's answers.
+		$answers = FormFields::answers( isset( $input['fields'] ) && is_array( $input['fields'] ) ? $input['fields'] : array(), ! $is_admin );
+		if ( is_wp_error( $answers ) ) {
+			return $answers;
+		}
+
 		$user_id = isset( $input['customer_user_id'] ) ? (int) $input['customer_user_id'] : 0;
 		$email   = isset( $input['customer_email'] ) ? sanitize_email( (string) $input['customer_email'] ) : '';
 		$name    = isset( $input['customer_name'] ) ? mb_substr( sanitize_text_field( (string) $input['customer_name'] ), 0, 190 ) : '';
@@ -338,6 +344,7 @@ final class TicketService {
 			'order_id'               => $order_id > 0 ? $order_id : null,
 			'guest_order_id'         => $guest_order_id,
 			'order_snapshot'         => $order_snapshot,
+			'form_answers'           => $answers,
 			'customer_user_id'       => $user_id,
 			'customer_email'         => $email,
 			'customer_name'          => $name,
@@ -588,6 +595,10 @@ final class TicketService {
 		if ( empty( $target['assigned_agent_id'] ) && ! empty( $source['assigned_agent_id'] ) ) {
 			$target['assigned_agent_id'] = (int) $source['assigned_agent_id'];
 		}
+		$target['form_answers'] = FormFields::merge(
+			FormFields::from_storage( $target['form_answers'] ?? array() ),
+			FormFields::from_storage( $source['form_answers'] ?? array() )
+		);
 		if ( in_array( $previous, array( 'resolved', 'closed' ), true ) && in_array( (string) ( $source['status'] ?? '' ), array( 'open', 'pending' ), true ) ) {
 			$target['status'] = 'open';
 		}

@@ -2087,3 +2087,66 @@
 .itsdesk-setup__dots li {
 	margin: 0;
 }
+
+.itsdesk-ff {
+	list-style: none;
+	margin: 12px 0 0;
+	padding: 0;
+	display: grid;
+	gap: 10px;
+}
+
+.itsdesk-ff__item {
+	margin: 0;
+	padding: 12px;
+	border: 1px solid var(--dk-line);
+	border-radius: 10px;
+}
+
+.itsdesk-ff__row {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(140px, 180px);
+	gap: 10px;
+}
+
+.itsdesk-ff__item .itsdesk-field {
+	margin-bottom: 8px;
+}
+
+.itsdesk-ff__actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 4px;
+}
+
+@media (max-width: 600px) {
+	.itsdesk-ff__row {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+.itsdesk-answers {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
+	gap: 8px 16px;
+	margin: 0 0 12px;
+	padding: 10px 12px;
+	border: 1px solid var(--dk-line);
+	border-radius: 10px;
+	background: var(--dk-surface);
+}
+
+.itsdesk-answers div {
+	min-width: 0;
+}
+
+.itsdesk-answers dt {
+	font-size: var(--dk-text-xs, 12px);
+	color: var(--dk-label);
+}
+
+.itsdesk-answers dd {
+	margin: 2px 0 0;
+	overflow-wrap: anywhere;
+}

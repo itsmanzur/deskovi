@@ -29,6 +29,7 @@ $itsdesk_options = array(
 	'itsdesk_account_rewrite',
 	'itsdesk_setup',
 	'itsdesk_categories',
+	'itsdesk_form_fields',
 	'itsdesk_team_email',
 );
 

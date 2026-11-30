@@ -29,6 +29,7 @@ import {
 	updateTicketPriority,
 	updateTicketStatus,
 } from '../api';
+import { FormAnswers } from '../components/FormFields';
 import { IconFileGeneric, IconPaperclip } from '../components/Icons';
 import { SkeletonPanel } from '../components/Skeleton';
 import {
@@ -1513,6 +1514,8 @@ export function TicketsScreen( { onToast }: Props ) {
 									</div>
 								) }
 							</div>
+
+							<FormAnswers answers={ selected.form_answers } />
 
 							{ detailContext && (
 								<Slot name="ticket.detail.meta" context={ detailContext } />

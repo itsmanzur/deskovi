@@ -1,4 +1,4 @@
-import type { Category, OrderDetail, OrderSummary, Ticket, WidgetConfig } from './types';
+import type { Category, FormField, OrderDetail, OrderSummary, Ticket, WidgetConfig } from './types';
 
 function cfg(): WidgetConfig {
 	const c = window.itsdeskWidget;
@@ -80,6 +80,7 @@ export function createTicket( data: {
 	body: string;
 	category: string;
 	order_id?: number;
+	fields?: Record< string, string >;
 } ): Promise< Ticket > {
 	return request( 'itsdesk/v1/customer/tickets', {
 		method: 'POST',
@@ -97,12 +98,17 @@ export function replyTicket( id: string, body: string ): Promise< Ticket > {
 	);
 }
 
-export async function fetchCategories(): Promise< { categories: Category[] } > {
-	const res = await request< { categories: Array< Category & { hidden?: boolean } > } >(
-		'itsdesk/v1/tickets/categories'
-	);
+/** What the new ticket form offers: the categories and the store's extra questions. */
+export async function fetchCategories(): Promise< { categories: Category[]; fields: FormField[] } > {
+	const res = await request< {
+		categories: Array< Category & { hidden?: boolean } >;
+		fields?: FormField[];
+	} >( 'itsdesk/v1/tickets/categories' );
 	// Categories the store hid stay valid for old tickets but are not offered to customers.
-	return { categories: ( res.categories || [] ).filter( ( c ) => ! c.hidden ) };
+	return {
+		categories: ( res.categories || [] ).filter( ( c ) => ! c.hidden ),
+		fields: Array.isArray( res.fields ) ? res.fields : [],
+	};
 }
 
 export function fetchOrders(): Promise< {

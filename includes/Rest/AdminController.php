@@ -17,6 +17,7 @@ use Itsdesk\Diagnostics\EnvironmentReport;
 use Itsdesk\Privacy\Settings as PrivacySettings;
 use Itsdesk\Tickets\CannedReplies;
 use Itsdesk\Tickets\Categories;
+use Itsdesk\Tickets\FormFields;
 use Itsdesk\Tickets\NotificationSettings;
 use Itsdesk\Tickets\TicketService;
 use Itsdesk\Widget\Settings as WidgetSettings;
@@ -161,6 +162,23 @@ final class AdminController {
 				array(
 					'methods'             => WP_REST_Server::EDITABLE,
 					'callback'            => array( $this, 'update_categories' ),
+					'permission_callback' => array( $this, 'can_manage' ),
+				),
+			)
+		);
+
+		register_rest_route(
+			self::REST_NAMESPACE,
+			'/form-fields',
+			array(
+				array(
+					'methods'             => WP_REST_Server::READABLE,
+					'callback'            => array( $this, 'get_form_fields' ),
+					'permission_callback' => array( $this, 'can_manage' ),
+				),
+				array(
+					'methods'             => WP_REST_Server::EDITABLE,
+					'callback'            => array( $this, 'update_form_fields' ),
 					'permission_callback' => array( $this, 'can_manage' ),
 				),
 			)
@@ -493,6 +511,42 @@ final class AdminController {
 			return $result;
 		}
 		return new WP_REST_Response( Categories::for_admin(), 200 );
+	}
+
+	/**
+	 * GET /form-fields
+	 */
+	public function get_form_fields(): WP_REST_Response {
+		return new WP_REST_Response( $this->form_fields_payload(), 200 );
+	}
+
+	/**
+	 * POST /form-fields {fields: {id?, label, type, options, required}[]}
+	 *
+	 * @param WP_REST_Request $request Request.
+	 * @return WP_REST_Response|WP_Error
+	 */
+	public function update_form_fields( WP_REST_Request $request ) {
+		$params = $request->get_json_params() ?: array();
+		$fields = FormFields::normalize( isset( $params['fields'] ) && is_array( $params['fields'] ) ? $params['fields'] : array() );
+		if ( is_wp_error( $fields ) ) {
+			return $fields;
+		}
+		FormFields::save( $fields );
+		return new WP_REST_Response( $this->form_fields_payload(), 200 );
+	}
+
+	/**
+	 * The editor's data: the saved fields and the limits.
+	 *
+	 * @return array<string, mixed>
+	 */
+	private function form_fields_payload(): array {
+		return array(
+			'fields'      => FormFields::saved(),
+			'max_fields'  => FormFields::MAX_FIELDS,
+			'max_options' => FormFields::MAX_OPTIONS,
+		);
 	}
 
 	/**

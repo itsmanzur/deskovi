@@ -14,6 +14,7 @@ use Itsdesk\Admin\Capabilities;
 use Itsdesk\Auth\GuestSession;
 use Itsdesk\Tickets\AttachmentService;
 use Itsdesk\Tickets\Categories;
+use Itsdesk\Tickets\FormFields;
 use Itsdesk\Tickets\TicketService;
 use WP_Error;
 use WP_REST_Request;
@@ -301,7 +302,14 @@ final class TicketController {
 				);
 			}
 		}
-		return new WP_REST_Response( array( 'categories' => $items ), 200 );
+		return new WP_REST_Response(
+			array(
+				'categories' => $items,
+				// The extra questions of the new ticket form.
+				'fields'     => FormFields::get(),
+			),
+			200
+		);
 	}
 
 	/**

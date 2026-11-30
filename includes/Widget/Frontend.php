@@ -168,6 +168,11 @@ final class Frontend {
 				/* translators: %s: order number */
 				'helpWithOrder'   => __( 'Help with order #%s', 'deskovi' ),
 				'orderTickets'    => __( 'Earlier tickets about this order', 'deskovi' ),
+				'required'        => __( 'required', 'deskovi' ),
+				'choose'          => __( 'Choose…', 'deskovi' ),
+				'yes'             => __( 'Yes', 'deskovi' ),
+				/* translators: %s: question on the ticket form */
+				'answerRequired'  => __( 'Please answer "%s".', 'deskovi' ),
 			),
 		);
 

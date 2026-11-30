@@ -5,6 +5,8 @@ import type {
 	CannedReply,
 	CategoryConfig,
 	DiagnosticsData,
+	FormField,
+	FormFieldConfig,
 	NotificationSettings,
 	OrderSnapshot,
 	OverviewData,
@@ -90,6 +92,14 @@ export function saveCategoryConfig( data: {
 	custom: Array< { id?: string; label: string } >;
 } ): Promise< CategoryConfig > {
 	return apiFetch( { path: `${ base }/categories`, method: 'POST', data } );
+}
+
+export function fetchFormFields(): Promise< FormFieldConfig > {
+	return apiFetch( { path: `${ base }/form-fields` } );
+}
+
+export function saveFormFields( fields: FormField[] ): Promise< FormFieldConfig > {
+	return apiFetch( { path: `${ base }/form-fields`, method: 'POST', data: { fields } } );
 }
 
 export function fetchMacros(): Promise< CannedReply[] > {

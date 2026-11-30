@@ -471,6 +471,12 @@ final class TicketRepository {
 			'updated_at'            => (string) ( $ticket['updated_at'] ?? gmdate( 'c' ) ),
 		);
 
+		// Only written when the caller passes the key, so add-ons saving a partial ticket never clear it.
+		if ( array_key_exists( 'form_answers', $ticket ) ) {
+			$answers              = FormFields::from_storage( $ticket['form_answers'] );
+			$data['form_answers'] = array() !== $answers ? wp_json_encode( $answers ) : null;
+		}
+
 		$exists = (bool) $wpdb->get_var( // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- custom plugin table, no core caching API applies.
 			$wpdb->prepare( "SELECT COUNT(*) FROM {$tickets_table} WHERE id = %s", $id ) // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared
 		);
@@ -569,6 +575,7 @@ final class TicketRepository {
 				'order_id'               => null !== $row['order_id'] ? (int) $row['order_id'] : null,
 				'guest_order_id'         => null !== $row['guest_order_id'] ? (int) $row['guest_order_id'] : null,
 				'order_snapshot'         => ! empty( $row['order_snapshot'] ) ? json_decode( (string) $row['order_snapshot'], true ) : null,
+				'form_answers'           => ! empty( $row['form_answers'] ) ? FormFields::from_storage( json_decode( (string) $row['form_answers'], true ) ) : array(),
 				'customer_user_id'       => null !== $row['customer_user_id'] ? (int) $row['customer_user_id'] : null,
 				'customer_email'         => $row['customer_email'] ?? '',
 				'customer_name'          => $row['customer_name'] ?? '',

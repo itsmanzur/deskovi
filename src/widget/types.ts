@@ -38,6 +38,7 @@ export type Ticket = {
 	subject: string;
 	order_id?: number | null;
 	unread?: boolean;
+	form_answers?: FormAnswer[];
 	created_at: string;
 	updated_at: string;
 	messages: TicketMessage[];
@@ -62,6 +63,23 @@ export type OrderDetail = OrderSummary & {
 };
 
 export type Category = { id: string; label: string };
+
+/** An extra question on the new ticket form. */
+export type FormField = {
+	id: string;
+	label: string;
+	type: 'text' | 'select' | 'checkbox' | string;
+	options: string[];
+	required: boolean;
+};
+
+/** A customer's answer, copied onto the ticket with the question as it was then. */
+export type FormAnswer = {
+	id: string;
+	label: string;
+	type: string;
+	value: string;
+};
 
 declare global {
 	interface Window {

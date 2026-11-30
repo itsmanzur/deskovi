@@ -16,7 +16,7 @@ defined( 'ABSPATH' ) || exit;
 final class Schema {
 
 	public const DB_VERSION_OPTION = 'itsdesk_tickets_db_version';
-	public const DB_VERSION        = '1.4.0';
+	public const DB_VERSION        = '1.6.0';
 
 	/**
 	 * Create tables if missing, or upgrade if the schema version changed.
@@ -51,6 +51,7 @@ final class Schema {
 			order_id BIGINT UNSIGNED DEFAULT NULL,
 			guest_order_id BIGINT UNSIGNED DEFAULT NULL,
 			order_snapshot LONGTEXT DEFAULT NULL,
+			form_answers LONGTEXT DEFAULT NULL,
 			customer_user_id BIGINT UNSIGNED DEFAULT NULL,
 			customer_email VARCHAR(190) DEFAULT '',
 			customer_name VARCHAR(190) DEFAULT '',
