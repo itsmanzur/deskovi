@@ -205,9 +205,9 @@ td.us{background:var(--mint-soft)}
     <h2>What the research says</h2>
     <p class="muted">Read from each vendor's own pricing, feature and WordPress.org pages on 16 Nov 2026. "Not found" means the page did not say it, not that the product lacks it.</p>
     <ul class="take">
-      <li><b>Customers expect an AI answer before a ticket.</b> SupportCandy gives an AI chatbot in its free plugin; JS Help Desk, Support Genix, ThriveDesk and Gorgias sell one. Deskovi has agent-side AI and a self-service panel, but nothing that answers the customer. This is the largest gap. → Pro 1.2</li>
-      <li><b>Order actions are where Deskovi leads.</b> Every WordPress helpdesk checked shows order details; none of their pages mention refunding, cancelling or editing an order from the ticket. Deskovi does all of it. Returns and tracking extend that lead. → Pro 1.3</li>
-      <li><b>Other free plugins give more reach.</b> Fluent Support ships a customer portal, REST API and importer free; SupportCandy ships 15 custom field types free. Deskovi Free has no My Account page or order "Get help" button yet. → Free 1.6</li>
+      <li><b>Customers expect an AI answer before a ticket.</b> SupportCandy gives an AI chatbot in its free plugin; JS Help Desk, Support Genix, ThriveDesk and Gorgias sell one. Deskovi has agent-side AI and a self-service panel, but nothing that answers the customer. This is the largest gap. → Release 1 (Pro 1.1)</li>
+      <li><b>Order actions are where Deskovi leads.</b> Every WordPress helpdesk checked shows order details; none of their pages mention refunding, cancelling or editing an order from the ticket. Deskovi does all of it. Returns and tracking extend that lead. → Release 2 (Pro 2.0)</li>
+      <li><b>Other free plugins give more reach.</b> Fluent Support ships a customer portal, REST API and importer free; SupportCandy ships 15 custom field types free. Deskovi Free has no My Account page or order "Get help" button yet. → Release 1 (Free 1.6)</li>
       <li><b>Fluent Support ships every 4 to 8 weeks.</b> Six feature releases between April and November 2026 (agent groups, MCP server, multi-provider AI, advanced reports, remote portal, scheduled replies). A steady cadence matters as much as any one feature.</li>
       <li><b>Lifetime and first-year deals are normal here.</b> SupportCandy and Support Genix sell lifetime licenses; Fluent Support and Heroic Inbox discount the first year by 40 to 50%. Deskovi is annual only.</li>
       <li><b>Price position is fine.</b> $79 for one site matches SupportCandy and undercuts Fluent Support ($129), JS Help Desk ($99) and Heroic Inbox ($199). No reason to cut price; the work is features and proof.</li>
@@ -297,8 +297,8 @@ td.us{background:var(--mint-soft)}
 'use strict';
 /* ------------------------------------------------------------------ data */
 var RELEASES = [
- {id:'launch', free:'Free 1.5.0', pro:'Pro 1.0.0', name:'Launch', when:'Nov to Dec 2026',
-  goal:'Both plugins are built and pass their checks. What is left is publishing, Freemius settings and proving the features against real accounts.',
+ {id:'rel1', free:'Free 1.6', pro:'Pro 1.1', name:'Release 1: launch, reach and answers', when:'Dec 2026 to May 2027',
+  goal:'Free 1.5.0 is live on WordPress.org and Pro 1.0.0 on Freemius. Finish the launch tasks and prove what is built (L), then ship one release that lets customers start a ticket from where they already are (A) and answers them before a ticket exists with a knowledge base and AI answers (B).',
   items:[
    ['L1','free','must','S','Publish Deskovi 1.5.0 on WordPress.org','Merge the dev branch to main, tag 1.5.0, push to SVN trunk and tags. Pro 1.0.0 requires 1.5.0, so this goes first.','Release order: Pro refuses to run on an older Deskovi.'],
    ['L2','pro','must','S','Set the Freemius plan rules','Turn on "block features after expiry", set the refund period to 14 days and switch on the prorated upgrade discount.','The sales page promises these three things.'],
@@ -307,11 +307,7 @@ var RELEASES = [
    ['L5','free','must','S','Give the Pro "Learn more" link a real address','Set the sales page as the default of the itsdesk_pro_url filter.','Free-only users currently see Pro teasers with no link.'],
    ['L6','biz','must','M','Publish the sales site with terms, refund and privacy pages','Use the deskovi-demo plugin for the landing page. Confirm the "14-day money-back" wording matches Freemius.','Freemius is the merchant of record; the legal pages must exist before checkout goes live.'],
    ['L7','biz','should','S','Run the WordPress.org Plugin Check tool on both builds','So far only PHPCS with the same rule families has been run.','wp.org reviewers use Plugin Check.'],
-   ['L8','biz','should','S','Watch activation errors for the first two weeks','Check the Freemius dashboard and the "Recent errors" list on a test site daily.','First real installs find what tests cannot.']
-  ]},
- {id:'r16', free:'Free 1.6', pro:'Pro 1.1', name:'Reach', when:'Jan to Feb 2027',
-  goal:'Let customers start a ticket from the places they already visit, and close the quick gaps against Fluent Support and SupportCandy.',
-  items:[
+   ['L8','biz','should','S','Watch activation errors for the first two weeks','Check the Freemius dashboard and the "Recent errors" list on a test site daily.','First real installs find what tests cannot.'],
    ['A1','free','must','M','Support tab in WooCommerce My Account','List, open and reply to tickets from My Account, not only from the chat widget.','Fluent Support, JS Help Desk and Support Genix ship a customer portal in their free plugins.'],
    ['A2','free','must','S','"Get help" button on every order','On the My Account order list and the order page. Opens a ticket already linked to that order.','Awesome Support and SupportCandy let the customer pick an order; it also makes every ticket order-aware.'],
    ['A3','free','should','S','Shortcode and block for the ticket form and "my tickets"','So a store can build a Support page in its own theme.','Fluent Support offers both a shortcode and a block.'],
@@ -322,11 +318,7 @@ var RELEASES = [
    ['A8','pro','should','M','Tickets from forms and an incoming webhook','Contact Form 7, WPForms, Fluent Forms and Gravity Forms submissions become tickets; a signed URL does the same for anything else.','Fluent Support Pro has an incoming webhook and form integrations.'],
    ['A9','pro','should','S','Google Gemini as an AI provider, and a guide for local models','Add Gemini beside OpenAI and Anthropic. Document running a local model through the OpenAI-compatible address that already exists.','Fluent Support and SupportCandy support Gemini; JS Help Desk advertises local models.'],
    ['A10','pro','should','S','Richer customer card','Lifetime value, subscriptions and last orders beside the ticket. Verify the WooCommerce Subscriptions card on a real store.','Heroic Inbox sells exactly this at its $749 tier.'],
-   ['A11','biz','could','S','Test a first-year discount or a lifetime tier','Decide with numbers: run one offer for a month and compare.','SupportCandy and Support Genix sell lifetime; Fluent Support and Heroic Inbox discount year one.']
-  ]},
- {id:'r17', free:'Free 1.7', pro:'Pro 1.2', name:'Answers', when:'Mar to May 2027',
-  goal:'Answer the customer before a ticket exists. A small knowledge base in Free, and an AI that answers from it in Pro, with a person one click away.',
-  items:[
+   ['A11','biz','could','S','Test a first-year discount or a lifetime tier','Decide with numbers: run one offer for a month and compare.','SupportCandy and Support Genix sell lifetime; Fluent Support and Heroic Inbox discount year one.'],
    ['B1','free','must','L','Help articles: a simple knowledge base','An article type with categories, a public help page and a search block.','JS Help Desk and ThriveDesk have one; SupportCandy and Fluent Support connect to one. Today Deskovi can only suggest ordinary site pages.'],
    ['B2','free','must','M','Article search inside the widget','Show matching articles while the customer types, before the form is sent.','ThriveDesk does this in its widget; it is the base the AI answers build on.'],
    ['B3','pro','must','L','AI answers in the widget','Answers from your help articles and the customer\'s own order, shows its sources, and hands over to a person in one click. Your own key, personal data masked, daily limit, off by default.','SupportCandy gives a chatbot free; JS Help Desk, Support Genix, ThriveDesk and Gorgias sell one. This is the largest gap.'],
@@ -336,8 +328,8 @@ var RELEASES = [
    ['B7','pro','could','M','Draft a help article from a resolved ticket','The AI writes a draft; an agent edits and publishes it.','Support Genix lists an AI docs writer.'],
    ['B8','pro','could','M','Use an existing knowledge base plugin instead','Read articles from BetterDocs or Heroic KB when a store already has one.','SupportCandy integrates BetterDocs rather than building its own.']
   ]},
- {id:'r18', free:'Free 1.8', pro:'Pro 1.3', name:'Order problems', when:'Jun to Aug 2027',
-  goal:'Go deeper where no WordPress rival goes: returns, exchanges, tracking and subscriptions handled from the ticket.',
+ {id:'rel2', free:'Free 2.0', pro:'Pro 2.0', name:'Release 2: orders, teams and channels', when:'Jun 2027 to 2028, first half',
+  goal:'Go deeper where no WordPress rival goes, with returns, tracking and subscriptions handled from the ticket (C). Fit larger teams and agencies with several stores (D). Reach customers on chat and messaging through the store\'s own accounts (E).',
   items:[
    ['C1','free','must','M','Guided "problem with my order" form','Pick the order, pick the items, pick the problem (not arrived, damaged, wrong item, want to return), add photos.','Structured intake is what makes returns and reports possible.'],
    ['C2','pro','must','L','Return and exchange requests','The customer asks, an agent approves, and one step issues the refund, replacement order or coupon. Customer emails for each stage.','Gorgias markets automated returns; no WordPress helpdesk page mentions it.'],
@@ -346,11 +338,7 @@ var RELEASES = [
    ['C5','pro','should','M','Subscription actions from a ticket','Pause, cancel or change the next payment date for WooCommerce Subscriptions.','Heroic Inbox shows subscriptions but its page lists no actions.'],
    ['C6','pro','should','M','Return reasons and problem products report','Which products and reasons cause the most tickets and refunds.','Deskovi already counts tickets per product; reasons make it actionable.'],
    ['C7','pro','could','M','Proactive delay notice','A rule: when an order has been processing for N days, email the customer or open a ticket.','Gorgias and others push proactive order updates.'],
-   ['C8','pro','could','M','Money in reports','Refunds avoided by a coupon or replacement, and orders placed after a support conversation.','Gorgias sells revenue attribution as a headline feature.']
-  ]},
- {id:'r19', free:'Free 1.9', pro:'Pro 1.4', name:'Teams and many stores', when:'Sep to Nov 2027',
-  goal:'Make Deskovi fit larger teams and agencies that run several stores, the buyers of the Business and Agency plans.',
-  items:[
+   ['C8','pro','could','M','Money in reports','Refunds avoided by a coupon or replacement, and orders placed after a support conversation.','Gorgias sells revenue attribution as a headline feature.'],
    ['D1','pro','must','M','Departments with their own routing and hours','Agent groups, rules that route to a group, working hours per group.','Fluent Support added agent groups in 2.1.0; SupportCandy sells them as an add-on.'],
    ['D2','pro','should','L','One inbox for several stores','Connect other stores to a main Deskovi with signed keys; tickets and order actions show which store they belong to.','Fluent Support 2.4.5 added a remote portal; the Agency plan covers 25 sites.'],
    ['D3','pro','should','M','MCP server','Let AI tools such as Claude or ChatGPT read tickets and draft replies through scoped keys.','Fluent Support shipped one in 2.3.0 (Jul 2026).'],
@@ -358,11 +346,7 @@ var RELEASES = [
    ['D5','free','should','S','Agents open a ticket for a customer','For phone calls and in-person requests, with the customer notified or not.','Fluent Support added agent-initiated tickets in 2.1.0.'],
    ['D6','both','should','M','Speed at 250,000 tickets','Faster deep pagination and an archive for old tickets.','The last scale test (100,000 tickets) showed deep pages taking 1 to 2 seconds.'],
    ['D7','pro','could','M','Escalation rules and recurring tickets','Escalate after a missed target; create a ticket on a schedule.','JS Help Desk includes both in its automation pack.'],
-   ['D8','pro','could','M','AI quality check for managers','Review a sample of replies for tone, policy and accuracy.','Fluent Support 2.4 added an AI ticket audit.']
-  ]},
- {id:'r20', free:'Free 2.0', pro:'Pro 2.0', name:'More channels', when:'2028, first half',
-  goal:'Reach customers on chat and messaging without giving up local-first: every channel uses the store\'s own account.',
-  items:[
+   ['D8','pro','could','M','AI quality check for managers','Review a sample of replies for tone, policy and accuracy.','Fluent Support 2.4 added an AI ticket audit.'],
    ['E1','pro','should','L','Live chat in the widget','Real-time when an agent is online; becomes a ticket when nobody is.','JS Help Desk and ThriveDesk have live chat; Heroic Inbox says it does not.'],
    ['E2','pro','should','L','WhatsApp through your own Meta account','Messages become tickets and replies go back, with no relay server.','Support Genix and Fluent Support connect WhatsApp.'],
    ['E3','both','should','M','Agent app for phones','An installable web app with push notifications for new tickets and replies.','The self-hosted rivals checked do not mention a mobile app; hosted services do.'],
