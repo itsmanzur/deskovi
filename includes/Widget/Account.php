@@ -177,13 +177,8 @@ final class Account {
 	 * Endpoint content: the support panel, mounted inline by the widget script.
 	 */
 	public function render(): void {
-		$order_id = $this->requested_order();
 		echo '<div class="itsdesk-account">';
-		printf(
-			'<deskovi-support data-inline="1" data-order="%d"></deskovi-support>',
-			(int) $order_id
-		);
-		echo '<noscript><p>' . esc_html__( 'Please turn on JavaScript to see and send support messages.', 'deskovi' ) . '</p></noscript>';
+		echo Embed::markup( $this->requested_order() ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Built from an int and escaped strings in Embed::markup().
 		echo '</div>';
 	}
 

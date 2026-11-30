@@ -18,6 +18,13 @@ final class Frontend {
 	public const SCRIPT_HANDLE = 'itsdesk-widget';
 
 	/**
+	 * Whether the loader was already enqueued in this request.
+	 *
+	 * @var bool
+	 */
+	private static bool $enqueued = false;
+
+	/**
 	 * Register hooks.
 	 */
 	public function register(): void {
@@ -60,6 +67,20 @@ final class Frontend {
 		if ( ! $this->should_load() ) {
 			return;
 		}
+		$this->enqueue_assets();
+	}
+
+	/**
+	 * Enqueue the loader and its config once per request. Also called while a page renders
+	 * the [deskovi_support] shortcode or block; the loader is a footer script, so that still works.
+	 *
+	 * @param string $login_redirect Where "Log in" returns to, or '' for the default.
+	 */
+	public function enqueue_assets( string $login_redirect = '' ): void {
+		if ( self::$enqueued || ! is_readable( ITSDESK_PATH . 'assets/widget/loader.js' ) ) {
+			return;
+		}
+		self::$enqueued = true;
 
 		$asset_file = ITSDESK_PATH . 'assets/widget/loader.asset.php';
 		$asset      = is_readable( $asset_file )
@@ -100,7 +121,7 @@ final class Frontend {
 			'loggedIn'            => $logged_in,
 			'guestAuthenticated'  => null !== $guest,
 			'guestOrderId'        => $guest ? (int) $guest['order_id'] : 0,
-			'loginUrl'            => wp_login_url(),
+			'loginUrl'            => wp_login_url( $login_redirect ),
 			// False when only the My Account tab loads the script: no floating launcher then.
 			'launcher'            => ! empty( $settings['enabled'] ),
 			'placement'           => (string) ( $settings['placement'] ?? 'bottom-right' ),

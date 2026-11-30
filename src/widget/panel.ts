@@ -94,6 +94,8 @@ export type PanelOptions = {
 	inline?: boolean;
 	/** Open the new-ticket form for this order straight away. */
 	orderId?: number;
+	/** Start on the ticket list (default) or the new-ticket form ([deskovi_support view="new"]). */
+	view?: 'tickets' | 'new';
 };
 
 /**
@@ -916,6 +918,8 @@ export function mountPanel(
 	if ( isAuthed( cfg ) ) {
 		if ( opts.orderId && opts.orderId > 0 ) {
 			void openForOrder( opts.orderId );
+		} else if ( opts.view === 'new' ) {
+			void openCreate();
 		} else {
 			void loadList();
 		}

@@ -204,7 +204,8 @@ class DeskoviSupport extends HTMLElement {
 		try {
 			const mod = await import( /* webpackChunkName: "panel" */ './panel' );
 			const orderId = parseInt( this.getAttribute( 'data-order' ) || '0', 10 ) || 0;
-			mod.mountPanel( this, this.#shadow, cfg, () => {}, { inline: true, orderId } );
+			const view = this.getAttribute( 'data-view' ) === 'new' ? 'new' : 'tickets';
+			mod.mountPanel( this, this.#shadow, cfg, () => {}, { inline: true, orderId, view } );
 		} catch ( e ) {
 			// eslint-disable-next-line no-console
 			console.error( '[Deskovi] failed to load support panel', e );

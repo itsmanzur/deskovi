@@ -78,6 +78,7 @@ final class Plugin {
 		( new GuestController() )->register();
 		( new WidgetFrontend() )->register();
 		( new WidgetAccount() )->register();
+		( new \Itsdesk\Widget\Embed() )->register();
 		( new PersonalData() )->register();
 
 		// Single place add-ons register REST routes, after all of Free's own

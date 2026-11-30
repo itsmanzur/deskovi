@@ -56,7 +56,11 @@ All ticket, message, and attachment data is stored in your own WordPress databas
 
 = How do I remove the chat widget? =
 
-Disable the widget from the Deskovi admin settings. When the widget is off, storefront assets are not loaded.
+Disable the widget from the Deskovi admin settings. When the widget is off, storefront assets are not loaded, except on pages that show the support panel themselves (the My Account Support tab, the block or the shortcode below).
+
+= Can I put the ticket form on my own Support page? =
+
+Yes. Add the "Deskovi support" block, or the shortcode `[deskovi_support]`, to any page. Logged-in customers see their tickets and can reply; guests can log in or continue with their order number and billing email. Use `[deskovi_support view="new"]` (or "Start on: New ticket form" in the block settings) to open the new-ticket form first. Customers also find the same panel under My Account → Support.
 
 = How do privacy requests work? =
 

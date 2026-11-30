@@ -178,6 +178,13 @@ export function WidgetScreen( { initial, onSaved, onError }: Props ) {
 					) }
 					onChange={ ( account_portal ) => setSettings( { ...settings, account_portal } ) }
 				/>
+
+				<p className="itsdesk-admin__muted" style={ { marginTop: 10 } }>
+					{ __(
+						'To show the same panel on any page, add the "Deskovi support" block or the [deskovi_support] shortcode. Use [deskovi_support view="new"] to open the new ticket form first.',
+						'deskovi'
+					) }
+				</p>
 			</div>
 
 			<div className="itsdesk-admin__actions">

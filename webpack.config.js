@@ -6,6 +6,8 @@ const adminConfig = {
 	name: 'admin',
 	entry: {
 		index: path.resolve( __dirname, 'src/admin/index.tsx' ),
+		// Block editor script for the "Deskovi support" block (Itsdesk\Widget\Embed).
+		blocks: path.resolve( __dirname, 'src/blocks/support.js' ),
 	},
 	output: {
 		...defaultConfig.output,
