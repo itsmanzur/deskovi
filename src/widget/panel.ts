@@ -78,6 +78,24 @@ function esc( s: string ): string {
 		.replace( /"/g, '&quot;' );
 }
 
+/** In-page layout for the My Account Support tab: no floating box, no close button. */
+const inlineStyles = `
+.dk-panel.is-inline{position:static;z-index:auto;width:100%;max-height:none;bottom:auto;left:auto;right:auto;box-shadow:none;border-radius:10px}
+.dk-panel.is-inline .dk-body{min-height:220px;overflow:visible}
+.dk-panel.is-inline .dk-foot{flex-direction:row;flex-wrap:wrap;justify-content:flex-end}
+.dk-panel.is-inline .dk-foot textarea{flex:1 1 100%;width:100%;border:1px solid var(--dk-line);border-radius:8px;padding:8px 10px;font:inherit;color:var(--dk-ink);background:var(--dk-surface)}
+.dk-related{margin:0 0 12px;padding:10px 12px;border:1px solid var(--dk-line);border-radius:10px;background:var(--dk-surface)}
+.dk-related p{margin:0 0 6px}
+.dk-related .dk-ticket{margin-bottom:6px}
+`;
+
+export type PanelOptions = {
+	/** Render in the page (My Account) instead of as a floating dialog. */
+	inline?: boolean;
+	/** Open the new-ticket form for this order straight away. */
+	orderId?: number;
+};
+
 /**
  * Mount conversation UI into an existing shadow root.
  */
@@ -85,12 +103,15 @@ export function mountPanel(
 	host: HTMLElement,
 	shadow: ShadowRoot,
 	cfg: WidgetConfig,
-	onClose: () => void
+	onClose: () => void,
+	opts: PanelOptions = {}
 ): void {
+	const inline = !! opts.inline;
 	const panel = document.createElement( 'div' );
-	panel.className =
-		'dk-panel ' + ( cfg.placement === 'bottom-left' ? 'is-left' : 'is-right' );
-	panel.setAttribute( 'role', 'dialog' );
+	panel.className = inline
+		? 'dk-panel is-inline'
+		: 'dk-panel ' + ( cfg.placement === 'bottom-left' ? 'is-left' : 'is-right' );
+	panel.setAttribute( 'role', inline ? 'region' : 'dialog' );
 	panel.setAttribute( 'aria-label', t( cfg, 'support' ) );
 
 	const state: PanelState = {
@@ -114,7 +135,7 @@ export function mountPanel(
 	};
 
 	const styleEl = document.createElement( 'style' );
-	styleEl.textContent = panelStyles;
+	styleEl.textContent = panelStyles + inlineStyles;
 	if ( ! shadow.querySelector( 'style[data-dk-panel]' ) ) {
 		styleEl.setAttribute( 'data-dk-panel', '1' );
 		shadow.appendChild( styleEl );
@@ -244,6 +265,33 @@ export function mountPanel(
 			state.body = '';
 		} );
 
+	/** "Get help" on an order: list first (for earlier tickets about it), then the form for that order. */
+	const openForOrder = ( orderId: number ) =>
+		withBusy( async () => {
+			const [ list, cats, orders ] = await Promise.all( [
+				fetchTickets(),
+				fetchCategories(),
+				fetchOrders(),
+			] );
+			state.tickets = list.tickets || [];
+			state.categories = cats.categories || [];
+			state.orders = orders.orders || [];
+			let order = state.orders.find( ( o ) => o.id === orderId ) || null;
+			if ( ! order ) {
+				// Older than the recent-orders window: fetch it so the form can still select it.
+				const detail = await fetchOrder( orderId );
+				order = detail;
+				state.orders = [ detail, ...state.orders ];
+			}
+			const hasOrderCat = state.categories.some( ( c ) => c.id === 'order' );
+			state.category = hasOrderCat ? 'order' : state.categories[ 0 ]?.id || 'order';
+			state.orderId = String( order.id );
+			state.subject = t( cfg, 'helpWithOrder' ).replace( '%s', order.number );
+			state.body = '';
+			state.selected = null;
+			state.view = 'create';
+		} );
+
 	const openOrders = () =>
 		withBusy( async () => {
 			const res = await fetchOrders();
@@ -351,6 +399,11 @@ export function mountPanel(
 		} );
 
 	function renderHead( title: string, showBack: boolean ): string {
+		const close = inline
+			? ''
+			: `<button type="button" class="dk-icon-btn" data-act="close" aria-label="${ esc(
+					t( cfg, 'close' )
+			  ) }">×</button>`;
 		return `
 			<div class="dk-head">
 				<div class="dk-row">
@@ -363,11 +416,36 @@ export function mountPanel(
 					}
 					<h2>${ esc( title ) }</h2>
 				</div>
-				<button type="button" class="dk-icon-btn" data-act="close" aria-label="${ esc(
-					t( cfg, 'close' )
-				) }">×</button>
+				${ close }
 			</div>
 		`;
+	}
+
+	/** Open tickets already linked to the order being asked about, so the customer can continue one. */
+	function renderRelated(): string {
+		const orderId = parseInt( state.orderId, 10 ) || 0;
+		if ( ! orderId ) {
+			return '';
+		}
+		const related = state.tickets.filter(
+			( tk ) =>
+				Number( tk.order_id ) === orderId && tk.status !== 'closed' && tk.status !== 'resolved'
+		);
+		if ( ! related.length ) {
+			return '';
+		}
+		const rows = related
+			.map(
+				( tk ) => `
+				<button type="button" class="dk-ticket" data-act="open" data-id="${ esc( tk.id ) }">
+					<strong>${ esc( tk.subject ) }</strong>
+					<span>${ esc( tk.status ) } · ${ esc( formatWhen( tk.updated_at ) ) }</span>
+				</button>`
+			)
+			.join( '' );
+		return `<div class="dk-related"><p class="dk-muted">${ esc(
+			t( cfg, 'orderTickets' )
+		) }</p>${ rows }</div>`;
 	}
 
 	function renderWelcome(): string {
@@ -573,6 +651,7 @@ export function mountPanel(
 			${ renderHead( t( cfg, 'newTicket' ), true ) }
 			<div class="dk-body">
 				${ state.error ? `<p class="dk-error">${ esc( state.error ) }</p>` : '' }
+				${ renderRelated() }
 				<div class="dk-field">
 					<label>${ esc( t( cfg, 'subject' ) ) }</label>
 					<input type="text" data-field="subject" value="${ esc( state.subject ) }" />
@@ -830,10 +909,16 @@ export function mountPanel(
 
 	host.setAttribute( 'data-theme', resolveTheme( cfg.theme ) );
 	render();
-	panel.setAttribute( 'tabindex', '-1' );
-	panel.focus( { preventScroll: true } );
+	if ( ! inline ) {
+		panel.setAttribute( 'tabindex', '-1' );
+		panel.focus( { preventScroll: true } );
+	}
 	if ( isAuthed( cfg ) ) {
-		void loadList();
+		if ( opts.orderId && opts.orderId > 0 ) {
+			void openForOrder( opts.orderId );
+		} else {
+			void loadList();
+		}
 	}
 }
 

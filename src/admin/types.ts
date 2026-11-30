@@ -110,6 +110,7 @@ export type WidgetSettings = {
 	placement: string;
 	theme: string;
 	launcher_label: string;
+	account_portal: boolean;
 };
 
 export type CannedReply = {

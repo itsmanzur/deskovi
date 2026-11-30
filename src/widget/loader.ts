@@ -80,6 +80,11 @@ class DeskoviSupport extends HTMLElement {
 			);
 		}
 		this.setAttribute( 'data-theme', resolveTheme( this.#cfg.theme ) );
+		if ( this.hasAttribute( 'data-inline' ) ) {
+			// My Account → Support: the panel lives in the page, no launcher button.
+			void this.mountInline();
+			return;
+		}
 		this.renderFab();
 		this.onKey = this.onKey.bind( this );
 		document.addEventListener( 'keydown', this.onKey );
@@ -191,6 +196,21 @@ class DeskoviSupport extends HTMLElement {
 		void this.refreshUnread();
 	}
 
+	async mountInline(): Promise< void > {
+		const cfg = this.#cfg;
+		if ( ! cfg ) {
+			return;
+		}
+		try {
+			const mod = await import( /* webpackChunkName: "panel" */ './panel' );
+			const orderId = parseInt( this.getAttribute( 'data-order' ) || '0', 10 ) || 0;
+			mod.mountPanel( this, this.#shadow, cfg, () => {}, { inline: true, orderId } );
+		} catch ( e ) {
+			// eslint-disable-next-line no-console
+			console.error( '[Deskovi] failed to load support panel', e );
+		}
+	}
+
 	async toggle(): Promise< void > {
 		if ( this.#open ) {
 			this.closePanel();
@@ -239,7 +259,9 @@ function boot(): void {
 		customElements.define( 'deskovi-support', DeskoviSupport );
 	}
 
-	if ( ! document.querySelector( 'deskovi-support' ) ) {
+	// wp_localize_script turns false into "", so test truthiness; older configs have no key at all.
+	const launcher = cfg.launcher === undefined || !! cfg.launcher;
+	if ( launcher && ! document.querySelector( 'deskovi-support' ) ) {
 		document.body.appendChild( document.createElement( 'deskovi-support' ) );
 	}
 }

@@ -154,6 +154,32 @@ export function WidgetScreen( { initial, onSaved, onError }: Props ) {
 				</div>
 			</div>
 
+			<div className="itsdesk-card" style={ { marginTop: 16 } }>
+				<div className="itsdesk-card__head">
+					<h3>{ __( 'My Account', 'deskovi' ) }</h3>
+					<span
+						className={
+							'itsdesk-badge itsdesk-badge--' +
+							( settings.account_portal ? 'ok' : 'neutral' )
+						}
+					>
+						<span className="itsdesk-badge__dot" />
+						{ settings.account_portal ? __( 'On', 'deskovi' ) : __( 'Off', 'deskovi' ) }
+					</span>
+				</div>
+
+				<Toggle
+					id="itsdesk-account-portal"
+					checked={ settings.account_portal }
+					label={ __( 'Support tab and "Get help" on orders', 'deskovi' ) }
+					description={ __(
+						'Adds a Support tab to WooCommerce My Account where customers see, open and reply to their tickets, and a "Get help" button on each order that starts a ticket already linked to it. Works even when the launcher above is off.',
+						'deskovi'
+					) }
+					onChange={ ( account_portal ) => setSettings( { ...settings, account_portal } ) }
+				/>
+			</div>
+
 			<div className="itsdesk-admin__actions">
 				<button
 					type="button"

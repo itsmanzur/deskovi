@@ -28,6 +28,8 @@ final class Settings {
 			'placement'      => 'bottom-right',
 			'theme'          => 'system',
 			'launcher_label' => '',
+			// Support tab in WooCommerce My Account and "Get help" on orders. Independent of the launcher.
+			'account_portal' => true,
 		);
 	}
 
@@ -56,6 +58,10 @@ final class Settings {
 
 		if ( array_key_exists( 'enabled', $input ) ) {
 			$current['enabled'] = (bool) $input['enabled'];
+		}
+
+		if ( array_key_exists( 'account_portal', $input ) ) {
+			$current['account_portal'] = (bool) $input['account_portal'];
 		}
 
 		if ( isset( $input['placement'] ) ) {

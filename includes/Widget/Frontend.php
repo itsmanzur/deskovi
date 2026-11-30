@@ -28,6 +28,16 @@ final class Frontend {
 	 * Whether the storefront loader may load.
 	 */
 	public function should_load(): bool {
+		$script = ITSDESK_PATH . 'assets/widget/loader.js';
+		if ( ! is_readable( $script ) ) {
+			return false;
+		}
+
+		// The My Account Support tab mounts the panel inline, with or without the launcher.
+		if ( Account::is_support_page() ) {
+			return true;
+		}
+
 		$settings = ( new Settings() )->get();
 		if ( empty( $settings['enabled'] ) ) {
 			return false;
@@ -40,8 +50,7 @@ final class Frontend {
 			return false;
 		}
 
-		$script = ITSDESK_PATH . 'assets/widget/loader.js';
-		return is_readable( $script );
+		return true;
 	}
 
 	/**
@@ -92,6 +101,8 @@ final class Frontend {
 			'guestAuthenticated'  => null !== $guest,
 			'guestOrderId'        => $guest ? (int) $guest['order_id'] : 0,
 			'loginUrl'            => wp_login_url(),
+			// False when only the My Account tab loads the script: no floating launcher then.
+			'launcher'            => ! empty( $settings['enabled'] ),
 			'placement'           => (string) ( $settings['placement'] ?? 'bottom-right' ),
 			'theme'               => (string) ( $settings['theme'] ?? 'system' ),
 			'launcherLabel'       => (string) ( $settings['launcher_label'] ?? '' ),
@@ -133,6 +144,9 @@ final class Frontend {
 				'requestReturn'   => __( 'Request return', 'deskovi' ),
 				'requestCancel'   => __( 'Request cancel', 'deskovi' ),
 				'emptyOrders'     => __( 'No recent orders.', 'deskovi' ),
+				/* translators: %s: order number */
+				'helpWithOrder'   => __( 'Help with order #%s', 'deskovi' ),
+				'orderTickets'    => __( 'Earlier tickets about this order', 'deskovi' ),
 			),
 		);
 

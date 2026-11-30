@@ -5,6 +5,8 @@ export type WidgetConfig = {
 	guestAuthenticated?: boolean;
 	guestOrderId?: number;
 	loginUrl: string;
+	/** False when the script loads only for the My Account Support tab (no floating launcher). */
+	launcher?: boolean | string;
 	placement: 'bottom-right' | 'bottom-left' | string;
 	theme: 'system' | 'light' | 'dark' | string;
 	launcherLabel: string;

@@ -26,6 +26,7 @@ $itsdesk_options = array(
 	'itsdesk_delivery_secret',
 	'itsdesk_tickets_db_version',
 	'itsdesk_caps_granted',
+	'itsdesk_account_rewrite',
 );
 
 foreach ( $itsdesk_options as $itsdesk_option ) {

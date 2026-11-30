@@ -22,6 +22,7 @@ use Itsdesk\Rest\TicketController;
 use Itsdesk\Rest\ViewsController;
 use Itsdesk\Tickets\Notifications as TicketNotifications;
 use Itsdesk\Tickets\Schema as TicketSchema;
+use Itsdesk\Widget\Account as WidgetAccount;
 use Itsdesk\Widget\Frontend as WidgetFrontend;
 
 /**
@@ -76,6 +77,7 @@ final class Plugin {
 		( new OrderController() )->register();
 		( new GuestController() )->register();
 		( new WidgetFrontend() )->register();
+		( new WidgetAccount() )->register();
 		( new PersonalData() )->register();
 
 		// Single place add-ons register REST routes, after all of Free's own
