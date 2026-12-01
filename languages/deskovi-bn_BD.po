@@ -1,0 +1,3177 @@
+# Copyright (C) 2026 Deskovi
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr "Project-Id-Version: Deskovi 1.5.0\nReport-Msgid-Bugs-To: https://wordpress.org/support/plugin/deskovi\nLast-Translator: Deskovi\nLanguage-Team: Deskovi\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPOT-Creation-Date: 2026-12-01T16:44:40+00:00\nPO-Revision-Date: 2026-12-01 17:00+0000\nX-Generator: WP-CLI 2.12.0\nX-Domain: deskovi\nLanguage: bn_BD\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: deskovi.php
+#: includes/Admin/AdminMenu.php:33
+#: includes/Admin/AdminMenu.php:34
+#: assets/admin/index.js:1
+#: assets/admin/index.js:13
+#. Plugin Name of the plugin
+#. Author of the plugin
+msgid "Deskovi"
+msgstr "Deskovi"
+
+#: deskovi.php
+#. Description of the plugin
+msgid "A local WooCommerce helpdesk: support tickets, order context for agents, and an optional customer chat widget."
+msgstr "একটি লোকাল WooCommerce হেল্পডেস্ক: সাপোর্ট টিকিট, এজেন্টদের জন্য অর্ডারের তথ্য এবং গ্রাহকদের জন্য ঐচ্ছিক চ্যাট উইজেট।"
+
+#: deskovi.php
+#. Author URI of the plugin
+msgid "https://profiles.wordpress.org/getwpkit/"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php:55
+msgid "You do not have permission to access Deskovi."
+msgstr "Deskovi ব্যবহারের অনুমতি আপনার নেই।"
+
+#: includes/Admin/Capabilities.php:179
+msgid "Support Agent"
+msgstr "সাপোর্ট এজেন্ট"
+
+#: includes/Auth/GuestSession.php:90
+msgid "Order number and a valid billing email are required."
+msgstr "অর্ডার নম্বর এবং সঠিক বিলিং ইমেইল দরকার।"
+
+#: includes/Auth/GuestSession.php:100
+msgid "Too many verification attempts. Try again later."
+msgstr "যাচাইয়ের চেষ্টা অনেকবার হয়েছে। কিছুক্ষণ পরে আবার চেষ্টা করুন।"
+
+#: includes/Auth/GuestSession.php:109
+msgid "WooCommerce is required."
+msgstr "WooCommerce দরকার।"
+
+#: includes/Auth/GuestSession.php:118
+#: includes/Orders/OrderActions.php:120
+#: includes/Orders/OrderActions.php:124
+#: includes/Orders/OrderContext.php:136
+#: includes/Orders/OrderContext.php:145
+#: includes/Tickets/TicketService.php:1319
+msgid "Order not found."
+msgstr "অর্ডার পাওয়া যায়নি।"
+
+#: includes/Auth/GuestSession.php:127
+msgid "Email does not match this order."
+msgstr "ইমেইলটি এই অর্ডারের সাথে মেলেনি।"
+
+#: includes/Auth/GuestSession.php:145
+#. translators: %s: site name
+#, php-format
+msgid "[%s] Your Deskovi support code"
+msgstr "[%s] আপনার Deskovi সাপোর্ট কোড"
+
+#: includes/Auth/GuestSession.php:150
+#. translators: %s: OTP code
+#, php-format
+msgid "Your one-time support verification code is: %s\n\nIt expires in 10 minutes."
+msgstr "আপনার এককালীন সাপোর্ট যাচাই কোড: %s\n\nকোডটির মেয়াদ ১০ মিনিট।"
+
+#: includes/Auth/GuestSession.php:160
+msgid "Guest OTP sent"
+msgstr "অতিথির OTP পাঠানো হয়েছে"
+
+#: includes/Auth/GuestSession.php:161
+msgid "Guest OTP mail failed (check mail config)"
+msgstr "অতিথির OTP ইমেইল পাঠানো যায়নি (মেইল সেটিংস দেখুন)"
+
+#: includes/Auth/GuestSession.php:184
+msgid "Invalid verification request."
+msgstr "যাচাইয়ের অনুরোধটি সঠিক নয়।"
+
+#: includes/Auth/GuestSession.php:193
+msgid "Verification code expired. Request a new one."
+msgstr "যাচাই কোডের মেয়াদ শেষ। নতুন কোড চান।"
+
+#: includes/Auth/GuestSession.php:201
+msgid "Incorrect verification code."
+msgstr "যাচাই কোডটি ভুল।"
+
+#: includes/Auth/GuestSession.php:235
+msgid "Guest session verified"
+msgstr "অতিথির সেশন যাচাই হয়েছে"
+
+#: includes/Compatibility/WooCommerce.php:61
+msgid "Deskovi requires WooCommerce to be installed and active. Please install and activate WooCommerce to use this connector."
+msgstr "Deskovi চালাতে WooCommerce ইনস্টল ও সক্রিয় থাকতে হবে। এই কানেক্টর ব্যবহার করতে WooCommerce ইনস্টল করে সক্রিয় করুন।"
+
+#: includes/Help/Articles.php:66
+#: includes/Help/Articles.php:68
+#: includes/Help/Articles.php:186
+#: includes/Help/Articles.php:187
+msgid "Help topics"
+msgstr "সহায়তার বিষয়"
+
+#: includes/Help/Articles.php:67
+msgid "Help topic"
+msgstr "সহায়তার বিষয়"
+
+#: includes/Help/Articles.php:69
+msgid "All topics"
+msgstr "সব বিষয়"
+
+#: includes/Help/Articles.php:70
+msgid "Edit topic"
+msgstr "বিষয় সম্পাদনা"
+
+#: includes/Help/Articles.php:71
+msgid "View topic"
+msgstr "বিষয় দেখুন"
+
+#: includes/Help/Articles.php:72
+msgid "Update topic"
+msgstr "বিষয় হালনাগাদ"
+
+#: includes/Help/Articles.php:73
+msgid "Add new topic"
+msgstr "নতুন বিষয় যোগ করুন"
+
+#: includes/Help/Articles.php:74
+msgid "New topic name"
+msgstr "নতুন বিষয়ের নাম"
+
+#: includes/Help/Articles.php:75
+msgid "Search topics"
+msgstr "বিষয় খুঁজুন"
+
+#: includes/Help/Articles.php:76
+msgid "No topics found."
+msgstr "কোনো বিষয় পাওয়া যায়নি।"
+
+#: includes/Help/Articles.php:77
+msgid "&larr; Go to topics"
+msgstr "&larr; বিষয়গুলোতে যান"
+
+#: includes/Help/Articles.php:96
+#: includes/Help/Articles.php:98
+#: includes/Help/Articles.php:99
+#: assets/admin/index.js:13
+msgid "Help articles"
+msgstr "সহায়তা নিবন্ধ"
+
+#: includes/Help/Articles.php:97
+msgid "Help article"
+msgstr "সহায়তা নিবন্ধ"
+
+#: includes/Help/Articles.php:100
+msgid "Add article"
+msgstr "নিবন্ধ যোগ করুন"
+
+#: includes/Help/Articles.php:101
+msgid "Add new help article"
+msgstr "নতুন সহায়তা নিবন্ধ যোগ করুন"
+
+#: includes/Help/Articles.php:102
+msgid "Edit help article"
+msgstr "সহায়তা নিবন্ধ সম্পাদনা"
+
+#: includes/Help/Articles.php:103
+msgid "New help article"
+msgstr "নতুন সহায়তা নিবন্ধ"
+
+#: includes/Help/Articles.php:104
+msgid "View help article"
+msgstr "সহায়তা নিবন্ধ দেখুন"
+
+#: includes/Help/Articles.php:105
+msgid "View help articles"
+msgstr "সহায়তা নিবন্ধগুলো দেখুন"
+
+#: includes/Help/Articles.php:106
+#: includes/Help/Center.php:303
+msgid "Search help articles"
+msgstr "সহায়তা নিবন্ধ খুঁজুন"
+
+#: includes/Help/Articles.php:107
+#: includes/Help/Center.php:197
+msgid "No help articles yet."
+msgstr "এখনো কোনো সহায়তা নিবন্ধ নেই।"
+
+#: includes/Help/Articles.php:108
+msgid "No help articles in the trash."
+msgstr "ট্র্যাশে কোনো সহায়তা নিবন্ধ নেই।"
+
+#: includes/Help/Articles.php:109
+msgid "Help article published."
+msgstr "সহায়তা নিবন্ধ প্রকাশিত হয়েছে।"
+
+#: includes/Help/Articles.php:110
+msgid "Help article updated."
+msgstr "সহায়তা নিবন্ধ হালনাগাদ হয়েছে।"
+
+#: includes/Help/Articles.php:111
+msgid "Help article scheduled."
+msgstr "সহায়তা নিবন্ধ নির্ধারিত সময়ে প্রকাশ হবে।"
+
+#: includes/Help/Articles.php:112
+msgid "Help article reverted to draft."
+msgstr "সহায়তা নিবন্ধ খসড়ায় ফেরানো হয়েছে।"
+
+#: includes/Help/Articles.php:114
+msgid "Answers customers can read before they write to you."
+msgstr "যে উত্তরগুলো গ্রাহকেরা আপনাকে লেখার আগে পড়তে পারেন।"
+
+#: includes/Help/Articles.php:233
+msgid "Choose an existing page for the help center."
+msgstr "সহায়তা কেন্দ্রের জন্য একটি বিদ্যমান পেজ বেছে নিন।"
+
+#: includes/Help/Articles.php:240
+msgid "The contact link must be a web address starting with http:// or https://."
+msgstr "যোগাযোগের লিংক http:// বা https:// দিয়ে শুরু হওয়া একটি ওয়েব ঠিকানা হতে হবে।"
+
+#: includes/Help/Articles.php:291
+#: includes/Help/Center.php:334
+#: assets/admin/index.js:1
+#: assets/admin/index.js:13
+msgid "Help center"
+msgstr "সহায়তা কেন্দ্র"
+
+#: includes/Help/Center.php:66
+#: assets/admin/blocks.js:1
+msgid "Deskovi help center"
+msgstr "Deskovi সহায়তা কেন্দ্র"
+
+#: includes/Help/Center.php:78
+#: assets/admin/blocks.js:1
+msgid "Deskovi help search"
+msgstr "Deskovi সহায়তা খোঁজ"
+
+#: includes/Help/Center.php:175
+#. translators: %d: number of articles in the topic
+#, php-format
+msgid "See all %d article"
+msgid_plural "See all %d articles"
+msgstr[0] "সবগুলো %dটি নিবন্ধ দেখুন"
+msgstr[1] "সবগুলো %dটি নিবন্ধ দেখুন"
+
+#: includes/Help/Center.php:191
+msgid "Other articles"
+msgstr "অন্যান্য নিবন্ধ"
+
+#: includes/Help/Center.php:211
+#: includes/Help/Center.php:234
+msgid "← All topics"
+msgstr "← সব বিষয়"
+
+#: includes/Help/Center.php:214
+msgid "This topic was not found."
+msgstr "এই বিষয়টি পাওয়া যায়নি।"
+
+#: includes/Help/Center.php:223
+msgid "No articles in this topic yet."
+msgstr "এই বিষয়ে এখনো কোনো নিবন্ধ নেই।"
+
+#: includes/Help/Center.php:240
+#. translators: %s: the customer's search words
+#, php-format
+msgid "No articles match “%s”"
+msgstr "“%s”-এর সাথে মেলে এমন কোনো নিবন্ধ নেই"
+
+#: includes/Help/Center.php:243
+msgid "Try other or fewer words, or browse the topics."
+msgstr "অন্য বা কম শব্দ দিয়ে চেষ্টা করুন, অথবা বিষয়গুলো দেখুন।"
+
+#: includes/Help/Center.php:249
+#. translators: %s: the customer's search words
+#, php-format
+msgid "Results for “%s”"
+msgstr "“%s”-এর ফলাফল"
+
+#: includes/Help/Center.php:304
+msgid "Search help articles…"
+msgstr "সহায়তা নিবন্ধ খুঁজুন…"
+
+#: includes/Help/Center.php:306
+msgid "Search"
+msgstr "খুঁজুন"
+
+#: includes/Help/Center.php:319
+msgid "Still need help?"
+msgstr "এখনো সাহায্য দরকার?"
+
+#: includes/Help/Center.php:319
+msgid "Our team is happy to help."
+msgstr "আমাদের দল সাহায্য করতে প্রস্তুত।"
+
+#: includes/Help/Center.php:319
+msgid "Contact support"
+msgstr "সাপোর্টে যোগাযোগ করুন"
+
+#: includes/Help/Center.php:344
+msgid "Breadcrumb"
+msgstr "ব্রেডক্রাম্ব"
+
+#: includes/Help/Center.php:356
+msgid "Related articles"
+msgstr "সম্পর্কিত নিবন্ধ"
+
+#: includes/Orders/OrderActions.php:35
+msgid "Nothing left to refund on this order."
+msgstr "এই অর্ডারে রিফান্ড করার মতো আর কিছু বাকি নেই।"
+
+#: includes/Orders/OrderActions.php:44
+msgid "Refund amount exceeds what remains on this order."
+msgstr "রিফান্ডের পরিমাণ এই অর্ডারের বাকি অঙ্কের চেয়ে বেশি।"
+
+#: includes/Orders/OrderActions.php:105
+msgid "Order details manually sent to customer (via Deskovi)."
+msgstr "অর্ডারের বিবরণ গ্রাহককে হাতে পাঠানো হয়েছে (Deskovi দিয়ে)।"
+
+#: includes/Orders/OrderContext.php:53
+msgid "Login required."
+msgstr "লগইন করা দরকার।"
+
+#: includes/Orders/OrderContext.php:164
+#: includes/Orders/OrderContext.php:176
+msgid "You can only view your own orders."
+msgstr "আপনি শুধু নিজের অর্ডার দেখতে পারেন।"
+
+#: includes/Privacy/PersonalData.php:40
+msgid "Deskovi is a WooCommerce support ticket plugin. When you contact support, this store stores your ticket (subject, messages, attachments, linked order ID, email) in its own database. Payment card data is never collected by Deskovi. Billing address and phone are shared with support agents only if the store owner enables those privacy toggles. Guests may verify with order number + billing email (one-time code). You can request export or erasure of this data via WordPress tools."
+msgstr "Deskovi একটি WooCommerce সাপোর্ট টিকিট প্লাগইন। আপনি সাপোর্টে যোগাযোগ করলে এই স্টোর আপনার টিকিট (বিষয়, বার্তা, সংযুক্তি, সংযুক্ত অর্ডার আইডি, ইমেইল) নিজের ডেটাবেসে রাখে। Deskovi কখনো পেমেন্ট কার্ডের তথ্য সংগ্রহ করে না। স্টোরের মালিক সংশ্লিষ্ট গোপনীয়তা সেটিং চালু করলে তবেই বিলিং ঠিকানা ও ফোন নম্বর সাপোর্ট এজেন্টরা দেখতে পান। অতিথিরা অর্ডার নম্বর ও বিলিং ইমেইল দিয়ে (এককালীন কোডে) যাচাই করতে পারেন। WordPress-এর টুল দিয়ে আপনি এই তথ্যের কপি বা মুছে ফেলার অনুরোধ করতে পারেন।"
+
+#: includes/Privacy/PersonalData.php:54
+#: includes/Privacy/PersonalData.php:66
+#: includes/Privacy/PersonalData.php:152
+msgid "Deskovi support tickets"
+msgstr "Deskovi সাপোর্ট টিকিট"
+
+#: includes/Privacy/PersonalData.php:93
+#: includes/Widget/Frontend.php:145
+#: assets/admin/index.js:13
+msgid "Subject"
+msgstr "বিষয়"
+
+#: includes/Privacy/PersonalData.php:97
+#: assets/admin/index.js:1
+#: assets/admin/index.js:8
+#: assets/admin/index.js:13
+msgid "Status"
+msgstr "অবস্থা"
+
+#: includes/Privacy/PersonalData.php:101
+msgid "Name"
+msgstr "নাম"
+
+#: includes/Privacy/PersonalData.php:105
+msgid "Email"
+msgstr "ইমেইল"
+
+#: includes/Privacy/PersonalData.php:109
+#: assets/admin/index.js:13
+msgid "Order ID"
+msgstr "অর্ডার আইডি"
+
+#: includes/Privacy/PersonalData.php:113
+msgid "Created"
+msgstr "তৈরি"
+
+#: includes/Privacy/PersonalData.php:132
+#. translators: 1: message author (customer/agent/system), 2: date
+#, php-format
+msgid "Message (%1$s, %2$s)"
+msgstr "বার্তা (%1$s, %2$s)"
+
+#: includes/Privacy/PersonalData.php:145
+msgid "Attachment"
+msgstr "সংযুক্তি"
+
+#: includes/Privacy/PersonalData.php:153
+msgid "Support tickets stored on this store."
+msgstr "এই স্টোরে রাখা সাপোর্ট টিকিট।"
+
+#: includes/Privacy/PersonalData.php:192
+msgid "Deskovi support tickets could not be removed from this store."
+msgstr "এই স্টোর থেকে Deskovi সাপোর্ট টিকিট মোছা যায়নি।"
+
+#: includes/Privacy/PersonalData.php:204
+#. translators: %d: count
+#, php-format
+msgid "Removed %d Deskovi support ticket(s) from this store."
+msgstr "এই স্টোর থেকে %dটি Deskovi সাপোর্ট টিকিট মোছা হয়েছে।"
+
+#: includes/Privacy/Settings.php:74
+msgid "Invalid historical import window."
+msgstr "পুরোনো টিকিট আনার সময়সীমা সঠিক নয়।"
+
+#: includes/Privacy/Settings.php:87
+msgid "Invalid retention period."
+msgstr "রাখার মেয়াদ সঠিক নয়।"
+
+#: includes/Rest/AdminController.php:478
+#: includes/Tickets/CannedReplies.php:115
+msgid "Canned reply not found."
+msgstr "তৈরি উত্তরটি পাওয়া যায়নি।"
+
+#: includes/Rest/AdminController.php:520
+msgid "Unknown setup state."
+msgstr "সেটআপের অজানা অবস্থা।"
+
+#: includes/Rest/AdminController.php:598
+msgid "You are not allowed to publish pages. Ask an administrator to create the help page."
+msgstr "পেজ প্রকাশের অনুমতি আপনার নেই। সহায়তা পেজটি তৈরি করতে একজন অ্যাডমিনিস্ট্রেটরকে বলুন।"
+
+#: includes/Rest/AdminController.php:602
+msgid "The help page could not be created. Try again, or create a page with the “Deskovi help center” block yourself."
+msgstr "সহায়তা পেজ তৈরি করা যায়নি। আবার চেষ্টা করুন, অথবা “Deskovi সহায়তা কেন্দ্র” ব্লক দিয়ে নিজেই একটি পেজ তৈরি করুন।"
+
+#: includes/Rest/OrderController.php:210
+msgid "You can only view your verified order."
+msgstr "আপনি শুধু আপনার যাচাই করা অর্ডার দেখতে পারেন।"
+
+#: includes/Rest/TicketController.php:442
+msgid "You cannot work on that ticket."
+msgstr "এই টিকিটে কাজ করার অনুমতি আপনার নেই।"
+
+#: includes/Rest/TicketController.php:512
+msgid "No tickets selected."
+msgstr "কোনো টিকিট বাছাই করা হয়নি।"
+
+#: includes/Rest/TicketController.php:535
+msgid "Invalid bulk action."
+msgstr "একসাথে করার কাজটি সঠিক নয়।"
+
+#: includes/Rest/TicketController.php:804
+msgid "That message does not belong to this ticket."
+msgstr "এই বার্তাটি এই টিকিটের নয়।"
+
+#: includes/Rest/TicketController.php:812
+#: includes/Tickets/AttachmentService.php:107
+msgid "No file was provided."
+msgstr "কোনো ফাইল দেওয়া হয়নি।"
+
+#: includes/Rest/TicketController.php:834
+msgid "Attachment not found."
+msgstr "সংযুক্তি পাওয়া যায়নি।"
+
+#: includes/Rest/TicketController.php:843
+#: includes/Rest/TicketController.php:848
+#: includes/Rest/TicketController.php:853
+msgid "You cannot access this file."
+msgstr "এই ফাইল দেখার অনুমতি আপনার নেই।"
+
+#: includes/Rest/TicketController.php:858
+msgid "File no longer exists."
+msgstr "ফাইলটি আর নেই।"
+
+#: includes/Rest/ViewsController.php:103
+msgid "That view does not exist."
+msgstr "এই ভিউটি নেই।"
+
+#: includes/Tickets/AttachmentService.php:77
+msgid "No file was uploaded."
+msgstr "কোনো ফাইল আপলোড হয়নি।"
+
+#: includes/Tickets/AttachmentService.php:81
+msgid "The file failed to upload."
+msgstr "ফাইল আপলোড ব্যর্থ হয়েছে।"
+
+#: includes/Tickets/AttachmentService.php:117
+#: includes/Tickets/AttachmentService.php:146
+#: includes/Tickets/AttachmentService.php:165
+msgid "Could not save the file."
+msgstr "ফাইল সংরক্ষণ করা যায়নি।"
+
+#: includes/Tickets/AttachmentService.php:199
+#. translators: %s: human-readable max size
+#, php-format
+msgid "File exceeds the %s upload limit."
+msgstr "ফাইলটি %s আপলোড সীমার চেয়ে বড়।"
+
+#: includes/Tickets/AttachmentService.php:230
+msgid "This ticket has reached its attachment limit."
+msgstr "এই টিকিটে আর সংযুক্তি যোগ করা যাবে না।"
+
+#: includes/Tickets/AttachmentService.php:238
+#: includes/Tickets/AttachmentService.php:245
+msgid "This file type is not allowed."
+msgstr "এই ধরনের ফাইল অনুমোদিত নয়।"
+
+#: includes/Tickets/AttachmentService.php:263
+msgid "Could not save the uploaded file."
+msgstr "আপলোড করা ফাইল সংরক্ষণ করা যায়নি।"
+
+#: includes/Tickets/CannedReplies.php:197
+msgid "Title is required and must be 80 characters or fewer."
+msgstr "শিরোনাম দরকার এবং তা ৮০ অক্ষরের মধ্যে হতে হবে।"
+
+#: includes/Tickets/CannedReplies.php:216
+msgid "Body is required and must be 2000 characters or fewer."
+msgstr "মূল লেখা দরকার এবং তা ২০০০ অক্ষরের মধ্যে হতে হবে।"
+
+#: includes/Tickets/Categories.php:31
+msgid "Order question"
+msgstr "অর্ডার নিয়ে প্রশ্ন"
+
+#: includes/Tickets/Categories.php:32
+msgid "Shipping / tracking"
+msgstr "শিপিং / ট্র্যাকিং"
+
+#: includes/Tickets/Categories.php:33
+msgid "Refund / return"
+msgstr "রিফান্ড / ফেরত"
+
+#: includes/Tickets/Categories.php:34
+msgid "Cancel request"
+msgstr "বাতিলের অনুরোধ"
+
+#: includes/Tickets/Categories.php:35
+msgid "Product question"
+msgstr "পণ্য নিয়ে প্রশ্ন"
+
+#: includes/Tickets/Categories.php:36
+msgid "Other"
+msgstr "অন্যান্য"
+
+#: includes/Tickets/Categories.php:164
+#: assets/admin/index.js:5
+#. translators: %d: maximum number of own categories
+#, php-format,js-format
+msgid "You can add up to %d categories of your own."
+msgstr "আপনি নিজের সর্বোচ্চ %dটি বিভাগ যোগ করতে পারেন।"
+
+#: includes/Tickets/Categories.php:171
+msgid "Keep at least one category for customers to choose."
+msgstr "গ্রাহকদের বেছে নেওয়ার জন্য অন্তত একটি বিভাগ রাখুন।"
+
+#: includes/Tickets/FormFields.php:109
+#. translators: %d: maximum number of fields
+#, php-format
+msgid "You can add up to %d fields."
+msgstr "আপনি সর্বোচ্চ %dটি ফিল্ড যোগ করতে পারেন।"
+
+#: includes/Tickets/FormFields.php:128
+msgid "Give every field a question."
+msgstr "প্রতিটি ফিল্ডে একটি প্রশ্ন দিন।"
+
+#: includes/Tickets/FormFields.php:132
+msgid "Two fields ask the same question."
+msgstr "দুটি ফিল্ডে একই প্রশ্ন আছে।"
+
+#: includes/Tickets/FormFields.php:138
+msgid "Choose a type for every field."
+msgstr "প্রতিটি ফিল্ডের ধরন বেছে নিন।"
+
+#: includes/Tickets/FormFields.php:160
+#. translators: 1: field question, 2: maximum number of choices
+#, php-format
+msgid "A dropdown needs between 1 and %2$d choices (\"%1$s\")."
+msgstr "ড্রপডাউনে ১ থেকে %2$dটি পছন্দ থাকতে হবে (\"%1$s\")।"
+
+#: includes/Tickets/FormFields.php:207
+#. translators: %s: field question
+#, php-format
+msgid "The answer to \"%s\" is not valid."
+msgstr "\"%s\"-এর উত্তরটি সঠিক নয়।"
+
+#: includes/Tickets/FormFields.php:219
+#: includes/Widget/Frontend.php:184
+#. translators: %s: field question
+#. translators: %s: question on the ticket form
+#, php-format
+msgid "Please answer \"%s\"."
+msgstr "\"%s\"-এর উত্তর দিন।"
+
+#: includes/Tickets/FormFields.php:290
+#: includes/Widget/Frontend.php:182
+#: assets/admin/index.js:8
+msgid "Yes"
+msgstr "হ্যাঁ"
+
+#: includes/Tickets/Notifications.php:73
+#. translators: 1: site name, 2: ticket subject
+#, php-format
+msgid "[%1$s] New support ticket: %2$s"
+msgstr "[%1$s] নতুন সাপোর্ট টিকিট: %2$s"
+
+#: includes/Tickets/Notifications.php:80
+#. translators: 1: ticket subject, 2: customer name, 3: customer email, 4: message excerpt, 5: dashboard URL
+#, php-format
+msgid "A new support ticket was opened.\n\nSubject: %1$s\nFrom: %2$s <%3$s>\n\nMessage:\n%4$s\n\nOpen it here: %5$s"
+msgstr "একটি নতুন সাপোর্ট টিকিট খোলা হয়েছে।\n\nবিষয়: %1$s\nপ্রেরক: %2$s <%3$s>\n\nবার্তা:\n%4$s\n\nএখানে খুলুন: %5$s"
+
+#: includes/Tickets/Notifications.php:121
+#. translators: %s: ticket subject
+#, php-format
+msgid "Re: %s"
+msgstr "Re: %s"
+
+#: includes/Tickets/Notifications.php:127
+#. translators: 1: message excerpt
+#, php-format
+msgid "You have a new reply on your support ticket.\n\n%1$s\n\nLog back in to view the full reply."
+msgstr "আপনার সাপোর্ট টিকিটে নতুন উত্তর এসেছে।\n\n%1$s\n\nপুরো উত্তর দেখতে আবার লগইন করুন।"
+
+#: includes/Tickets/Notifications.php:161
+#. translators: %s: ticket subject
+#, php-format
+msgid "New reply on ticket: %s"
+msgstr "টিকিটে নতুন উত্তর: %s"
+
+#: includes/Tickets/Notifications.php:167
+#. translators: 1: message excerpt, 2: dashboard URL
+#, php-format
+msgid "A customer replied to a support ticket.\n\n%1$s\n\nOpen it here: %2$s"
+msgstr "একজন গ্রাহক একটি সাপোর্ট টিকিটে উত্তর দিয়েছেন।\n\n%1$s\n\nএখানে খুলুন: %2$s"
+
+#: includes/Tickets/Notifications.php:205
+#. translators: %s: ticket subject
+#, php-format
+msgid "Ticket assigned to you: %s"
+msgstr "আপনাকে টিকিট দেওয়া হয়েছে: %s"
+
+#: includes/Tickets/Notifications.php:211
+#. translators: 1: ticket subject, 2: dashboard URL
+#, php-format
+msgid "A support ticket was assigned to you.\n\nSubject: %1$s\n\nOpen it here: %2$s"
+msgstr "একটি সাপোর্ট টিকিটের দায়িত্ব আপনাকে দেওয়া হয়েছে।\n\nবিষয়: %1$s\n\nএখানে খুলুন: %2$s"
+
+#: includes/Tickets/Notifications.php:282
+#. translators: %s: notification channel id
+#, php-format
+msgid "Notification channel \"%s\" failed"
+msgstr "নোটিফিকেশন চ্যানেল \"%s\" ব্যর্থ হয়েছে"
+
+#: includes/Tickets/Notifications.php:392
+#. translators: 1: recipient email, 2: ticket subject
+#, php-format
+msgid "Failed to email %1$s about ticket %2$s"
+msgstr "টিকিট %2$s নিয়ে %1$s-কে ইমেইল পাঠানো যায়নি"
+
+#: includes/Tickets/Notifications.php:405
+#. translators: 1: recipient email, 2: ticket subject
+#, php-format
+msgid "Emailed %1$s about ticket %2$s"
+msgstr "টিকিট %2$s নিয়ে %1$s-কে ইমেইল পাঠানো হয়েছে"
+
+#: includes/Tickets/NotificationSettings.php:46
+msgid "Please enter a valid email address."
+msgstr "একটি সঠিক ইমেইল ঠিকানা দিন।"
+
+#: includes/Tickets/SavedViews.php:59
+msgid "Give the view a name."
+msgstr "ভিউটির একটি নাম দিন।"
+
+#: includes/Tickets/SavedViews.php:64
+msgid "Choose at least one filter before saving a view."
+msgstr "ভিউ সংরক্ষণের আগে অন্তত একটি ফিল্টার বেছে নিন।"
+
+#: includes/Tickets/SavedViews.php:69
+msgid "You have reached the maximum number of saved views. Delete one first."
+msgstr "সংরক্ষিত ভিউয়ের সর্বোচ্চ সংখ্যায় পৌঁছে গেছেন। আগে একটি মুছুন।"
+
+#: includes/Tickets/SavedViews.php:73
+msgid "You already have a view with this name."
+msgstr "এই নামে আপনার একটি ভিউ আগেই আছে।"
+
+#: includes/Tickets/TicketService.php:187
+#: includes/Tickets/TicketService.php:488
+#: includes/Tickets/TicketService.php:535
+#: includes/Tickets/TicketService.php:579
+#: includes/Tickets/TicketService.php:629
+#: includes/Tickets/TicketService.php:676
+#: includes/Tickets/TicketService.php:785
+#: includes/Tickets/TicketService.php:1068
+#: includes/Tickets/TicketService.php:1122
+#: includes/Tickets/TicketService.php:1177
+#: includes/Tickets/TicketService.php:1257
+msgid "Ticket not found."
+msgstr "টিকিট পাওয়া যায়নি।"
+
+#: includes/Tickets/TicketService.php:209
+msgid "You cannot access this ticket."
+msgstr "এই টিকিট দেখার অনুমতি আপনার নেই।"
+
+#: includes/Tickets/TicketService.php:259
+msgid "Subject and message are required."
+msgstr "বিষয় ও বার্তা দরকার।"
+
+#: includes/Tickets/TicketService.php:267
+msgid "Invalid ticket category."
+msgstr "টিকিটের বিভাগ সঠিক নয়।"
+
+#: includes/Tickets/TicketService.php:285
+msgid "The email address is too long."
+msgstr "ইমেইল ঠিকানাটি অনেক লম্বা।"
+
+#: includes/Tickets/TicketService.php:296
+msgid "Login or guest verification required to open a ticket."
+msgstr "টিকিট খুলতে লগইন বা অতিথি যাচাই দরকার।"
+
+#: includes/Tickets/TicketService.php:304
+msgid "Guest"
+msgstr "অতিথি"
+
+#: includes/Tickets/TicketService.php:385
+#: includes/Tickets/TicketService.php:911
+msgid "The ticket could not be saved."
+msgstr "টিকিট সংরক্ষণ করা যায়নি।"
+
+#: includes/Tickets/TicketService.php:394
+#. translators: %s: subject
+#, php-format
+msgid "Ticket created: %s"
+msgstr "টিকিট তৈরি হয়েছে: %s"
+
+#: includes/Tickets/TicketService.php:422
+msgid "Reply message is required."
+msgstr "উত্তরের বার্তা দরকার।"
+
+#: includes/Tickets/TicketService.php:457
+msgid "Reply added to ticket"
+msgstr "টিকিটে উত্তর যোগ হয়েছে"
+
+#: includes/Tickets/TicketService.php:479
+#: includes/Tickets/TicketService.php:960
+msgid "Invalid ticket status."
+msgstr "টিকিটের অবস্থা সঠিক নয়।"
+
+#: includes/Tickets/TicketService.php:502
+#. translators: %s: status
+#, php-format
+msgid "Ticket status set to %s"
+msgstr "টিকিটের অবস্থা %s করা হয়েছে"
+
+#: includes/Tickets/TicketService.php:526
+msgid "Invalid ticket priority."
+msgstr "টিকিটের অগ্রাধিকার সঠিক নয়।"
+
+#: includes/Tickets/TicketService.php:549
+#. translators: %s: priority
+#, php-format
+msgid "Ticket priority set to %s"
+msgstr "টিকিটের অগ্রাধিকার %s করা হয়েছে"
+
+#: includes/Tickets/TicketService.php:573
+msgid "Choose a different ticket to merge into."
+msgstr "একত্রিত করার জন্য অন্য একটি টিকিট বেছে নিন।"
+
+#: includes/Tickets/TicketService.php:615
+#. translators: 1: merged ticket subject, 2: merged ticket id, 3: number of messages moved, 4: agent name
+#, php-format
+msgid "Ticket \"%1$s\" (%2$s) was merged into this one by %4$s. %3$d message was moved here."
+msgid_plural "Ticket \"%1$s\" (%2$s) was merged into this one by %4$s. %3$d messages were moved here."
+msgstr[0] "টিকিট \"%1$s\" (%2$s) %4$s এর সাথে একত্রিত করেছেন। %3$dটি বার্তা এখানে সরানো হয়েছে।"
+msgstr[1] "টিকিট \"%1$s\" (%2$s) %4$s এর সাথে একত্রিত করেছেন। %3$dটি বার্তা এখানে সরানো হয়েছে।"
+
+#: includes/Tickets/TicketService.php:619
+#: includes/Tickets/TicketService.php:709
+msgid "an agent"
+msgstr "একজন এজেন্ট"
+
+#: includes/Tickets/TicketService.php:649
+#. translators: 1: merged ticket id, 2: target ticket id
+#, php-format
+msgid "Ticket %1$s merged into %2$s"
+msgstr "টিকিট %1$s, %2$s-এর সাথে একত্রিত হয়েছে"
+
+#: includes/Tickets/TicketService.php:688
+msgid "That message is not on this ticket."
+msgstr "এই বার্তাটি এই টিকিটে নেই।"
+
+#: includes/Tickets/TicketService.php:691
+msgid "Choose a later message: the first message has to stay on this ticket."
+msgstr "পরের কোনো বার্তা বেছে নিন: প্রথম বার্তাটি এই টিকিটেই থাকবে।"
+
+#: includes/Tickets/TicketService.php:704
+msgid "Choose a message written by the customer or an agent."
+msgstr "গ্রাহক বা এজেন্টের লেখা একটি বার্তা বেছে নিন।"
+
+#: includes/Tickets/TicketService.php:751
+#. translators: 1: original ticket subject, 2: original ticket id, 3: agent name
+#, php-format
+msgid "Split from ticket \"%1$s\" (%2$s) by %3$s."
+msgstr "টিকিট \"%1$s\" (%2$s) থেকে %3$s আলাদা করেছেন।"
+
+#: includes/Tickets/TicketService.php:770
+#. translators: 1: number of messages, 2: new ticket subject, 3: new ticket id, 4: agent name
+#, php-format
+msgid "%1$d message was moved to the new ticket \"%2$s\" (%3$s) by %4$s."
+msgid_plural "%1$d messages were moved to the new ticket \"%2$s\" (%3$s) by %4$s."
+msgstr[0] "%4$s %1$dটি বার্তা নতুন টিকিট \"%2$s\" (%3$s)-এ সরিয়েছেন।"
+msgstr[1] "%4$s %1$dটি বার্তা নতুন টিকিট \"%2$s\" (%3$s)-এ সরিয়েছেন।"
+
+#: includes/Tickets/TicketService.php:792
+#. translators: 1: original ticket id, 2: new ticket id
+#, php-format
+msgid "Ticket %1$s split, new ticket %2$s"
+msgstr "টিকিট %1$s আলাদা করা হয়েছে, নতুন টিকিট %2$s"
+
+#: includes/Tickets/TicketService.php:828
+msgid "An imported ticket needs a unique key."
+msgstr "আমদানি করা টিকিটের একটি অনন্য কী দরকার।"
+
+#: includes/Tickets/TicketService.php:841
+msgid "The customer email address is not valid."
+msgstr "গ্রাহকের ইমেইল ঠিকানাটি সঠিক নয়।"
+
+#: includes/Tickets/TicketService.php:870
+msgid "An imported ticket needs at least one message."
+msgstr "আমদানি করা টিকিটে অন্তত একটি বার্তা থাকতে হবে।"
+
+#: includes/Tickets/TicketService.php:896
+msgid "(no subject)"
+msgstr "(বিষয় নেই)"
+
+#: includes/Tickets/TicketService.php:939
+#. translators: %d: number of tickets deleted
+#, php-format
+msgid "%d ticket(s) deleted in bulk"
+msgstr "একসাথে %dটি টিকিট মোছা হয়েছে"
+
+#: includes/Tickets/TicketService.php:987
+#. translators: 1: number of tickets updated, 2: status
+#, php-format
+msgid "%1$d ticket(s) set to %2$s in bulk"
+msgstr "একসাথে %1$dটি টিকিট %2$s করা হয়েছে"
+
+#: includes/Tickets/TicketService.php:1079
+msgid "Ticket unassigned"
+msgstr "টিকিটের দায়িত্ব সরানো হয়েছে"
+
+#: includes/Tickets/TicketService.php:1088
+msgid "That user is not a support agent."
+msgstr "এই ব্যবহারকারী সাপোর্ট এজেন্ট নন।"
+
+#: includes/Tickets/TicketService.php:1101
+#. translators: %s: agent display name
+#, php-format
+msgid "Ticket assigned to %s"
+msgstr "টিকিটের দায়িত্ব %s-কে দেওয়া হয়েছে"
+
+#: includes/Tickets/TicketService.php:1134
+msgid "Order unlinked from ticket"
+msgstr "টিকিট থেকে অর্ডার বিচ্ছিন্ন করা হয়েছে"
+
+#: includes/Tickets/TicketService.php:1157
+#. translators: %d: order id
+#, php-format
+msgid "Order #%d linked to ticket"
+msgstr "অর্ডার #%d টিকিটের সাথে যুক্ত হয়েছে"
+
+#: includes/Tickets/TicketService.php:1186
+#: includes/Tickets/TicketService.php:1266
+msgid "This ticket has no linked order."
+msgstr "এই টিকিটের সাথে কোনো অর্ডার যুক্ত নেই।"
+
+#: includes/Tickets/TicketService.php:1200
+#. translators: 1: refunded amount, 2: currency code, 3: order id
+#, php-format
+msgid "Refund of %1$s %2$s issued on order #%3$d via the payment gateway."
+msgstr "পেমেন্ট গেটওয়ের মাধ্যমে অর্ডার #%3$d-এ %1$s %2$s রিফান্ড দেওয়া হয়েছে।"
+
+#: includes/Tickets/TicketService.php:1207
+#. translators: 1: refunded amount, 2: currency code, 3: order id
+#, php-format
+msgid "Refund of %1$s %2$s recorded on order #%3$d. This order's payment method doesn't support automatic refunds — process the actual payment return manually if one is owed."
+msgstr "অর্ডার #%3$d-এ %1$s %2$s রিফান্ড লিখে রাখা হয়েছে। এই অর্ডারের পেমেন্ট পদ্ধতি স্বয়ংক্রিয় রিফান্ড সমর্থন করে না — টাকা ফেরত দেওয়ার থাকলে তা নিজে করুন।"
+
+#: includes/Tickets/TicketService.php:1226
+#. translators: 1: order id, 2: ticket id
+#, php-format
+msgid "Refund issued on order #%1$d from ticket %2$s"
+msgstr "টিকিট %2$s থেকে অর্ডার #%1$d-এ রিফান্ড দেওয়া হয়েছে"
+
+#: includes/Tickets/TicketService.php:1282
+#. translators: %s: customer email
+#, php-format
+msgid "Invoice email resent to %s."
+msgstr "ইনভয়েস ইমেইল আবার %s-এ পাঠানো হয়েছে।"
+
+#: includes/Tickets/TicketService.php:1295
+#. translators: 1: order id, 2: ticket id
+#, php-format
+msgid "Invoice resent for order #%1$d from ticket %2$s"
+msgstr "টিকিট %2$s থেকে অর্ডার #%1$d-এর ইনভয়েস আবার পাঠানো হয়েছে"
+
+#: includes/Tickets/TicketService.php:1342
+msgid "You can only link your own orders."
+msgstr "আপনি শুধু নিজের অর্ডার যুক্ত করতে পারেন।"
+
+#: includes/Widget/Account.php:124
+#: includes/Widget/Account.php:148
+#: includes/Widget/Frontend.php:138
+msgid "Support"
+msgstr "সাপোর্ট"
+
+#: includes/Widget/Account.php:199
+msgid "Get help"
+msgstr "সাহায্য নিন"
+
+#: includes/Widget/Account.php:222
+msgid "Get help with this order"
+msgstr "এই অর্ডার নিয়ে সাহায্য নিন"
+
+#: includes/Widget/Embed.php:51
+msgid "Please turn on JavaScript to see and send support messages."
+msgstr "সাপোর্টের বার্তা দেখতে ও পাঠাতে JavaScript চালু করুন।"
+
+#: includes/Widget/Embed.php:101
+#: assets/admin/blocks.js:1
+msgid "Deskovi support"
+msgstr "Deskovi সাপোর্ট"
+
+#: includes/Widget/Frontend.php:139
+msgid "These articles may answer your question"
+msgstr "এই নিবন্ধগুলোতে আপনার প্রশ্নের উত্তর থাকতে পারে"
+
+#: includes/Widget/Frontend.php:140
+msgid "Browse all help articles"
+msgstr "সব সহায়তা নিবন্ধ দেখুন"
+
+#: includes/Widget/Frontend.php:141
+msgid "(opens in a new tab)"
+msgstr "(নতুন ট্যাবে খোলে)"
+
+#: includes/Widget/Frontend.php:142
+msgid "Close"
+msgstr "বন্ধ করুন"
+
+#: includes/Widget/Frontend.php:143
+msgid "Your tickets"
+msgstr "আপনার টিকিট"
+
+#: includes/Widget/Frontend.php:144
+#: assets/admin/index.js:4
+#: assets/admin/index.js:8
+msgid "New ticket"
+msgstr "নতুন টিকিট"
+
+#: includes/Widget/Frontend.php:146
+#: assets/admin/index.js:1
+#: assets/admin/index.js:13
+msgid "Message"
+msgstr "বার্তা"
+
+#: includes/Widget/Frontend.php:147
+#: assets/admin/index.js:8
+#: assets/admin/index.js:13
+msgid "Category"
+msgstr "বিভাগ"
+
+#: includes/Widget/Frontend.php:148
+msgid "Related order"
+msgstr "সংশ্লিষ্ট অর্ডার"
+
+#: includes/Widget/Frontend.php:149
+msgid "No order"
+msgstr "কোনো অর্ডার নয়"
+
+#: includes/Widget/Frontend.php:150
+msgid "Send"
+msgstr "পাঠান"
+
+#: includes/Widget/Frontend.php:151
+#: assets/admin/index.js:13
+msgid "Reply"
+msgstr "উত্তর দিন"
+
+#: includes/Widget/Frontend.php:152
+#: assets/admin/index.js:7
+msgid "Back"
+msgstr "ফিরে যান"
+
+#: includes/Widget/Frontend.php:153
+#: assets/admin/index.js:5
+#: assets/admin/index.js:7
+#: assets/admin/index.js:12
+msgid "Loading…"
+msgstr "লোড হচ্ছে…"
+
+#: includes/Widget/Frontend.php:154
+msgid "No tickets yet."
+msgstr "এখনো কোনো টিকিট নেই।"
+
+#: includes/Widget/Frontend.php:155
+msgid "Get support"
+msgstr "সাপোর্ট নিন"
+
+#: includes/Widget/Frontend.php:156
+msgid "Log in, or continue with your order number and billing email."
+msgstr "লগইন করুন, অথবা আপনার অর্ডার নম্বর ও বিলিং ইমেইল দিয়ে এগিয়ে যান।"
+
+#: includes/Widget/Frontend.php:157
+msgid "Log in"
+msgstr "লগইন"
+
+#: includes/Widget/Frontend.php:158
+msgid "Continue with order"
+msgstr "অর্ডার দিয়ে এগিয়ে যান"
+
+#: includes/Widget/Frontend.php:159
+msgid "Order number"
+msgstr "অর্ডার নম্বর"
+
+#: includes/Widget/Frontend.php:160
+msgid "Billing email"
+msgstr "বিলিং ইমেইল"
+
+#: includes/Widget/Frontend.php:161
+msgid "Verification code"
+msgstr "যাচাই কোড"
+
+#: includes/Widget/Frontend.php:162
+msgid "Send code"
+msgstr "কোড পাঠান"
+
+#: includes/Widget/Frontend.php:163
+msgid "Verify"
+msgstr "যাচাই করুন"
+
+#: includes/Widget/Frontend.php:164
+msgid "Check your email for a one-time code."
+msgstr "এককালীন কোডের জন্য আপনার ইমেইল দেখুন।"
+
+#: includes/Widget/Frontend.php:165
+msgid "Something went wrong. Please try again."
+msgstr "কিছু একটা সমস্যা হয়েছে। আবার চেষ্টা করুন।"
+
+#: includes/Widget/Frontend.php:166
+#: assets/admin/index.js:13
+msgid "Create ticket"
+msgstr "টিকিট তৈরি করুন"
+
+#: includes/Widget/Frontend.php:167
+#: assets/admin/index.js:1
+#: assets/admin/index.js:7
+#: assets/admin/index.js:8
+#: assets/admin/index.js:11
+msgid "Open"
+msgstr "খোলা"
+
+#: includes/Widget/Frontend.php:168
+msgid "Unread"
+msgstr "অপঠিত"
+
+#: includes/Widget/Frontend.php:169
+msgid "Your orders"
+msgstr "আপনার অর্ডার"
+
+#: includes/Widget/Frontend.php:170
+msgid "Order details"
+msgstr "অর্ডারের বিবরণ"
+
+#: includes/Widget/Frontend.php:171
+msgid "Tracking"
+msgstr "ট্র্যাকিং"
+
+#: includes/Widget/Frontend.php:172
+msgid "No tracking number yet."
+msgstr "এখনো কোনো ট্র্যাকিং নম্বর নেই।"
+
+#: includes/Widget/Frontend.php:173
+msgid "View order / invoice"
+msgstr "অর্ডার / ইনভয়েস দেখুন"
+
+#: includes/Widget/Frontend.php:174
+msgid "Request return"
+msgstr "ফেরতের অনুরোধ"
+
+#: includes/Widget/Frontend.php:175
+msgid "Request cancel"
+msgstr "বাতিলের অনুরোধ"
+
+#: includes/Widget/Frontend.php:176
+msgid "No recent orders."
+msgstr "সাম্প্রতিক কোনো অর্ডার নেই।"
+
+#: includes/Widget/Frontend.php:178
+#. translators: %s: order number
+#, php-format
+msgid "Help with order #%s"
+msgstr "অর্ডার #%s নিয়ে সাহায্য"
+
+#: includes/Widget/Frontend.php:179
+msgid "Earlier tickets about this order"
+msgstr "এই অর্ডার নিয়ে আগের টিকিট"
+
+#: includes/Widget/Frontend.php:180
+msgid "required"
+msgstr "আবশ্যক"
+
+#: includes/Widget/Frontend.php:181
+msgid "Choose…"
+msgstr "বেছে নিন…"
+
+#: includes/Widget/Settings.php:79
+msgid "Invalid widget placement."
+msgstr "উইজেটের অবস্থান সঠিক নয়।"
+
+#: includes/Widget/Settings.php:92
+msgid "Invalid widget theme."
+msgstr "উইজেটের থিম সঠিক নয়।"
+
+#: assets/admin/blocks.js:1
+msgid "Customers see their tickets, reply and open new ones. Guests can log in or continue with their order number and billing email."
+msgstr "গ্রাহকেরা তাদের টিকিট দেখেন, উত্তর দেন এবং নতুন টিকিট খোলেন। অতিথিরা লগইন করতে পারেন, অথবা অর্ডার নম্বর ও বিলিং ইমেইল দিয়ে এগোতে পারেন।"
+
+#: assets/admin/blocks.js:1
+msgid "support"
+msgstr "সাপোর্ট"
+
+#: assets/admin/blocks.js:1
+msgid "tickets"
+msgstr "টিকিট"
+
+#: assets/admin/blocks.js:1
+msgid "help"
+msgstr "সাহায্য"
+
+#: assets/admin/blocks.js:1
+#: assets/admin/index.js:13
+msgid "Settings"
+msgstr "সেটিংস"
+
+#: assets/admin/blocks.js:1
+msgid "Start on"
+msgstr "শুরুতে দেখাবে"
+
+#: assets/admin/blocks.js:1
+msgid "Their tickets"
+msgstr "তাদের টিকিট"
+
+#: assets/admin/blocks.js:1
+msgid "New ticket form"
+msgstr "নতুন টিকিটের ফর্ম"
+
+#: assets/admin/blocks.js:1
+msgid "Shows the new ticket form here on the live page."
+msgstr "লাইভ পেজে এখানে নতুন টিকিটের ফর্ম দেখায়।"
+
+#: assets/admin/blocks.js:1
+msgid "Shows the customer's tickets here on the live page."
+msgstr "লাইভ পেজে এখানে গ্রাহকের টিকিটগুলো দেখায়।"
+
+#: assets/admin/blocks.js:1
+msgid "Your help articles grouped by topic, with a search box. Customers can find an answer before they write to you."
+msgstr "বিষয় অনুযায়ী সাজানো আপনার সহায়তা নিবন্ধ, সাথে একটি খোঁজার বাক্স। গ্রাহকেরা আপনাকে লেখার আগেই উত্তর খুঁজে পেতে পারেন।"
+
+#: assets/admin/blocks.js:1
+msgid "knowledge base"
+msgstr "জ্ঞানভান্ডার"
+
+#: assets/admin/blocks.js:1
+msgid "faq"
+msgstr "প্রশ্নোত্তর"
+
+#: assets/admin/blocks.js:1
+msgid "Shows your published help articles by topic, with a search box, on the live page. Write articles under Deskovi → Help articles."
+msgstr "লাইভ পেজে বিষয় অনুযায়ী আপনার প্রকাশিত সহায়তা নিবন্ধ ও একটি খোঁজার বাক্স দেখায়। নিবন্ধ লিখুন Deskovi → সহায়তা নিবন্ধ-এ।"
+
+#: assets/admin/blocks.js:1
+msgid "A search box for your help articles. Results open on your help center page."
+msgstr "আপনার সহায়তা নিবন্ধের জন্য একটি খোঁজার বাক্স। ফলাফল আপনার সহায়তা কেন্দ্রের পেজে খোলে।"
+
+#: assets/admin/blocks.js:1
+msgid "search"
+msgstr "খোঁজ"
+
+#: assets/admin/blocks.js:1
+msgid "Shows a search box on the live page. It needs a help center page, chosen under Deskovi → Help center."
+msgstr "লাইভ পেজে একটি খোঁজার বাক্স দেখায়। এর জন্য একটি সহায়তা কেন্দ্রের পেজ দরকার, যা Deskovi → সহায়তা কেন্দ্র-এ বেছে নিতে হয়।"
+
+#: assets/admin/index.js:1
+msgid "Dismiss"
+msgstr "সরিয়ে দিন"
+
+#: assets/admin/index.js:1
+msgid "Failed to load activity."
+msgstr "কার্যকলাপ লোড করা যায়নি।"
+
+#: assets/admin/index.js:1
+msgid "No activity data."
+msgstr "কার্যকলাপের কোনো তথ্য নেই।"
+
+#: assets/admin/index.js:1
+#: assets/admin/index.js:13
+msgid "Activity"
+msgstr "কার্যকলাপ"
+
+#: assets/admin/index.js:1
+msgid "A running log of ticket and account events on this site."
+msgstr "এই সাইটের টিকিট ও অ্যাকাউন্টের ঘটনার চলমান লগ।"
+
+#: assets/admin/index.js:1
+msgid "When"
+msgstr "কখন"
+
+#: assets/admin/index.js:1
+msgid "Type"
+msgstr "ধরন"
+
+#: assets/admin/index.js:1
+msgid "Event"
+msgstr "ঘটনা"
+
+#: assets/admin/index.js:1
+msgid "Result"
+msgstr "ফলাফল"
+
+#: assets/admin/index.js:1
+msgid "Failed to load diagnostics."
+msgstr "ডায়াগনস্টিকস লোড করা যায়নি।"
+
+#: assets/admin/index.js:1
+msgid "Pass"
+msgstr "পাস"
+
+#: assets/admin/index.js:1
+msgid "OK"
+msgstr "ঠিক আছে"
+
+#: assets/admin/index.js:1
+msgid "Fail"
+msgstr "ব্যর্থ"
+
+#: assets/admin/index.js:1
+msgid "Info"
+msgstr "তথ্য"
+
+#: assets/admin/index.js:1
+#: assets/admin/index.js:7
+#: assets/admin/index.js:13
+msgid "Diagnostics"
+msgstr "ডায়াগনস্টিকস"
+
+#: assets/admin/index.js:1
+msgid "Support-safe environment snapshot. Share intentionally — never automatic full log upload."
+msgstr "সাপোর্টের জন্য নিরাপদ পরিবেশের সংক্ষিপ্ত চিত্র। জেনেবুঝে শেয়ার করুন — পুরো লগ কখনো নিজে থেকে আপলোড হয় না।"
+
+#: assets/admin/index.js:1
+msgid "Report copied to clipboard."
+msgstr "রিপোর্ট ক্লিপবোর্ডে কপি হয়েছে।"
+
+#: assets/admin/index.js:1
+msgid "Could not copy report."
+msgstr "রিপোর্ট কপি করা যায়নি।"
+
+#: assets/admin/index.js:1
+msgid "Copy report"
+msgstr "রিপোর্ট কপি করুন"
+
+#: assets/admin/index.js:1
+msgid "Diagnostics refreshed."
+msgstr "ডায়াগনস্টিকস রিফ্রেশ হয়েছে।"
+
+#: assets/admin/index.js:1
+msgid "Run health check"
+msgstr "স্বাস্থ্য পরীক্ষা চালান"
+
+#: assets/admin/index.js:1
+msgid "Check"
+msgstr "পরীক্ষা"
+
+#: assets/admin/index.js:1
+msgid "Value"
+msgstr "মান"
+
+#: assets/admin/index.js:1
+msgid "Active theme"
+msgstr "সক্রিয় থিম"
+
+#: assets/admin/index.js:1
+msgid "Sanitized recent errors"
+msgstr "সাম্প্রতিক ত্রুটি (সংবেদনশীল তথ্য বাদে)"
+
+#: assets/admin/index.js:1
+msgid "No diagnostic errors recorded."
+msgstr "কোনো ডায়াগনস্টিক ত্রুটি লেখা হয়নি।"
+
+#: assets/admin/index.js:1
+msgid "Time"
+msgstr "সময়"
+
+#: assets/admin/index.js:1
+msgid "Code"
+msgstr "কোড"
+
+#: assets/admin/index.js:1
+msgid "Email channel"
+msgstr "ইমেইল চ্যানেল"
+
+#: assets/admin/index.js:1
+msgid "Customers write to your support address and the mail becomes a ticket. Your replies go back as email and thread with the customer’s own mail."
+msgstr "গ্রাহকেরা আপনার সাপোর্ট ঠিকানায় লেখেন এবং মেইলটি টিকিট হয়ে যায়। আপনার উত্তর ইমেইল হিসেবে ফিরে যায় এবং গ্রাহকের নিজের মেইলের সাথে একই থ্রেডে থাকে।"
+
+#: assets/admin/index.js:1
+msgid "Gmail / Google Workspace, Microsoft 365 / Outlook or any IMAP mailbox, with your own app, no relay server"
+msgstr "Gmail / Google Workspace, Microsoft 365 / Outlook বা যেকোনো IMAP মেইলবক্স, আপনার নিজের অ্যাপ দিয়ে, কোনো রিলে সার্ভার ছাড়াই"
+
+#: assets/admin/index.js:1
+msgid "Replies are matched to the right ticket, quoted history and signatures are removed, attachments are saved"
+msgstr "উত্তর সঠিক টিকিটে মেলানো হয়, উদ্ধৃত ইতিহাস ও সিগনেচার বাদ যায়, সংযুক্তি সংরক্ষিত হয়"
+
+#: assets/admin/index.js:1
+msgid "Agents can answer a notification by replying to the email"
+msgstr "এজেন্টরা নোটিফিকেশন ইমেইলের উত্তর দিয়েই জবাব দিতে পারেন"
+
+#: assets/admin/index.js:1
+msgid "Automation"
+msgstr "অটোমেশন"
+
+#: assets/admin/index.js:1
+msgid "Rules that assign, prioritise and annotate tickets for you when something happens."
+msgstr "কিছু ঘটলে যে নিয়মগুলো আপনার হয়ে টিকিটের দায়িত্ব দেয়, অগ্রাধিকার ঠিক করে এবং নোট যোগ করে।"
+
+#: assets/admin/index.js:1
+msgid "Assign to one agent, in turn, or to whoever has the fewest open tickets"
+msgstr "একজন এজেন্টকে, পালাক্রমে, অথবা যার খোলা টিকিট সবচেয়ে কম তাকে দায়িত্ব দিন"
+
+#: assets/admin/index.js:1
+msgid "Practice mode shows what a rule would do before it changes anything"
+msgstr "অনুশীলন মোডে কিছু বদলানোর আগেই দেখায় একটি নিয়ম কী করত"
+
+#: assets/admin/index.js:1
+msgid "Rules never email customers, refund or delete anything"
+msgstr "নিয়ম কখনো গ্রাহককে ইমেইল করে না, রিফান্ড দেয় না বা কিছু মোছে না"
+
+#: assets/admin/index.js:1
+msgid "Tags"
+msgstr "ট্যাগ"
+
+#: assets/admin/index.js:1
+msgid "Put your own labels on tickets and find them again."
+msgstr "টিকিটে নিজের লেবেল দিন এবং পরে আবার খুঁজে নিন।"
+
+#: assets/admin/index.js:1
+msgid "Labels such as “vip” or “damaged-item”, shown in the ticket list"
+msgstr "“vip” বা “damaged-item”-এর মতো লেবেল, টিকিট তালিকায় দেখা যায়"
+
+#: assets/admin/index.js:1
+msgid "Filter the list by tag, save it as a view, and let automation rules add tags"
+msgstr "ট্যাগ দিয়ে তালিকা ফিল্টার করুন, ভিউ হিসেবে সংরক্ষণ করুন, এবং অটোমেশন নিয়ম দিয়ে ট্যাগ যোগ করান"
+
+#: assets/admin/index.js:1
+msgid "Custom fields"
+msgstr "কাস্টম ফিল্ড"
+
+#: assets/admin/index.js:1
+msgid "Add your own details to tickets, such as the return reason or the carrier."
+msgstr "টিকিটে নিজের তথ্য যোগ করুন, যেমন ফেরতের কারণ বা কুরিয়ার।"
+
+#: assets/admin/index.js:1
+msgid "Text, number, dropdown, checkbox and date fields that only your team sees"
+msgstr "লেখা, সংখ্যা, ড্রপডাউন, চেকবক্স ও তারিখের ফিল্ড, যা শুধু আপনার দল দেখে"
+
+#: assets/admin/index.js:1
+msgid "They move with a merge and are deleted with the ticket"
+msgstr "একত্রিত করলে এগুলো সাথে যায় এবং টিকিটের সাথে মুছে যায়"
+
+#: assets/admin/index.js:1
+msgid "Roles & permissions"
+msgstr "ভূমিকা ও অনুমতি"
+
+#: assets/admin/index.js:1
+msgid "Decide which role may refund, see reports, set up rules or manage mailboxes."
+msgstr "কোন ভূমিকা রিফান্ড দিতে, রিপোর্ট দেখতে, নিয়ম সাজাতে বা মেইলবক্স সামলাতে পারবে তা ঠিক করুন।"
+
+#: assets/admin/index.js:1
+msgid "A Support Manager role next to the Support Agent role"
+msgstr "সাপোর্ট এজেন্টের পাশাপাশি একটি সাপোর্ট ম্যানেজার ভূমিকা"
+
+#: assets/admin/index.js:1
+msgid "One table that shows what every role may do"
+msgstr "একটি টেবিলে দেখা যায় প্রতিটি ভূমিকা কী কী করতে পারে"
+
+#: assets/admin/index.js:1
+msgid "Response times (SLA)"
+msgstr "উত্তরের সময় (SLA)"
+
+#: assets/admin/index.js:1
+msgid "First-reply and resolution targets per priority, counted in your working hours."
+msgstr "প্রতিটি অগ্রাধিকারের জন্য প্রথম উত্তর ও সমাধানের লক্ষ্য, আপনার কাজের সময় ধরে গোনা।"
+
+#: assets/admin/index.js:1
+msgid "Timers on every ticket and a “Needs attention” queue"
+msgstr "প্রতিটি টিকিটে টাইমার এবং একটি “মনোযোগ দরকার” তালিকা"
+
+#: assets/admin/index.js:1
+msgid "The clock can pause while you wait for the customer"
+msgstr "গ্রাহকের অপেক্ষায় থাকার সময় ঘড়ি থামতে পারে"
+
+#: assets/admin/index.js:1
+msgid "One-time warning and breach emails to your team"
+msgstr "আপনার দলকে একবারের সতর্কতা ও সময়সীমা পেরোনোর ইমেইল"
+
+#: assets/admin/index.js:1
+msgid "Team tools"
+msgstr "দলের টুল"
+
+#: assets/admin/index.js:1
+msgid "Work on tickets together without stepping on each other."
+msgstr "একে অপরের কাজে বাধা না দিয়ে একসাথে টিকিটে কাজ করুন।"
+
+#: assets/admin/index.js:1
+msgid "A notice when a colleague has the same ticket open or is writing a reply"
+msgstr "কোনো সহকর্মী একই টিকিট খুলে রাখলে বা উত্তর লিখলে নোটিশ"
+
+#: assets/admin/index.js:1
+msgid "@mentions in internal notes, reply drafts, and handover with a note"
+msgstr "অভ্যন্তরীণ নোটে @mention, উত্তরের খসড়া, এবং নোটসহ দায়িত্ব হস্তান্তর"
+
+#: assets/admin/index.js:1
+msgid "Star and watch tickets, log the time you spend, and work from the keyboard"
+msgstr "টিকিটে তারা দিন ও নজর রাখুন, কাজের সময় লিখে রাখুন, আর কিবোর্ড দিয়ে কাজ করুন"
+
+#: assets/admin/index.js:1
+msgid "Order tools"
+msgstr "অর্ডারের টুল"
+
+#: assets/admin/index.js:1
+msgid "Do more with the order without leaving the ticket."
+msgstr "টিকিট না ছেড়েই অর্ডার নিয়ে আরও কাজ করুন।"
+
+#: assets/admin/index.js:1
+msgid "Refund chosen items or an amount, change the status, cancel, add a note or fix the shipping address"
+msgstr "বাছাই করা পণ্য বা নির্দিষ্ট অঙ্ক রিফান্ড করুন, অবস্থা বদলান, বাতিল করুন, নোট যোগ করুন বা শিপিং ঠিকানা ঠিক করুন"
+
+#: assets/admin/index.js:1
+msgid "A customer card with lifetime value, orders and earlier tickets"
+msgstr "আজীবন মূল্য, অর্ডার ও আগের টিকিটসহ গ্রাহকের কার্ড"
+
+#: assets/admin/index.js:1
+msgid "Send a replacement order or a one-time coupon"
+msgstr "বদলি অর্ডার বা এককালীন কুপন পাঠান"
+
+#: assets/admin/index.js:1
+msgid "Import tickets"
+msgstr "টিকিট আমদানি"
+
+#: assets/admin/index.js:1
+msgid "Move your history from another helpdesk without emailing a single customer."
+msgstr "একজন গ্রাহককেও ইমেইল না করে অন্য হেল্পডেস্ক থেকে আপনার ইতিহাস নিয়ে আসুন।"
+
+#: assets/admin/index.js:1
+msgid "Bring in a CSV export from Help Scout, Zendesk, Freshdesk and others"
+msgstr "Help Scout, Zendesk, Freshdesk ও অন্যান্য থেকে CSV এক্সপোর্ট নিয়ে আসুন"
+
+#: assets/admin/index.js:1
+msgid "Check first, keep the original dates and tags, and never import the same ticket twice"
+msgstr "আগে যাচাই করুন, মূল তারিখ ও ট্যাগ রাখুন, এবং একই টিকিট কখনো দুবার আমদানি করবেন না"
+
+#: assets/admin/index.js:1
+msgid "Connections and API"
+msgstr "সংযোগ ও API"
+
+#: assets/admin/index.js:1
+msgid "Tell the other tools you use what happens in your helpdesk."
+msgstr "আপনার হেল্পডেস্কে কী ঘটছে তা আপনার ব্যবহার করা অন্য টুলগুলোকে জানান।"
+
+#: assets/admin/index.js:1
+msgid "Signed webhooks for Zapier, Make or your CRM, and messages to Slack, Discord, Teams or Telegram"
+msgstr "Zapier, Make বা আপনার CRM-এর জন্য স্বাক্ষরিত ওয়েবহুক, এবং Slack, Discord, Teams বা Telegram-এ বার্তা"
+
+#: assets/admin/index.js:1
+msgid "A REST API with read and write keys, a customer lookup for your CRM, and a hook for your own code"
+msgstr "পড়া ও লেখার কী-সহ একটি REST API, আপনার CRM-এর জন্য গ্রাহক খোঁজা, এবং আপনার নিজের কোডের জন্য একটি হুক"
+
+#: assets/admin/index.js:1
+msgid "Self-service"
+msgstr "স্ব-সহায়তা"
+
+#: assets/admin/index.js:1
+msgid "Before a customer sends a ticket, the chat widget shows where their order is and pages of your store that may already answer the question."
+msgstr "গ্রাহক টিকিট পাঠানোর আগে চ্যাট উইজেট দেখায় তাদের অর্ডার কোথায় আছে এবং আপনার স্টোরের কোন পেজে হয়তো প্রশ্নের উত্তর আগেই আছে।"
+
+#: assets/admin/index.js:1
+msgid "Order status and tracking for the customer’s own order"
+msgstr "গ্রাহকের নিজের অর্ডারের অবস্থা ও ট্র্যাকিং"
+
+#: assets/admin/index.js:1
+msgid "Suggested public pages, then “Did this answer your question?”"
+msgstr "প্রস্তাবিত সর্বজনীন পেজ, তারপর “এতে কি আপনার প্রশ্নের উত্তর মিলেছে?”"
+
+#: assets/admin/index.js:1
+msgid "AI assistant"
+msgstr "AI সহকারী"
+
+#: assets/admin/index.js:1
+msgid "Order-aware reply drafts, summaries, translation and suggestions inside the ticket, with your own OpenAI or Anthropic key."
+msgstr "আপনার নিজের OpenAI বা Anthropic কী দিয়ে টিকিটের ভেতরেই অর্ডার-সচেতন উত্তরের খসড়া, সারাংশ, অনুবাদ ও পরামর্শ।"
+
+#: assets/admin/index.js:1
+msgid "Customer details are masked before anything leaves your site"
+msgstr "আপনার সাইট থেকে কিছু বের হওয়ার আগে গ্রাহকের তথ্য ঢেকে দেওয়া হয়"
+
+#: assets/admin/index.js:1
+msgid "Drafts only: nothing is sent or changed unless an agent does it"
+msgstr "শুধু খসড়া: এজেন্ট না করলে কিছুই পাঠানো বা বদলানো হয় না"
+
+#: assets/admin/index.js:1
+msgid "Reports and satisfaction"
+msgstr "রিপোর্ট ও সন্তুষ্টি"
+
+#: assets/admin/index.js:1
+msgid "How fast you answer, what is waiting, who is busy and how customers feel, plus store views such as tickets per product."
+msgstr "কত দ্রুত উত্তর দেন, কী অপেক্ষায় আছে, কে ব্যস্ত এবং গ্রাহকেরা কেমন বোধ করছেন, সাথে পণ্যপ্রতি টিকিটের মতো স্টোরের তথ্য।"
+
+#: assets/admin/index.js:1
+msgid "Optional one-click satisfaction survey when a ticket is resolved"
+msgstr "টিকিট সমাধান হলে ঐচ্ছিক এক ক্লিকের সন্তুষ্টি জরিপ"
+
+#: assets/admin/index.js:1
+msgid "Weekly or monthly summary email and optional deletion of old tickets"
+msgstr "সাপ্তাহিক বা মাসিক সারাংশ ইমেইল এবং পুরোনো টিকিট মোছার ঐচ্ছিক ব্যবস্থা"
+
+#: assets/admin/index.js:1
+msgid "Deskovi Pro"
+msgstr "Deskovi Pro"
+
+#: assets/admin/index.js:1
+msgid "A separate add-on for stores with more tickets to handle. It works on top of this plugin and keeps everything on your own site."
+msgstr "বেশি টিকিট সামলাতে হয় এমন স্টোরের জন্য আলাদা একটি অ্যাড-অন। এটি এই প্লাগইনের ওপরে কাজ করে এবং সবকিছু আপনার নিজের সাইটেই রাখে।"
+
+#: assets/admin/index.js:1
+msgid "Learn more"
+msgstr "আরও জানুন"
+
+#: assets/admin/index.js:1
+msgid "Pro"
+msgstr "Pro"
+
+#: assets/admin/index.js:1
+msgid "Everything in Deskovi (free) keeps working as it is. Installing Deskovi Pro turns these features on and replaces this page with their settings."
+msgstr "Deskovi (ফ্রি)-এর সবকিছু আগের মতোই চলবে। Deskovi Pro ইনস্টল করলে এই ফিচারগুলো চালু হয় এবং এই পেজের জায়গায় তাদের সেটিংস আসে।"
+
+#: assets/admin/index.js:1
+msgid "Support tickets"
+msgstr "সাপোর্ট টিকিট"
+
+#: assets/admin/index.js:1
+msgid "Customers open tickets, logged in or as a verified guest. Every ticket has a conversation, a status (Open, Pending, Resolved, Closed) and optional attachments."
+msgstr "গ্রাহকেরা লগইন করে বা যাচাই করা অতিথি হিসেবে টিকিট খোলেন। প্রতিটি টিকিটে একটি কথোপকথন, একটি অবস্থা (খোলা, অপেক্ষমাণ, সমাধান হয়েছে, বন্ধ) এবং ঐচ্ছিক সংযুক্তি থাকে।"
+
+#: assets/admin/index.js:1
+msgid "Order-aware support"
+msgstr "অর্ডার-সচেতন সাপোর্ট"
+
+#: assets/admin/index.js:1
+msgid "Link a ticket to a WooCommerce order and see its items, total, shipping, status and timeline beside the conversation."
+msgstr "টিকিটকে একটি WooCommerce অর্ডারের সাথে যুক্ত করুন এবং কথোপকথনের পাশেই তার পণ্য, মোট মূল্য, শিপিং, অবস্থা ও সময়রেখা দেখুন।"
+
+#: assets/admin/index.js:1
+msgid "Refunds from a ticket"
+msgstr "টিকিট থেকে রিফান্ড"
+
+#: assets/admin/index.js:1
+msgid "Issue a full or partial refund, or resend the order invoice email, without opening the order."
+msgstr "অর্ডার না খুলেই পুরো বা আংশিক রিফান্ড দিন, অথবা অর্ডারের ইনভয়েস ইমেইল আবার পাঠান।"
+
+#: assets/admin/index.js:1
+msgid "Filters and saved views"
+msgstr "ফিল্টার ও সংরক্ষিত ভিউ"
+
+#: assets/admin/index.js:1
+msgid "Narrow the ticket list by status, priority, category, assignee or search, and save a combination as a view you can open with one click."
+msgstr "অবস্থা, অগ্রাধিকার, বিভাগ, দায়িত্বপ্রাপ্ত ব্যক্তি বা খোঁজ দিয়ে টিকিট তালিকা ছোট করুন, এবং একটি সমন্বয় ভিউ হিসেবে সংরক্ষণ করে এক ক্লিকে খুলুন।"
+
+#: assets/admin/index.js:1
+msgid "Merge duplicate tickets"
+msgstr "ডুপ্লিকেট টিকিট একত্রিত করুন"
+
+#: assets/admin/index.js:1
+msgid "When a customer writes twice about the same thing, merge one ticket into the other: every message and file moves, and the conversation stays in one place."
+msgstr "একই বিষয়ে গ্রাহক দুবার লিখলে একটি টিকিটকে অন্যটির সাথে একত্রিত করুন: সব বার্তা ও ফাইল সরে যায়, এবং কথোপকথন এক জায়গায় থাকে।"
+
+#: assets/admin/index.js:1
+msgid "Priority and assignment"
+msgstr "অগ্রাধিকার ও দায়িত্ব"
+
+#: assets/admin/index.js:1
+msgid "Mark tickets Low, Normal, High or Urgent, hand them to an agent, and filter by Unassigned or Assigned to me."
+msgstr "টিকিটকে কম, সাধারণ, বেশি বা জরুরি চিহ্নিত করুন, একজন এজেন্টকে দিন, এবং দায়িত্বহীন বা আমার দায়িত্বে দিয়ে ফিল্টার করুন।"
+
+#: assets/admin/index.js:1
+msgid "Internal notes"
+msgstr "অভ্যন্তরীণ নোট"
+
+#: assets/admin/index.js:1
+msgid "Leave a note only your team can see. It is never shown to the customer and its attachments stay private too."
+msgstr "শুধু আপনার দল দেখতে পায় এমন নোট রাখুন। এটি কখনো গ্রাহককে দেখানো হয় না এবং এর সংযুক্তিও গোপন থাকে।"
+
+#: assets/admin/index.js:1
+msgid "Canned replies"
+msgstr "তৈরি উত্তর"
+
+#: assets/admin/index.js:1
+msgid "Save reusable answers with placeholders such as {customer_name} and {order_id}, and insert one with a click."
+msgstr "{customer_name} ও {order_id}-এর মতো প্লেসহোল্ডারসহ বারবার ব্যবহারযোগ্য উত্তর সংরক্ষণ করুন, এবং এক ক্লিকে বসান।"
+
+#: assets/admin/index.js:1
+msgid "Write help articles in the WordPress editor, group them by topic and publish a help page with a search box. Matching articles also appear while a customer writes a new ticket."
+msgstr "WordPress এডিটরে সহায়তা নিবন্ধ লিখুন, বিষয় অনুযায়ী সাজান এবং খোঁজার বাক্সসহ একটি সহায়তা পেজ প্রকাশ করুন। গ্রাহক নতুন টিকিট লেখার সময় মিলে যাওয়া নিবন্ধগুলোও দেখা যায়।"
+
+#: assets/admin/index.js:1
+msgid "Attachments"
+msgstr "সংযুক্তি"
+
+#: assets/admin/index.js:1
+msgid "Customers and agents can attach JPG, PNG, GIF, WebP, PDF and TXT files, up to 5 MB each. Files are served only to people who may see the ticket."
+msgstr "গ্রাহক ও এজেন্টরা JPG, PNG, GIF, WebP, PDF ও TXT ফাইল সংযুক্ত করতে পারেন, প্রতিটি সর্বোচ্চ ৫ MB। ফাইল শুধু তারাই পান যারা টিকিটটি দেখতে পারেন।"
+
+#: assets/admin/index.js:1
+msgid "Bulk actions and CSV export"
+msgstr "একসাথে কাজ ও CSV এক্সপোর্ট"
+
+#: assets/admin/index.js:1
+msgid "Change the status of, or delete, many tickets at once. Export the list you are looking at to a spreadsheet."
+msgstr "একসাথে অনেক টিকিটের অবস্থা বদলান বা মুছুন। যে তালিকা দেখছেন তা স্প্রেডশিটে এক্সপোর্ট করুন।"
+
+#: assets/admin/index.js:1
+msgid "Email notifications"
+msgstr "ইমেইল নোটিফিকেশন"
+
+#: assets/admin/index.js:1
+msgid "Switch on or off the emails for a new ticket, a customer reply, an agent reply and an assignment. They are sent by WordPress itself."
+msgstr "নতুন টিকিট, গ্রাহকের উত্তর, এজেন্টের উত্তর ও দায়িত্ব দেওয়ার ইমেইল চালু বা বন্ধ করুন। এগুলো WordPress নিজেই পাঠায়।"
+
+#: assets/admin/index.js:1
+msgid "Storefront chat widget"
+msgstr "স্টোরের চ্যাট উইজেট"
+
+#: assets/admin/index.js:1
+msgid "A small launcher on your store. It loads only after it is clicked and never on the cart or checkout. Visitors who are not logged in confirm with a code sent to their email."
+msgstr "আপনার স্টোরে একটি ছোট লঞ্চার। এটি ক্লিক করার পরেই লোড হয় এবং কার্ট বা চেকআউটে কখনো আসে না। লগইন না করা ভিজিটররা তাদের ইমেইলে পাঠানো কোড দিয়ে নিশ্চিত করেন।"
+
+#: assets/admin/index.js:1
+#: assets/admin/index.js:7
+#: assets/admin/index.js:13
+msgid "Overview"
+msgstr "সারসংক্ষেপ"
+
+#: assets/admin/index.js:1
+msgid "One screen with what is open, pending and unassigned, how long the oldest ticket has been waiting, new tickets per day and the latest tickets."
+msgstr "এক স্ক্রিনে কী খোলা, অপেক্ষমাণ ও দায়িত্বহীন, সবচেয়ে পুরোনো টিকিট কতক্ষণ অপেক্ষায়, দিনপ্রতি নতুন টিকিট এবং সাম্প্রতিক টিকিটগুলো।"
+
+#: assets/admin/index.js:1
+msgid "Privacy by design"
+msgstr "গোপনীয়তা শুরু থেকেই"
+
+#: assets/admin/index.js:1
+msgid "Everything stays in your WordPress database. Choose what order details agents see, and use WordPress’s own export and erase tools for personal data."
+msgstr "সবকিছু আপনার WordPress ডেটাবেসেই থাকে। এজেন্টরা অর্ডারের কোন তথ্য দেখবেন তা বেছে নিন, এবং ব্যক্তিগত তথ্যের জন্য WordPress-এর নিজস্ব এক্সপোর্ট ও মোছার টুল ব্যবহার করুন।"
+
+#: assets/admin/index.js:1
+msgid "Diagnostics and activity log"
+msgstr "ডায়াগনস্টিকস ও কার্যকলাপ লগ"
+
+#: assets/admin/index.js:1
+msgid "Health checks for your setup and a log of what Deskovi has done, so a problem is easy to explain and fix."
+msgstr "আপনার সেটআপের স্বাস্থ্য পরীক্ষা এবং Deskovi কী করেছে তার লগ, যাতে সমস্যা বোঝানো ও ঠিক করা সহজ হয়।"
+
+#: assets/admin/index.js:1
+msgid "Built for add-ons"
+msgstr "অ্যাড-অনের জন্য তৈরি"
+
+#: assets/admin/index.js:1
+msgid "Other plugins can add screens, buttons and panels through a documented extension API, without changing Deskovi."
+msgstr "অন্য প্লাগইনগুলো Deskovi না বদলেই একটি নথিভুক্ত এক্সটেনশন API দিয়ে স্ক্রিন, বাটন ও প্যানেল যোগ করতে পারে।"
+
+#: assets/admin/index.js:1
+msgid "Finding your way around"
+msgstr "কোথায় কী আছে"
+
+#: assets/admin/index.js:1
+msgid "Open “Deskovi” in the WordPress admin menu. The menu on the left of the Deskovi screen is grouped: Work (Tickets, Canned Replies, Help center), Insights (Activity, and Reports with Pro), Automate (Pro), Channels (Widget, and Mailboxes with Pro) and Settings (Notifications, Data & Privacy, Diagnostics, Docs & Features). Overview is the first item."
+msgstr "WordPress অ্যাডমিন মেনুতে “Deskovi” খুলুন। Deskovi স্ক্রিনের বাঁ দিকের মেনু ভাগ করা: কাজ (টিকিট, তৈরি উত্তর, সহায়তা কেন্দ্র), অন্তর্দৃষ্টি (কার্যকলাপ, এবং Pro-তে রিপোর্ট), অটোমেশন (Pro), চ্যানেল (উইজেট, এবং Pro-তে মেইলবক্স) এবং সেটিংস (নোটিফিকেশন, ডেটা ও গোপনীয়তা, ডায়াগনস্টিকস, ডকস ও ফিচার)। সারসংক্ষেপ প্রথম আইটেম।"
+
+#: assets/admin/index.js:1
+msgid "Reading the Overview"
+msgstr "সারসংক্ষেপ পড়া"
+
+#: assets/admin/index.js:1
+msgid "The four numbers at the top are the tickets that need you. Open and Pending count the tickets in those statuses. Unassigned counts the open and pending ones that have no agent, and turns amber when there are any. “Oldest waiting” is how long the longest-waiting ticket has been open. The bars show how many tickets arrived on each of the last 7 days (UTC)."
+msgstr "ওপরের চারটি সংখ্যা হলো যে টিকিটগুলোতে আপনাকে দরকার। খোলা ও অপেক্ষমাণ সেই অবস্থার টিকিট গোনে। দায়িত্বহীন গোনে যে খোলা ও অপেক্ষমাণ টিকিটে কোনো এজেন্ট নেই, এবং থাকলে তা কমলা হয়ে যায়। “সবচেয়ে পুরোনো অপেক্ষা” হলো সবচেয়ে বেশি সময় অপেক্ষায় থাকা টিকিটটি কতক্ষণ খোলা আছে। বারগুলো দেখায় গত ৭ দিনের (UTC) প্রতিদিন কয়টি টিকিট এসেছে।"
+
+#: assets/admin/index.js:1
+msgid "How customers open a ticket"
+msgstr "গ্রাহকেরা কীভাবে টিকিট খোলেন"
+
+#: assets/admin/index.js:1
+msgid "Customers use the chat widget on your store. If they are logged in they fill in a short form (subject, category, message, an optional order). If they are not, they enter their email and the order number and confirm with a one-time code sent to that email, so no account is needed."
+msgstr "গ্রাহকেরা আপনার স্টোরের চ্যাট উইজেট ব্যবহার করেন। লগইন করা থাকলে তারা একটি ছোট ফর্ম পূরণ করেন (বিষয়, বিভাগ, বার্তা, ঐচ্ছিক একটি অর্ডার)। না থাকলে তারা ইমেইল ও অর্ডার নম্বর দেন এবং সেই ইমেইলে পাঠানো এককালীন কোড দিয়ে নিশ্চিত করেন, তাই কোনো অ্যাকাউন্ট লাগে না।"
+
+#: assets/admin/index.js:1
+msgid "Replying to a ticket"
+msgstr "টিকিটের উত্তর দেওয়া"
+
+#: assets/admin/index.js:1
+msgid "Open Deskovi → Tickets and click a ticket. The conversation is on the right."
+msgstr "Deskovi → টিকিট খুলে একটি টিকিটে ক্লিক করুন। কথোপকথন ডান দিকে থাকে।"
+
+#: assets/admin/index.js:1
+msgid "Write your answer in the reply box. Insert a canned reply from the menu above it if you have one."
+msgstr "উত্তরের বাক্সে আপনার উত্তর লিখুন। তৈরি উত্তর থাকলে ওপরের মেনু থেকে বসান।"
+
+#: assets/admin/index.js:1
+msgid "Tick “Internal note (not visible to customer)” for a message only your team should see."
+msgstr "শুধু আপনার দল দেখবে এমন বার্তার জন্য “অভ্যন্তরীণ নোট (গ্রাহক দেখবেন না)”-এ টিক দিন।"
+
+#: assets/admin/index.js:1
+msgid "Click “Send reply”. The customer is emailed if the “Agent reply” notification is on. When an agent replies to an open ticket it moves to Pending; when a customer replies to a resolved ticket it opens again."
+msgstr "“উত্তর পাঠান”-এ ক্লিক করুন। “এজেন্টের উত্তর” নোটিফিকেশন চালু থাকলে গ্রাহক ইমেইল পান। এজেন্ট খোলা টিকিটে উত্তর দিলে সেটি অপেক্ষমাণ হয়; গ্রাহক সমাধান হওয়া টিকিটে উত্তর দিলে সেটি আবার খোলে।"
+
+#: assets/admin/index.js:1
+msgid "Help articles and the help center"
+msgstr "সহায়তা নিবন্ধ ও সহায়তা কেন্দ্র"
+
+#: assets/admin/index.js:1
+msgid "Help articles are answers to common questions that customers can read on your site at any time. They are ordinary WordPress content: anyone who can write posts can write them, and they are kept when Deskovi is removed."
+msgstr "সহায়তা নিবন্ধ হলো সাধারণ প্রশ্নের উত্তর, যা গ্রাহকেরা যেকোনো সময় আপনার সাইটে পড়তে পারেন। এগুলো সাধারণ WordPress কনটেন্ট: যে কেউ পোস্ট লিখতে পারেন তিনি এগুলোও লিখতে পারেন, এবং Deskovi সরালেও এগুলো থেকে যায়।"
+
+#: assets/admin/index.js:1
+msgid "Open Deskovi → Help center and click “Create the help center page”, or choose a page of your own that holds the “Deskovi help center” block or the [deskovi_help] shortcode."
+msgstr "Deskovi → সহায়তা কেন্দ্র খুলে “সহায়তা কেন্দ্রের পেজ তৈরি করুন”-এ ক্লিক করুন, অথবা আপনার নিজের এমন একটি পেজ বেছে নিন যাতে “Deskovi সহায়তা কেন্দ্র” ব্লক বা [deskovi_help] শর্টকোড আছে।"
+
+#: assets/admin/index.js:1
+msgid "Click “Write an article”. Give it a title, write the answer and pick one or more topics in the sidebar. An excerpt, if you write one, is used as the summary in search results."
+msgstr "“নিবন্ধ লিখুন”-এ ক্লিক করুন। একটি শিরোনাম দিন, উত্তর লিখুন এবং সাইডবারে এক বা একাধিক বিষয় বেছে নিন। সারাংশ লিখলে তা খোঁজের ফলাফলে সংক্ষেপ হিসেবে দেখায়।"
+
+#: assets/admin/index.js:1
+msgid "The help page lists every topic with its first five articles, then the articles without a topic, each list in alphabetical order."
+msgstr "সহায়তা পেজে প্রতিটি বিষয় তার প্রথম পাঁচটি নিবন্ধসহ দেখায়, তারপর বিষয়হীন নিবন্ধগুলো, প্রতিটি তালিকা বর্ণানুক্রমে।"
+
+#: assets/admin/index.js:1
+msgid "Customers can search titles and text. Put the “Deskovi help search” block anywhere else on your site, for example on the shop or contact page; its results open on the help page."
+msgstr "গ্রাহকেরা শিরোনাম ও লেখা খুঁজতে পারেন। “Deskovi সহায়তা খোঁজ” ব্লকটি আপনার সাইটের অন্য যেকোনো জায়গায় রাখুন, যেমন শপ বা যোগাযোগ পেজে; এর ফলাফল সহায়তা পেজে খোলে।"
+
+#: assets/admin/index.js:1
+msgid "While a customer writes a new ticket, up to three articles that match the subject (or the start of the message) appear under it and open in a new tab, so the form is not lost. Switch this off under Widget → Help articles."
+msgstr "গ্রাহক নতুন টিকিট লেখার সময় বিষয়ের (বা বার্তার শুরুর) সাথে মেলে এমন সর্বোচ্চ তিনটি নিবন্ধ তার নিচে দেখা যায় এবং নতুন ট্যাবে খোলে, তাই ফর্ম হারায় না। এটি বন্ধ করুন উইজেট → সহায়তা নিবন্ধ-এ।"
+
+#: assets/admin/index.js:1
+msgid "Each article shows a way back to its topic, up to three related articles and a “Contact support” link, which leads to the Support tab in My Account unless you enter another address."
+msgstr "প্রতিটি নিবন্ধে তার বিষয়ে ফেরার পথ, সর্বোচ্চ তিনটি সম্পর্কিত নিবন্ধ এবং একটি “সাপোর্টে যোগাযোগ করুন” লিংক থাকে, যা অন্য ঠিকানা না দিলে My Account-এর সাপোর্ট ট্যাবে নিয়ে যায়।"
+
+#: assets/admin/index.js:1
+msgid "Articles live at /help-center/article-name/. A developer can change that with the itsdesk_help_article_base filter (then save Settings → Permalinks once)."
+msgstr "নিবন্ধগুলো থাকে /help-center/article-name/-এ। একজন ডেভেলপার itsdesk_help_article_base ফিল্টার দিয়ে তা বদলাতে পারেন (তারপর একবার সেটিংস → পারমালিংক সংরক্ষণ করুন)।"
+
+#: assets/admin/index.js:1
+msgid "Above the ticket list, choose a status (including “Open or pending”, which is what still needs work), a priority and a category, use the Unassigned and Assigned to me buttons, or search by subject, name or email. They combine, and the list, the count and Export CSV all follow them."
+msgstr "টিকিট তালিকার ওপরে একটি অবস্থা (এর মধ্যে “খোলা বা অপেক্ষমাণ”, অর্থাৎ যেগুলোতে এখনো কাজ বাকি), একটি অগ্রাধিকার ও একটি বিভাগ বেছে নিন, দায়িত্বহীন ও আমার দায়িত্বে বাটন ব্যবহার করুন, অথবা বিষয়, নাম বা ইমেইল দিয়ে খুঁজুন। এগুলো একসাথে কাজ করে, এবং তালিকা, সংখ্যা ও CSV এক্সপোর্ট সবই এগুলো মেনে চলে।"
+
+#: assets/admin/index.js:1
+msgid "Set the filters you use often, for example status “Open or pending” and priority “Urgent”."
+msgstr "যে ফিল্টারগুলো প্রায়ই ব্যবহার করেন সেগুলো ঠিক করুন, যেমন অবস্থা “খোলা বা অপেক্ষমাণ” এবং অগ্রাধিকার “জরুরি”।"
+
+#: assets/admin/index.js:1
+msgid "Click “Save this view”, give it a name and press Enter. It appears as a button above the list."
+msgstr "“এই ভিউ সংরক্ষণ করুন”-এ ক্লিক করুন, একটি নাম দিন এবং Enter চাপুন। এটি তালিকার ওপরে একটি বাটন হিসেবে দেখা যায়।"
+
+#: assets/admin/index.js:1
+msgid "Click a view to apply it again. The × on a view deletes it. Views belong to you: other agents never see or change them, and each agent can keep up to 20."
+msgstr "আবার প্রয়োগ করতে একটি ভিউতে ক্লিক করুন। ভিউয়ের × সেটি মুছে দেয়। ভিউগুলো আপনার: অন্য এজেন্টরা কখনো এগুলো দেখেন না বা বদলান না, এবং প্রত্যেক এজেন্ট সর্বোচ্চ ২০টি রাখতে পারেন।"
+
+#: assets/admin/index.js:1
+msgid "Add-ons can add their own filters beside the built-in ones (Deskovi Pro adds a tag filter)."
+msgstr "অ্যাড-অনগুলো বিল্ট-ইন ফিল্টারের পাশে নিজেদের ফিল্টার যোগ করতে পারে (Deskovi Pro একটি ট্যাগ ফিল্টার যোগ করে)।"
+
+#: assets/admin/index.js:1
+msgid "Merging duplicate tickets"
+msgstr "ডুপ্লিকেট টিকিট একত্রিত করা"
+
+#: assets/admin/index.js:1
+msgid "Open the ticket that should go away, click “Merge into another ticket…” under the status buttons, find the ticket it belongs to (the customer’s other tickets are listed first, or search by subject, name or email) and click “Merge into this”. Deskovi asks you to confirm because it cannot be undone."
+msgstr "যে টিকিটটি সরাতে চান সেটি খুলুন, অবস্থার বাটনগুলোর নিচে “অন্য টিকিটের সাথে একত্রিত করুন…”-এ ক্লিক করুন, এটি যে টিকিটের অংশ সেটি খুঁজুন (গ্রাহকের অন্য টিকিটগুলো আগে দেখায়, অথবা বিষয়, নাম বা ইমেইল দিয়ে খুঁজুন) এবং “এটির সাথে একত্রিত করুন”-এ ক্লিক করুন। এটি আর ফেরানো যায় না বলে Deskovi নিশ্চিত হতে চায়।"
+
+#: assets/admin/index.js:1
+msgid "All messages (including internal notes) and attachments move to the ticket you chose, in the order they were written. The merged ticket is deleted."
+msgstr "সব বার্তা (অভ্যন্তরীণ নোটসহ) ও সংযুক্তি লেখার ক্রম অনুযায়ী আপনার বেছে নেওয়া টিকিটে চলে যায়। একত্রিত টিকিটটি মুছে যায়।"
+
+#: assets/admin/index.js:1
+msgid "The ticket that stays keeps its customer and subject. It takes the higher priority, gets the merged ticket’s agent if it had none, and is opened again if it was resolved or closed while the merged ticket was still active."
+msgstr "যে টিকিটটি থাকে তার গ্রাহক ও বিষয় একই থাকে। এটি বেশি অগ্রাধিকারটি নেয়, নিজের এজেন্ট না থাকলে একত্রিত টিকিটের এজেন্ট পায়, এবং একত্রিত টিকিটটি সক্রিয় থাকা অবস্থায় এটি সমাধান হয়ে বা বন্ধ হয়ে থাকলে আবার খোলে।"
+
+#: assets/admin/index.js:1
+msgid "An internal note on it records which ticket was merged, when and by whom. Nobody is emailed."
+msgstr "এতে একটি অভ্যন্তরীণ নোট লেখা থাকে কোন টিকিট, কখন ও কে একত্রিত করেছেন। কাউকে ইমেইল করা হয় না।"
+
+#: assets/admin/index.js:1
+msgid "Merging tickets of two different customers is allowed, so check the email address before you confirm."
+msgstr "দুজন আলাদা গ্রাহকের টিকিটও একত্রিত করা যায়, তাই নিশ্চিত করার আগে ইমেইল ঠিকানা দেখে নিন।"
+
+#: assets/admin/index.js:1
+msgid "Status and priority"
+msgstr "অবস্থা ও অগ্রাধিকার"
+
+#: assets/admin/index.js:1
+msgid "Use the four buttons under the ticket to set Open, Pending, Resolved or Closed. Pending means you are waiting for the customer. Use the Priority menu (Low, Normal, High, Urgent) to show what needs attention first. Both are saved at once."
+msgstr "টিকিটের নিচের চারটি বাটন দিয়ে খোলা, অপেক্ষমাণ, সমাধান হয়েছে বা বন্ধ করুন। অপেক্ষমাণ মানে আপনি গ্রাহকের অপেক্ষায় আছেন। কোনটিতে আগে মনোযোগ দরকার তা দেখাতে অগ্রাধিকার মেনু (কম, সাধারণ, বেশি, জরুরি) ব্যবহার করুন। দুটোই সাথে সাথে সংরক্ষিত হয়।"
+
+#: assets/admin/index.js:1
+msgid "Assigning tickets"
+msgstr "টিকিটের দায়িত্ব দেওয়া"
+
+#: assets/admin/index.js:1
+msgid "Pick an agent in “Assigned to”, or leave it on Unassigned for anyone to take. Above the ticket list, “Unassigned” and “Assigned to me” filter the list. The assigned agent is the one emailed about customer replies. Agents are people who may manage Deskovi (administrators and shop managers by default)."
+msgstr "“দায়িত্বে”-তে একজন এজেন্ট বেছে নিন, অথবা যে কেউ নিতে পারবেন এমন রাখতে দায়িত্বহীন রেখে দিন। টিকিট তালিকার ওপরে “দায়িত্বহীন” ও “আমার দায়িত্বে” তালিকা ফিল্টার করে। গ্রাহকের উত্তরের ইমেইল দায়িত্বপ্রাপ্ত এজেন্টই পান। এজেন্ট হলেন যারা Deskovi সামলাতে পারেন (ডিফল্টভাবে অ্যাডমিনিস্ট্রেটর ও শপ ম্যানেজার)।"
+
+#: assets/admin/index.js:1
+msgid "Linking a ticket to an order"
+msgstr "টিকিটকে অর্ডারের সাথে যুক্ত করা"
+
+#: assets/admin/index.js:1
+msgid "If the customer chose an order it is linked already. Otherwise type a WooCommerce order number into “Order ID” and click “Link order”. The ticket then shows the order’s items, total, payment and shipping method and timeline. Billing address and phone only appear if you allowed them under Data & Privacy."
+msgstr "গ্রাহক কোনো অর্ডার বেছে নিলে তা আগেই যুক্ত থাকে। না হলে “অর্ডার আইডি”-তে একটি WooCommerce অর্ডার নম্বর লিখে “অর্ডার যুক্ত করুন”-এ ক্লিক করুন। তখন টিকিটে অর্ডারের পণ্য, মোট মূল্য, পেমেন্ট ও শিপিং পদ্ধতি এবং সময়রেখা দেখা যায়। বিলিং ঠিকানা ও ফোন শুধু তখনই দেখা যায় যদি ডেটা ও গোপনীয়তা-তে অনুমতি দেন।"
+
+#: assets/admin/index.js:1
+msgid "Issuing a refund or resending an invoice"
+msgstr "রিফান্ড দেওয়া বা ইনভয়েস আবার পাঠানো"
+
+#: assets/admin/index.js:1
+msgid "You need the permission to edit WooCommerce orders. In the linked order card:"
+msgstr "WooCommerce অর্ডার সম্পাদনার অনুমতি দরকার। যুক্ত অর্ডারের কার্ডে:"
+
+#: assets/admin/index.js:1
+msgid "Leave the amount empty to refund what is left of the order, or type a smaller amount for a partial refund."
+msgstr "অর্ডারের বাকি অংশ রিফান্ড করতে অঙ্কের ঘর খালি রাখুন, অথবা আংশিক রিফান্ডের জন্য কম অঙ্ক লিখুন।"
+
+#: assets/admin/index.js:1
+msgid "Add a short reason if you like; it is saved with the refund."
+msgstr "চাইলে একটি ছোট কারণ লিখুন; এটি রিফান্ডের সাথে সংরক্ষিত হয়।"
+
+#: assets/admin/index.js:1
+msgid "Click “Issue refund”. If the payment gateway can refund, the money is returned there; if not, the refund is recorded in WooCommerce and you return the money yourself. A note in the ticket says which happened."
+msgstr "“রিফান্ড দিন”-এ ক্লিক করুন। পেমেন্ট গেটওয়ে রিফান্ড দিতে পারলে টাকা সেখানে ফেরত যায়; না পারলে রিফান্ডটি WooCommerce-এ লিখে রাখা হয় এবং টাকা আপনাকে নিজে ফেরত দিতে হয়। কোনটি হয়েছে তা টিকিটের একটি নোটে লেখা থাকে।"
+
+#: assets/admin/index.js:1
+msgid "To send the customer their order email again instead, click “Resend invoice”. No money moves."
+msgstr "এর বদলে গ্রাহককে তাদের অর্ডারের ইমেইল আবার পাঠাতে “ইনভয়েস আবার পাঠান”-এ ক্লিক করুন। কোনো টাকা নড়ে না।"
+
+#: assets/admin/index.js:1
+msgid "Click “Attach” under the reply box. Allowed files: JPG, PNG, GIF, WebP, PDF and TXT, up to 5 MB each. Files are checked on upload and are downloadable only by the customer who owns the ticket and by agents. Attachments on internal notes are never visible to the customer."
+msgstr "উত্তরের বাক্সের নিচে “সংযুক্ত করুন”-এ ক্লিক করুন। অনুমোদিত ফাইল: JPG, PNG, GIF, WebP, PDF ও TXT, প্রতিটি সর্বোচ্চ ৫ MB। আপলোডের সময় ফাইল যাচাই করা হয় এবং শুধু টিকিটের মালিক গ্রাহক ও এজেন্টরাই ডাউনলোড করতে পারেন। অভ্যন্তরীণ নোটের সংযুক্তি কখনো গ্রাহক দেখতে পান না।"
+
+#: assets/admin/index.js:1
+msgid "Answers you give again and again."
+msgstr "যে উত্তরগুলো বারবার দেন।"
+
+#: assets/admin/index.js:1
+msgid "Go to Deskovi → Canned Replies and click “Add canned reply”."
+msgstr "Deskovi → তৈরি উত্তর-এ গিয়ে “তৈরি উত্তর যোগ করুন”-এ ক্লিক করুন।"
+
+#: assets/admin/index.js:1
+msgid "Write a title and the message. Placeholders such as {customer_name} and {order_id} are filled in for the ticket you use it on."
+msgstr "একটি শিরোনাম ও বার্তা লিখুন। {customer_name} ও {order_id}-এর মতো প্লেসহোল্ডার যে টিকিটে ব্যবহার করবেন সেটির তথ্য দিয়ে পূরণ হয়।"
+
+#: assets/admin/index.js:1
+msgid "In a ticket, choose it from “Insert canned reply”. It is added to your draft, so you can still edit it before sending."
+msgstr "টিকিটে “তৈরি উত্তর বসান” থেকে এটি বেছে নিন। এটি আপনার খসড়ায় যোগ হয়, তাই পাঠানোর আগে এখনো সম্পাদনা করতে পারবেন।"
+
+#: assets/admin/index.js:1
+msgid "Tick the box beside several tickets to change their status or delete them together; deleting also removes their messages and files and cannot be undone. To export, search or filter the list, then click “Export CSV”: the file contains exactly the tickets you are looking at."
+msgstr "একসাথে কয়েকটি টিকিটের অবস্থা বদলাতে বা মুছতে সেগুলোর পাশের বাক্সে টিক দিন; মুছলে তাদের বার্তা ও ফাইলও মুছে যায় এবং আর ফেরানো যায় না। এক্সপোর্ট করতে তালিকায় খুঁজুন বা ফিল্টার করুন, তারপর “CSV এক্সপোর্ট”-এ ক্লিক করুন: ফাইলে ঠিক সেই টিকিটগুলোই থাকে যেগুলো আপনি দেখছেন।"
+
+#: assets/admin/index.js:1
+msgid "Deskovi → Notifications has four switches: a new ticket (emailed to every agent), a customer reply (to the assigned agent, or all agents if nobody is assigned), an agent reply (to the customer) and an assignment (to the agent). Emails are sent by WordPress, so they need a working mail setup on your server; a mail plugin with SMTP makes delivery more reliable."
+msgstr "Deskovi → নোটিফিকেশন-এ চারটি সুইচ আছে: নতুন টিকিট (সব এজেন্টকে ইমেইল), গ্রাহকের উত্তর (দায়িত্বপ্রাপ্ত এজেন্টকে, কেউ দায়িত্বে না থাকলে সব এজেন্টকে), এজেন্টের উত্তর (গ্রাহককে) এবং দায়িত্ব দেওয়া (এজেন্টকে)। ইমেইল WordPress পাঠায়, তাই আপনার সার্ভারে মেইল সেটআপ চালু থাকতে হবে; SMTP-সহ একটি মেইল প্লাগইন ডেলিভারি আরও নির্ভরযোগ্য করে।"
+
+#: assets/admin/index.js:1
+msgid "Setting up the chat widget"
+msgstr "চ্যাট উইজেট সেটআপ"
+
+#: assets/admin/index.js:1
+msgid "Deskovi → Widget. Turn on “Enable support widget”, choose the corner (placement), a light or dark theme, and an optional text for the button; leave the text empty for an icon only. The widget does not load on the cart or checkout, and when it is off nothing at all is added to your store. It uses your store’s own font."
+msgstr "Deskovi → উইজেট। “সাপোর্ট উইজেট চালু করুন” চালু করুন, কোণ (অবস্থান), হালকা বা গাঢ় থিম, এবং বাটনের জন্য ঐচ্ছিক লেখা বেছে নিন; শুধু আইকন রাখতে লেখা খালি রাখুন। উইজেট কার্ট বা চেকআউটে লোড হয় না, এবং বন্ধ থাকলে আপনার স্টোরে কিছুই যোগ হয় না। এটি আপনার স্টোরের নিজের ফন্ট ব্যবহার করে।"
+
+#: assets/admin/index.js:1
+msgid "Privacy and your data"
+msgstr "গোপনীয়তা ও আপনার তথ্য"
+
+#: assets/admin/index.js:1
+msgid "Tickets, messages and attachments live in your own WordPress database; Deskovi sends nothing to an outside service. Under Data & Privacy you choose whether agents may see the billing address and phone number, whether to share diagnostics (only with your consent), the historical import window (off by default) and how long synced order context is kept. Deskovi adds a privacy-policy suggestion and works with Tools → Export / Erase Personal Data: an erase request deletes that customer’s tickets, messages and files."
+msgstr "টিকিট, বার্তা ও সংযুক্তি আপনার নিজের WordPress ডেটাবেসে থাকে; Deskovi বাইরের কোনো সার্ভিসে কিছু পাঠায় না। ডেটা ও গোপনীয়তা-তে আপনি বেছে নেন এজেন্টরা বিলিং ঠিকানা ও ফোন নম্বর দেখতে পাবেন কিনা, ডায়াগনস্টিকস শেয়ার করবেন কিনা (শুধু আপনার সম্মতিতে), পুরোনো টিকিট আনার সময়সীমা (ডিফল্টভাবে বন্ধ) এবং সিঙ্ক করা অর্ডারের তথ্য কতদিন রাখা হবে। Deskovi একটি গোপনীয়তা নীতির প্রস্তাব যোগ করে এবং টুল → ব্যক্তিগত তথ্য এক্সপোর্ট / মুছুন-এর সাথে কাজ করে: মোছার অনুরোধে সেই গ্রাহকের টিকিট, বার্তা ও ফাইল মুছে যায়।"
+
+#: assets/admin/index.js:1
+msgid "Diagnostics and the activity log"
+msgstr "ডায়াগনস্টিকস ও কার্যকলাপ লগ"
+
+#: assets/admin/index.js:1
+msgid "Diagnostics lists the versions of WordPress, WooCommerce and PHP and runs checks on your setup; copy its report when you ask for help. Activity is a short log of what Deskovi did (replies, assignments, refunds, errors). Use these two before contacting support."
+msgstr "ডায়াগনস্টিকস WordPress, WooCommerce ও PHP-এর সংস্করণ দেখায় এবং আপনার সেটআপ পরীক্ষা করে; সাহায্য চাওয়ার সময় এর রিপোর্ট কপি করুন। কার্যকলাপ হলো Deskovi কী করেছে তার একটি ছোট লগ (উত্তর, দায়িত্ব, রিফান্ড, ত্রুটি)। সাপোর্টে যোগাযোগের আগে এ দুটো ব্যবহার করুন।"
+
+#: assets/admin/index.js:1
+msgid "Who can use Deskovi"
+msgstr "কারা Deskovi ব্যবহার করতে পারেন"
+
+#: assets/admin/index.js:1
+msgid "Administrators and shop managers get the “manage_itsdesk” permission when the plugin is activated, and they can use every Deskovi screen. Refunds also need the WooCommerce permission to edit orders. To give another role access, add the manage_itsdesk capability to it with a role editor plugin. Customers never see the admin screens."
+msgstr "প্লাগইন সক্রিয় করলে অ্যাডমিনিস্ট্রেটর ও শপ ম্যানেজাররা “manage_itsdesk” অনুমতি পান, এবং তারা Deskovi-র সব স্ক্রিন ব্যবহার করতে পারেন। রিফান্ডের জন্য অর্ডার সম্পাদনার WooCommerce অনুমতিও লাগে। অন্য কোনো ভূমিকাকে অনুমতি দিতে একটি রোল এডিটর প্লাগইন দিয়ে তাতে manage_itsdesk ক্ষমতা যোগ করুন। গ্রাহকেরা কখনো অ্যাডমিন স্ক্রিন দেখেন না।"
+
+#: assets/admin/index.js:1
+msgid "For developers: add-ons"
+msgstr "ডেভেলপারদের জন্য: অ্যাড-অন"
+
+#: assets/admin/index.js:1
+msgid "Add-on plugins can hook into tickets, notifications, refunds and the widget, and can add screens, panels and bulk actions to this admin app. The contract is documented in contracts/extensions-v1.md in the plugin, and it is what Deskovi Pro is built on."
+msgstr "অ্যাড-অন প্লাগইনগুলো টিকিট, নোটিফিকেশন, রিফান্ড ও উইজেটে হুক করতে পারে, এবং এই অ্যাডমিন অ্যাপে স্ক্রিন, প্যানেল ও একসাথে করার কাজ যোগ করতে পারে। চুক্তিটি প্লাগইনের contracts/extensions-v1.md-এ লেখা আছে, এবং Deskovi Pro এর ওপরেই তৈরি।"
+
+#: assets/admin/index.js:1
+#: assets/admin/index.js:13
+msgid "Docs & Features"
+msgstr "ডকস ও ফিচার"
+
+#: assets/admin/index.js:1
+msgid "What Deskovi can do and how to set it up. Everything is stored in your own WordPress database; there is no outside account."
+msgstr "Deskovi কী করতে পারে এবং কীভাবে সাজাবেন। সবকিছু আপনার নিজের WordPress ডেটাবেসে থাকে; বাইরের কোনো অ্যাকাউন্ট নেই।"
+
+#: assets/admin/index.js:1
+msgid "Features"
+msgstr "ফিচার"
+
+#: assets/admin/index.js:1
+msgid "Documentation"
+msgstr "ডকুমেন্টেশন"
+
+#: assets/admin/index.js:1
+msgid "Available with Deskovi Pro"
+msgstr "Deskovi Pro-তে পাওয়া যায়"
+
+#: assets/admin/index.js:1
+msgid "Deskovi Pro is a separate add-on. These features turn on when it is installed; they are not part of the free plugin."
+msgstr "Deskovi Pro একটি আলাদা অ্যাড-অন। এটি ইনস্টল করলে এই ফিচারগুলো চালু হয়; এগুলো ফ্রি প্লাগইনের অংশ নয়।"
+
+#: assets/admin/index.js:1
+msgid "See what Pro adds"
+msgstr "Pro কী যোগ করে দেখুন"
+
+#: assets/admin/index.js:1
+msgid "On this page"
+msgstr "এই পেজে"
+
+#: assets/admin/index.js:1
+msgid "The guides for Deskovi Pro (connecting Gmail or Microsoft 365, automation rules, response times, the AI assistant, reports and more) appear here once the add-on is installed. The features it adds are listed under Features."
+msgstr "Deskovi Pro-এর গাইড (Gmail বা Microsoft 365 সংযোগ, অটোমেশন নিয়ম, উত্তরের সময়, AI সহকারী, রিপোর্ট ও আরও অনেক কিছু) অ্যাড-অন ইনস্টল হলে এখানে দেখা যায়। এটি যে ফিচারগুলো যোগ করে সেগুলো ফিচার-এর অধীনে তালিকাভুক্ত।"
+
+#: assets/admin/index.js:1
+msgid "Write answers to common questions once, so customers can find them before they open a ticket. Articles are written in the usual WordPress editor and grouped by topic."
+msgstr "সাধারণ প্রশ্নের উত্তর একবার লিখুন, যাতে গ্রাহকেরা টিকিট খোলার আগেই খুঁজে পান। নিবন্ধগুলো সাধারণ WordPress এডিটরে লেখা হয় এবং বিষয় অনুযায়ী সাজানো থাকে।"
+
+#: assets/admin/index.js:1
+msgid "Articles"
+msgstr "নিবন্ধ"
+
+#: assets/admin/index.js:2
+#. translators: %d: number of published help articles
+#, js-format
+msgid "%d published article"
+msgid_plural "%d published articles"
+msgstr[0] "%dটি প্রকাশিত নিবন্ধ"
+msgstr[1] "%dটি প্রকাশিত নিবন্ধ"
+
+#: assets/admin/index.js:3
+#. translators: %d: number of draft help articles
+#, js-format
+msgid "%d draft"
+msgid_plural "%d drafts"
+msgstr[0] "%dটি খসড়া"
+msgstr[1] "%dটি খসড়া"
+
+#: assets/admin/index.js:4
+#. translators: %d: number of help topics
+#, js-format
+msgid "%d topic"
+msgid_plural "%d topics"
+msgstr[0] "%dটি বিষয়"
+msgstr[1] "%dটি বিষয়"
+
+#: assets/admin/index.js:4
+msgid "Write an article"
+msgstr "নিবন্ধ লিখুন"
+
+#: assets/admin/index.js:4
+msgid "All articles"
+msgstr "সব নিবন্ধ"
+
+#: assets/admin/index.js:4
+msgid "Topics"
+msgstr "বিষয়সমূহ"
+
+#: assets/admin/index.js:4
+msgid "Help center page"
+msgstr "সহায়তা কেন্দ্রের পেজ"
+
+#: assets/admin/index.js:4
+msgid "The public page that lists your articles by topic, with a search box. Any page with the “Deskovi help center” block or the [deskovi_help] shortcode works; the “Deskovi help search” block sends its searches here."
+msgstr "যে সর্বজনীন পেজে বিষয় অনুযায়ী আপনার নিবন্ধ ও একটি খোঁজার বাক্স থাকে। “Deskovi সহায়তা কেন্দ্র” ব্লক বা [deskovi_help] শর্টকোডসহ যেকোনো পেজ চলবে; “Deskovi সহায়তা খোঁজ” ব্লক তার খোঁজ এখানে পাঠায়।"
+
+#: assets/admin/index.js:4
+msgid "(no title)"
+msgstr "(শিরোনাম নেই)"
+
+#: assets/admin/index.js:4
+msgid "Edit page"
+msgstr "পেজ সম্পাদনা"
+
+#: assets/admin/index.js:4
+msgid "Not published yet, so customers cannot see it."
+msgstr "এখনো প্রকাশিত হয়নি, তাই গ্রাহকেরা দেখতে পান না।"
+
+#: assets/admin/index.js:4
+msgid "This page does not show the help center yet: add the “Deskovi help center” block to it."
+msgstr "এই পেজে এখনো সহায়তা কেন্দ্র দেখা যাচ্ছে না: এতে “Deskovi সহায়তা কেন্দ্র” ব্লক যোগ করুন।"
+
+#: assets/admin/index.js:4
+msgid "The help center page was created and published."
+msgstr "সহায়তা কেন্দ্রের পেজ তৈরি ও প্রকাশ করা হয়েছে।"
+
+#: assets/admin/index.js:4
+#: assets/admin/index.js:13
+msgid "Creating…"
+msgstr "তৈরি হচ্ছে…"
+
+#: assets/admin/index.js:4
+msgid "Create the help center page"
+msgstr "সহায়তা কেন্দ্রের পেজ তৈরি করুন"
+
+#: assets/admin/index.js:4
+msgid "Or choose a page"
+msgstr "অথবা একটি পেজ বেছে নিন"
+
+#: assets/admin/index.js:4
+msgid "— None —"
+msgstr "— কোনোটি নয় —"
+
+#: assets/admin/index.js:4
+#. translators: %d: page id
+#, js-format
+msgid "Page #%d"
+msgstr "পেজ #%d"
+
+#: assets/admin/index.js:4
+msgid "“Contact support” link"
+msgstr "“সাপোর্টে যোগাযোগ করুন” লিংক"
+
+#: assets/admin/index.js:4
+msgid "Shown under the help center and every article. Leave empty to use the Support tab in My Account."
+msgstr "সহায়তা কেন্দ্র ও প্রতিটি নিবন্ধের নিচে দেখা যায়। My Account-এর সাপোর্ট ট্যাব ব্যবহার করতে খালি রাখুন।"
+
+#: assets/admin/index.js:4
+msgid "Shown under the help center and every article. Leave empty to hide it."
+msgstr "সহায়তা কেন্দ্র ও প্রতিটি নিবন্ধের নিচে দেখা যায়। লুকাতে খালি রাখুন।"
+
+#: assets/admin/index.js:4
+msgid "Help center settings saved."
+msgstr "সহায়তা কেন্দ্রের সেটিংস সংরক্ষিত হয়েছে।"
+
+#: assets/admin/index.js:4
+#: assets/admin/index.js:5
+#: assets/admin/index.js:7
+#: assets/admin/index.js:13
+msgid "Saving…"
+msgstr "সংরক্ষণ হচ্ছে…"
+
+#: assets/admin/index.js:4
+#: assets/admin/index.js:8
+msgid "Save"
+msgstr "সংরক্ষণ করুন"
+
+#: assets/admin/index.js:4
+#: assets/admin/index.js:13
+msgid "Canned Replies"
+msgstr "তৈরি উত্তর"
+
+#: assets/admin/index.js:4
+msgid "Reusable reply templates agents can insert into the ticket reply composer with one click."
+msgstr "বারবার ব্যবহারযোগ্য উত্তরের টেমপ্লেট, যা এজেন্টরা এক ক্লিকে টিকিটের উত্তরের বাক্সে বসাতে পারেন।"
+
+#: assets/admin/index.js:4
+msgid "Add canned reply"
+msgstr "তৈরি উত্তর যোগ করুন"
+
+#: assets/admin/index.js:4
+msgid "Edit canned reply"
+msgstr "তৈরি উত্তর সম্পাদনা"
+
+#: assets/admin/index.js:4
+msgid "New canned reply"
+msgstr "নতুন তৈরি উত্তর"
+
+#: assets/admin/index.js:4
+msgid "Title"
+msgstr "শিরোনাম"
+
+#: assets/admin/index.js:4
+msgid "Body"
+msgstr "মূল লেখা"
+
+#: assets/admin/index.js:4
+msgid "Available placeholders: {customer_name}, {customer_email}, {order_id}, {agent_name}"
+msgstr "ব্যবহারযোগ্য প্লেসহোল্ডার: {customer_name}, {customer_email}, {order_id}, {agent_name}"
+
+#: assets/admin/index.js:4
+msgid "Canned reply updated."
+msgstr "তৈরি উত্তর হালনাগাদ হয়েছে।"
+
+#: assets/admin/index.js:4
+msgid "Canned reply created."
+msgstr "তৈরি উত্তর তৈরি হয়েছে।"
+
+#: assets/admin/index.js:4
+#: assets/admin/index.js:8
+#: assets/admin/index.js:13
+msgid "Cancel"
+msgstr "বাতিল"
+
+#: assets/admin/index.js:4
+msgid "No canned replies yet."
+msgstr "এখনো কোনো তৈরি উত্তর নেই।"
+
+#: assets/admin/index.js:4
+msgid "Preview"
+msgstr "প্রিভিউ"
+
+#: assets/admin/index.js:4
+msgid "Actions"
+msgstr "কাজ"
+
+#: assets/admin/index.js:4
+#: assets/admin/index.js:7
+msgid "Edit"
+msgstr "সম্পাদনা"
+
+#: assets/admin/index.js:4
+msgid "Delete this canned reply?"
+msgstr "এই তৈরি উত্তরটি মুছবেন?"
+
+#: assets/admin/index.js:4
+msgid "Canned reply deleted."
+msgstr "তৈরি উত্তর মোছা হয়েছে।"
+
+#: assets/admin/index.js:4
+msgid "Deleting…"
+msgstr "মোছা হচ্ছে…"
+
+#: assets/admin/index.js:4
+#: assets/admin/index.js:12
+msgid "Delete"
+msgstr "মুছুন"
+
+#: assets/admin/index.js:4
+#: assets/admin/index.js:13
+msgid "Notifications"
+msgstr "নোটিফিকেশন"
+
+#: assets/admin/index.js:4
+msgid "Local email notifications only — sent via wp_mail(), nothing leaves your site."
+msgstr "শুধু লোকাল ইমেইল নোটিফিকেশন — wp_mail() দিয়ে পাঠানো হয়, আপনার সাইট থেকে কিছু বাইরে যায় না।"
+
+#: assets/admin/index.js:4
+msgid "Ticket event emails"
+msgstr "টিকিটের ঘটনার ইমেইল"
+
+#: assets/admin/index.js:4
+msgid "Email every support agent when a customer opens a new ticket."
+msgstr "গ্রাহক নতুন টিকিট খুললে প্রত্যেক সাপোর্ট এজেন্টকে ইমেইল করুন।"
+
+#: assets/admin/index.js:4
+msgid "Customer reply"
+msgstr "গ্রাহকের উত্তর"
+
+#: assets/admin/index.js:4
+msgid "Email the assigned agent (or all agents, if unassigned) when a customer replies."
+msgstr "গ্রাহক উত্তর দিলে দায়িত্বপ্রাপ্ত এজেন্টকে (কেউ দায়িত্বে না থাকলে সব এজেন্টকে) ইমেইল করুন।"
+
+#: assets/admin/index.js:4
+msgid "Agent reply"
+msgstr "এজেন্টের উত্তর"
+
+#: assets/admin/index.js:4
+msgid "Email the customer when an agent replies to their ticket."
+msgstr "এজেন্ট গ্রাহকের টিকিটে উত্তর দিলে গ্রাহককে ইমেইল করুন।"
+
+#: assets/admin/index.js:4
+msgid "Ticket assigned"
+msgstr "টিকিটের দায়িত্ব দেওয়া"
+
+#: assets/admin/index.js:4
+msgid "Email an agent when a ticket is assigned to them."
+msgstr "কোনো এজেন্টকে টিকিটের দায়িত্ব দিলে তাকে ইমেইল করুন।"
+
+#: assets/admin/index.js:4
+msgid "Also send agent alerts to"
+msgstr "এজেন্টদের সতর্কবার্তা এখানেও পাঠান"
+
+#: assets/admin/index.js:4
+msgid "Optional. A shared inbox that gets new ticket and reply emails along with the agents. Leave empty for none."
+msgstr "ঐচ্ছিক। একটি শেয়ার করা ইনবক্স, যা এজেন্টদের সাথে নতুন টিকিট ও উত্তরের ইমেইল পায়। না চাইলে খালি রাখুন।"
+
+#: assets/admin/index.js:4
+msgid "Notification settings saved."
+msgstr "নোটিফিকেশন সেটিংস সংরক্ষিত হয়েছে।"
+
+#: assets/admin/index.js:4
+msgid "Save notification settings"
+msgstr "নোটিফিকেশন সেটিংস সংরক্ষণ করুন"
+
+#: assets/admin/index.js:4
+msgid "Built in"
+msgstr "বিল্ট-ইন"
+
+#: assets/admin/index.js:4
+msgid "Your own"
+msgstr "আপনার নিজের"
+
+#: assets/admin/index.js:4
+msgid "None yet."
+msgstr "এখনো কিছু নেই।"
+
+#: assets/admin/index.js:4
+msgid "Category name"
+msgstr "বিভাগের নাম"
+
+#: assets/admin/index.js:4
+#: assets/admin/index.js:7
+msgid "Remove"
+msgstr "সরান"
+
+#: assets/admin/index.js:4
+msgid "New category name"
+msgstr "নতুন বিভাগের নাম"
+
+#: assets/admin/index.js:4
+msgid "For example: Wholesale"
+msgstr "যেমন: পাইকারি"
+
+#: assets/admin/index.js:4
+msgid "Add"
+msgstr "যোগ করুন"
+
+#: assets/admin/index.js:5
+msgid "Ticket categories"
+msgstr "টিকিটের বিভাগ"
+
+#: assets/admin/index.js:5
+msgid "What customers pick from when they open a ticket. Turning one off keeps it on older tickets."
+msgstr "টিকিট খোলার সময় গ্রাহকেরা যেগুলো থেকে বেছে নেন। একটি বন্ধ করলেও পুরোনো টিকিটে সেটি থেকে যায়।"
+
+#: assets/admin/index.js:5
+msgid "Categories saved."
+msgstr "বিভাগ সংরক্ষিত হয়েছে।"
+
+#: assets/admin/index.js:5
+msgid "Save categories"
+msgstr "বিভাগ সংরক্ষণ করুন"
+
+#: assets/admin/index.js:5
+msgid "Let customers reach you"
+msgstr "গ্রাহকেরা যেন আপনার কাছে পৌঁছাতে পারেন"
+
+#: assets/admin/index.js:5
+msgid "Who gets new ticket emails"
+msgstr "নতুন টিকিটের ইমেইল কারা পান"
+
+#: assets/admin/index.js:5
+msgid "What customers can ask about"
+msgstr "গ্রাহকেরা কী নিয়ে জানতে চাইতে পারেন"
+
+#: assets/admin/index.js:6
+#. translators: 1: current step, 2: number of steps
+#, js-format
+msgid "Setup · step %1$d of %2$d"
+msgstr "সেটআপ · %2$d ধাপের %1$d"
+
+#: assets/admin/index.js:6
+msgid "Skip setup"
+msgstr "সেটআপ বাদ দিন"
+
+#: assets/admin/index.js:6
+msgid "Show the support button on your store"
+msgstr "আপনার স্টোরে সাপোর্ট বাটন দেখান"
+
+#: assets/admin/index.js:6
+msgid "A small button in the corner of every page except cart and checkout. Customers can also always reach you from My Account → Support."
+msgstr "কার্ট ও চেকআউট ছাড়া প্রতিটি পেজের কোণে একটি ছোট বাটন। গ্রাহকেরা সবসময় My Account → সাপোর্ট থেকেও আপনার কাছে পৌঁছাতে পারেন।"
+
+#: assets/admin/index.js:7
+#. translators: %d: number of people who can answer tickets
+#, js-format
+msgid "New tickets and replies are emailed to the %d person who can answer tickets."
+msgid_plural "New tickets and replies are emailed to the %d people who can answer tickets."
+msgstr[0] "নতুন টিকিট ও উত্তর টিকিটের উত্তর দিতে পারেন এমন %d জনকে ইমেইল করা হয়।"
+msgstr[1] "নতুন টিকিট ও উত্তর টিকিটের উত্তর দিতে পারেন এমন %d জনকে ইমেইল করা হয়।"
+
+#: assets/admin/index.js:7
+msgid "Also send them to (optional)"
+msgstr "এখানেও পাঠান (ঐচ্ছিক)"
+
+#: assets/admin/index.js:7
+msgid "For example a shared support inbox. You can change this later under Notifications."
+msgstr "যেমন একটি শেয়ার করা সাপোর্ট ইনবক্স। পরে নোটিফিকেশন-এ এটি বদলাতে পারবেন।"
+
+#: assets/admin/index.js:7
+#: assets/admin/index.js:13
+msgid "Next"
+msgstr "পরবর্তী"
+
+#: assets/admin/index.js:7
+msgid "Finish"
+msgstr "শেষ করুন"
+
+#: assets/admin/index.js:7
+msgid "just now"
+msgstr "এইমাত্র"
+
+#: assets/admin/index.js:7
+#. translators: %d: minutes
+#, js-format
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] "%d মিনিট"
+msgstr[1] "%d মিনিট"
+
+#: assets/admin/index.js:7
+#. translators: %d: hours
+#, js-format
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d ঘণ্টা"
+msgstr[1] "%d ঘণ্টা"
+
+#: assets/admin/index.js:7
+#. translators: %d: days
+#, js-format
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d দিন"
+msgstr[1] "%d দিন"
+
+#: assets/admin/index.js:7
+#: assets/admin/index.js:8
+#: assets/admin/index.js:11
+msgid "Pending"
+msgstr "অপেক্ষমাণ"
+
+#: assets/admin/index.js:7
+#: assets/admin/index.js:8
+#: assets/admin/index.js:11
+msgid "Resolved"
+msgstr "সমাধান হয়েছে"
+
+#: assets/admin/index.js:7
+#: assets/admin/index.js:8
+#: assets/admin/index.js:11
+msgid "Closed"
+msgstr "বন্ধ"
+
+#: assets/admin/index.js:7
+msgid "New tickets per day, last 7 days"
+msgstr "দিনপ্রতি নতুন টিকিট, গত ৭ দিন"
+
+#: assets/admin/index.js:7
+msgid "What needs you today."
+msgstr "আজ কী কী আপনার অপেক্ষায়।"
+
+#: assets/admin/index.js:7
+#: assets/admin/index.js:8
+msgid "Refresh"
+msgstr "রিফ্রেশ"
+
+#: assets/admin/index.js:7
+msgid "Open tickets"
+msgstr "খোলা টিকিট"
+
+#: assets/admin/index.js:7
+msgid "Customers cannot reach you yet"
+msgstr "গ্রাহকেরা এখনো আপনার কাছে পৌঁছাতে পারছেন না"
+
+#: assets/admin/index.js:7
+msgid "The chat widget is off. Turn it on so customers can write to you from your store."
+msgstr "চ্যাট উইজেট বন্ধ। গ্রাহকেরা যেন আপনার স্টোর থেকে লিখতে পারেন সেজন্য এটি চালু করুন।"
+
+#: assets/admin/index.js:7
+msgid "Set up the widget"
+msgstr "উইজেট সেটআপ করুন"
+
+#: assets/admin/index.js:7
+#. translators: %s: how long
+#, js-format
+msgid "oldest waiting %s"
+msgstr "সবচেয়ে পুরোনোটি %s অপেক্ষায়"
+
+#: assets/admin/index.js:7
+msgid "nothing waiting"
+msgstr "কিছুই অপেক্ষায় নেই"
+
+#: assets/admin/index.js:7
+msgid "waiting for the customer"
+msgstr "গ্রাহকের অপেক্ষায়"
+
+#: assets/admin/index.js:7
+#: assets/admin/index.js:8
+#: assets/admin/index.js:12
+#: assets/admin/index.js:13
+msgid "Unassigned"
+msgstr "দায়িত্বহীন"
+
+#: assets/admin/index.js:7
+msgid "nobody owns these yet"
+msgstr "এগুলোর এখনো কোনো দায়িত্বপ্রাপ্ত নেই"
+
+#: assets/admin/index.js:7
+msgid "everything has an owner"
+msgstr "সবকিছুর দায়িত্বপ্রাপ্ত আছে"
+
+#: assets/admin/index.js:7
+msgid "New, last 7 days"
+msgstr "নতুন, গত ৭ দিন"
+
+#: assets/admin/index.js:7
+#. translators: %d: tickets
+#, js-format
+msgid "%d ticket waiting now"
+msgid_plural "%d tickets waiting now"
+msgstr[0] "এখন %dটি টিকিট অপেক্ষায়"
+msgstr[1] "এখন %dটি টিকিট অপেক্ষায়"
+
+#: assets/admin/index.js:7
+msgid "all caught up"
+msgstr "সব কাজ শেষ"
+
+#: assets/admin/index.js:7
+msgid "New tickets, last 7 days"
+msgstr "নতুন টিকিট, গত ৭ দিন"
+
+#: assets/admin/index.js:7
+msgid "Latest tickets"
+msgstr "সাম্প্রতিক টিকিট"
+
+#: assets/admin/index.js:7
+msgid "View all"
+msgstr "সব দেখুন"
+
+#: assets/admin/index.js:7
+msgid "No tickets yet. They show up here as soon as a customer writes in."
+msgstr "এখনো কোনো টিকিট নেই। গ্রাহক লিখলেই এখানে দেখা যাবে।"
+
+#: assets/admin/index.js:7
+msgid "Setup and status"
+msgstr "সেটআপ ও অবস্থা"
+
+#: assets/admin/index.js:7
+msgid "Support widget"
+msgstr "সাপোর্ট উইজেট"
+
+#: assets/admin/index.js:7
+msgid "Off: customers cannot start a ticket from your store."
+msgstr "বন্ধ: গ্রাহকেরা আপনার স্টোর থেকে টিকিট শুরু করতে পারবেন না।"
+
+#: assets/admin/index.js:7
+#: assets/admin/index.js:13
+msgid "On"
+msgstr "চালু"
+
+#: assets/admin/index.js:7
+#: assets/admin/index.js:13
+msgid "Off"
+msgstr "বন্ধ"
+
+#: assets/admin/index.js:7
+msgid "Privacy"
+msgstr "গোপনীয়তা"
+
+#: assets/admin/index.js:7
+#. translators: %d: days
+#, js-format
+msgid "Tickets are kept for %d days."
+msgstr "টিকিট %d দিন রাখা হয়।"
+
+#: assets/admin/index.js:7
+msgid "Set"
+msgstr "নির্ধারিত"
+
+#: assets/admin/index.js:7
+msgid "Order storage"
+msgstr "অর্ডার সংরক্ষণ"
+
+#: assets/admin/index.js:7
+msgid "Works with WooCommerce high-performance order storage."
+msgstr "WooCommerce-এর হাই-পারফরম্যান্স অর্ডার স্টোরেজের সাথে কাজ করে।"
+
+#: assets/admin/index.js:7
+msgid "Compatible"
+msgstr "সামঞ্জস্যপূর্ণ"
+
+#: assets/admin/index.js:7
+msgid "Everything is stored in your own WordPress database. No outside account is needed."
+msgstr "সবকিছু আপনার নিজের WordPress ডেটাবেসে থাকে। বাইরের কোনো অ্যাকাউন্ট লাগে না।"
+
+#: assets/admin/index.js:7
+#: assets/admin/index.js:13
+msgid "Data & Privacy"
+msgstr "ডেটা ও গোপনীয়তা"
+
+#: assets/admin/index.js:7
+msgid "Data minimization by default — sync only what agents need. Historical import stays off unless you opt in."
+msgstr "ডিফল্টভাবে ন্যূনতম তথ্য — এজেন্টদের যা দরকার শুধু তাই সিঙ্ক হয়। আপনি না চাইলে পুরোনো টিকিট আনা বন্ধ থাকে।"
+
+#: assets/admin/index.js:7
+msgid "Customer fields"
+msgstr "গ্রাহকের ফিল্ড"
+
+#: assets/admin/index.js:7
+msgid "Allow billing address sync"
+msgstr "বিলিং ঠিকানা সিঙ্কের অনুমতি দিন"
+
+#: assets/admin/index.js:7
+msgid "Useful for shipping disputes. Off by default."
+msgstr "শিপিং নিয়ে বিরোধে কাজে লাগে। ডিফল্টভাবে বন্ধ।"
+
+#: assets/admin/index.js:7
+msgid "Allow phone number sync"
+msgstr "ফোন নম্বর সিঙ্কের অনুমতি দিন"
+
+#: assets/admin/index.js:7
+msgid "Only when agents need to call the customer."
+msgstr "শুধু যখন এজেন্টদের গ্রাহককে ফোন করতে হয়।"
+
+#: assets/admin/index.js:7
+msgid "Share diagnostics with consent"
+msgstr "সম্মতিসহ ডায়াগনস্টিকস শেয়ার করুন"
+
+#: assets/admin/index.js:7
+msgid "Sanitized environment data only — never automatic full log upload."
+msgstr "শুধু সংবেদনশীল তথ্য বাদ দেওয়া পরিবেশের তথ্য — পুরো লগ কখনো নিজে থেকে আপলোড হয় না।"
+
+#: assets/admin/index.js:7
+msgid "Historical import"
+msgstr "পুরোনো টিকিট আনা"
+
+#: assets/admin/index.js:7
+msgid "Import window"
+msgstr "আনার সময়সীমা"
+
+#: assets/admin/index.js:7
+msgid "Off (recommended)"
+msgstr "বন্ধ (প্রস্তাবিত)"
+
+#: assets/admin/index.js:7
+msgid "Last 30 days"
+msgstr "গত ৩০ দিন"
+
+#: assets/admin/index.js:7
+msgid "Last 60 days"
+msgstr "গত ৬০ দিন"
+
+#: assets/admin/index.js:7
+msgid "Last 90 days"
+msgstr "গত ৯০ দিন"
+
+#: assets/admin/index.js:7
+msgid "Retention"
+msgstr "রাখার মেয়াদ"
+
+#: assets/admin/index.js:7
+msgid "Synced context retention (days)"
+msgstr "সিঙ্ক করা তথ্য রাখার মেয়াদ (দিন)"
+
+#: assets/admin/index.js:7
+msgid "WordPress privacy tools"
+msgstr "WordPress গোপনীয়তা টুল"
+
+#: assets/admin/index.js:7
+msgid "Deskovi registers a privacy-policy suggestion and ticket export/erase under Tools → Export/Erase Personal Data."
+msgstr "Deskovi টুল → ব্যক্তিগত তথ্য এক্সপোর্ট/মুছুন-এ একটি গোপনীয়তা নীতির প্রস্তাব এবং টিকিট এক্সপোর্ট/মোছা যোগ করে।"
+
+#: assets/admin/index.js:7
+#: assets/admin/index.js:13
+msgid "Save failed."
+msgstr "সংরক্ষণ ব্যর্থ হয়েছে।"
+
+#: assets/admin/index.js:7
+msgid "Save privacy settings"
+msgstr "গোপনীয়তা সেটিংস সংরক্ষণ করুন"
+
+#: assets/admin/index.js:7
+msgid "Request remote data deletion"
+msgstr "দূরের তথ্য মোছার অনুরোধ করুন"
+
+#: assets/admin/index.js:7
+msgid "Dropdown"
+msgstr "ড্রপডাউন"
+
+#: assets/admin/index.js:7
+msgid "Checkbox"
+msgstr "চেকবক্স"
+
+#: assets/admin/index.js:7
+msgid "Short text"
+msgstr "ছোট লেখা"
+
+#: assets/admin/index.js:7
+msgid "Questions on the ticket form"
+msgstr "টিকিট ফর্মের প্রশ্ন"
+
+#: assets/admin/index.js:7
+msgid "Ask for what you always need, such as a phone model or a size. Customers see these on the new ticket form; their answers show at the top of the ticket. Changing a question later does not change answers already given."
+msgstr "যা সবসময় দরকার হয় তা জিজ্ঞেস করুন, যেমন ফোনের মডেল বা সাইজ। গ্রাহকেরা এগুলো নতুন টিকিটের ফর্মে দেখেন; তাদের উত্তর টিকিটের ওপরে দেখা যায়। পরে প্রশ্ন বদলালে আগে দেওয়া উত্তর বদলায় না।"
+
+#: assets/admin/index.js:7
+msgid "No extra questions. The form asks only for a subject, category, order and message."
+msgstr "বাড়তি কোনো প্রশ্ন নেই। ফর্মে শুধু বিষয়, বিভাগ, অর্ডার ও বার্তা চাওয়া হয়।"
+
+#: assets/admin/index.js:7
+msgid "Question"
+msgstr "প্রশ্ন"
+
+#: assets/admin/index.js:7
+msgid "For example: Which phone model?"
+msgstr "যেমন: কোন ফোন মডেল?"
+
+#: assets/admin/index.js:7
+msgid "Answer type"
+msgstr "উত্তরের ধরন"
+
+#: assets/admin/index.js:7
+msgid "Choices, one per line"
+msgstr "পছন্দগুলো, প্রতি লাইনে একটি"
+
+#: assets/admin/index.js:7
+msgid "Required"
+msgstr "আবশ্যক"
+
+#: assets/admin/index.js:7
+msgid "Customers can leave it unticked."
+msgstr "গ্রাহকেরা টিক না দিয়েও রাখতে পারেন।"
+
+#: assets/admin/index.js:7
+msgid "Move up"
+msgstr "ওপরে সরান"
+
+#: assets/admin/index.js:7
+msgid "Move down"
+msgstr "নিচে সরান"
+
+#: assets/admin/index.js:7
+msgid "Add a question"
+msgstr "প্রশ্ন যোগ করুন"
+
+#: assets/admin/index.js:7
+msgid "Form fields saved."
+msgstr "ফর্মের ফিল্ড সংরক্ষিত হয়েছে।"
+
+#: assets/admin/index.js:7
+msgid "Save questions"
+msgstr "প্রশ্ন সংরক্ষণ করুন"
+
+#: assets/admin/index.js:8
+#. translators: %d: maximum number of questions
+#, js-format
+msgid "You can add up to %d questions."
+msgstr "আপনি সর্বোচ্চ %dটি প্রশ্ন যোগ করতে পারেন।"
+
+#: assets/admin/index.js:8
+msgid "Answers from the ticket form"
+msgstr "টিকিট ফর্মের উত্তর"
+
+#: assets/admin/index.js:8
+#: assets/admin/index.js:13
+msgid "Urgent"
+msgstr "জরুরি"
+
+#: assets/admin/index.js:8
+#: assets/admin/index.js:13
+msgid "High"
+msgstr "বেশি"
+
+#: assets/admin/index.js:8
+#: assets/admin/index.js:13
+msgid "Low"
+msgstr "কম"
+
+#: assets/admin/index.js:8
+#: assets/admin/index.js:13
+msgid "Normal"
+msgstr "সাধারণ"
+
+#: assets/admin/index.js:8
+msgid "View saved."
+msgstr "ভিউ সংরক্ষিত হয়েছে।"
+
+#: assets/admin/index.js:8
+msgid "Ticket split."
+msgstr "টিকিট আলাদা করা হয়েছে।"
+
+#: assets/admin/index.js:8
+#: assets/admin/index.js:13
+msgid "Tickets"
+msgstr "টিকিট"
+
+#: assets/admin/index.js:8
+msgid "Tickets are created, replied to, and stored locally in your WordPress database."
+msgstr "টিকিট তৈরি, উত্তর দেওয়া ও সংরক্ষণ সবই আপনার WordPress ডেটাবেসে লোকালি হয়।"
+
+#: assets/admin/index.js:8
+msgid "Search tickets"
+msgstr "টিকিট খুঁজুন"
+
+#: assets/admin/index.js:8
+msgid "Search subject, name, or email…"
+msgstr "বিষয়, নাম বা ইমেইল খুঁজুন…"
+
+#: assets/admin/index.js:8
+msgid "Export CSV"
+msgstr "CSV এক্সপোর্ট"
+
+#: assets/admin/index.js:8
+msgid "All"
+msgstr "সব"
+
+#: assets/admin/index.js:8
+msgid "Assigned to me"
+msgstr "আমার দায়িত্বে"
+
+#: assets/admin/index.js:8
+msgid "Any status"
+msgstr "যেকোনো অবস্থা"
+
+#: assets/admin/index.js:8
+msgid "Open or pending"
+msgstr "খোলা বা অপেক্ষমাণ"
+
+#: assets/admin/index.js:8
+#: assets/admin/index.js:13
+msgid "Priority"
+msgstr "অগ্রাধিকার"
+
+#: assets/admin/index.js:8
+msgid "Any priority"
+msgstr "যেকোনো অগ্রাধিকার"
+
+#: assets/admin/index.js:8
+msgid "Any category"
+msgstr "যেকোনো বিভাগ"
+
+#: assets/admin/index.js:8
+msgid "Clear filters"
+msgstr "ফিল্টার মুছুন"
+
+#: assets/admin/index.js:8
+#. translators: %s: view name
+#, js-format
+msgid "Delete the view %s"
+msgstr "%s ভিউটি মুছুন"
+
+#: assets/admin/index.js:8
+msgid "Choose a filter first"
+msgstr "আগে একটি ফিল্টার বেছে নিন"
+
+#: assets/admin/index.js:8
+msgid "Save this view"
+msgstr "এই ভিউ সংরক্ষণ করুন"
+
+#: assets/admin/index.js:8
+msgid "Name, for example \"Urgent refunds\""
+msgstr "নাম, যেমন \"জরুরি রিফান্ড\""
+
+#: assets/admin/index.js:9
+#. translators: 1: result count, 2: search query
+#, js-format
+msgid "%1$d result(s) for \"%2$s\""
+msgstr "\"%2$s\"-এর জন্য %1$dটি ফলাফল"
+
+#: assets/admin/index.js:10
+#. translators: %d: total ticket count
+#, js-format
+msgid "%d ticket(s) found"
+msgstr "%dটি টিকিট পাওয়া গেছে"
+
+#: assets/admin/index.js:10
+msgid "Select all"
+msgstr "সব বাছাই করুন"
+
+#: assets/admin/index.js:11
+#. translators: %d: number of selected tickets
+#, js-format
+msgid "%d selected"
+msgstr "%dটি বাছাই করা"
+
+#: assets/admin/index.js:11
+msgid "Status updated for selected tickets."
+msgstr "বাছাই করা টিকিটের অবস্থা হালনাগাদ হয়েছে।"
+
+#: assets/admin/index.js:11
+msgid "Set status…"
+msgstr "অবস্থা ঠিক করুন…"
+
+#: assets/admin/index.js:12
+#. translators: %d: number of tickets to delete
+#, js-format
+msgid "Delete %d ticket(s)? This can't be undone."
+msgstr "%dটি টিকিট মুছবেন? এটি আর ফেরানো যাবে না।"
+
+#: assets/admin/index.js:12
+msgid "Selected tickets deleted."
+msgstr "বাছাই করা টিকিট মোছা হয়েছে।"
+
+#: assets/admin/index.js:12
+msgid "No tickets match this search/filter."
+msgstr "এই খোঁজ/ফিল্টারের সাথে কোনো টিকিট মেলেনি।"
+
+#: assets/admin/index.js:12
+msgid "No tickets yet. Create one to test the bridge."
+msgstr "এখনো কোনো টিকিট নেই। সংযোগ পরীক্ষা করতে একটি তৈরি করুন।"
+
+#: assets/admin/index.js:12
+#. translators: %s: ticket subject
+#, js-format
+msgid "Select ticket: %s"
+msgstr "টিকিট বাছাই করুন: %s"
+
+#: assets/admin/index.js:12
+msgid "Prev"
+msgstr "আগের"
+
+#: assets/admin/index.js:13
+#. translators: 1: current page, 2: total pages
+#, js-format
+msgid "Page %1$d of %2$d"
+msgstr "%2$d পেজের %1$d"
+
+#: assets/admin/index.js:13
+msgid "Order ID (optional)"
+msgstr "অর্ডার আইডি (ঐচ্ছিক)"
+
+#: assets/admin/index.js:13
+msgid "Ticket created."
+msgstr "টিকিট তৈরি হয়েছে।"
+
+#: assets/admin/index.js:13
+msgid "Select a ticket or create a new one to exercise the bridge."
+msgstr "সংযোগ পরীক্ষা করতে একটি টিকিট বাছাই করুন বা নতুন তৈরি করুন।"
+
+#: assets/admin/index.js:13
+msgid "Order context"
+msgstr "অর্ডারের তথ্য"
+
+#: assets/admin/index.js:13
+msgid "Order"
+msgstr "অর্ডার"
+
+#: assets/admin/index.js:13
+msgid "Shipping"
+msgstr "শিপিং"
+
+#: assets/admin/index.js:13
+msgid "Billing"
+msgstr "বিলিং"
+
+#: assets/admin/index.js:13
+msgid "Phone"
+msgstr "ফোন"
+
+#: assets/admin/index.js:13
+msgid "Address/phone hidden by privacy settings."
+msgstr "গোপনীয়তা সেটিংসের কারণে ঠিকানা/ফোন লুকানো।"
+
+#: assets/admin/index.js:13
+msgid "Hide timeline"
+msgstr "সময়রেখা লুকান"
+
+#: assets/admin/index.js:13
+msgid "Show timeline"
+msgstr "সময়রেখা দেখান"
+
+#: assets/admin/index.js:13
+msgid "Refund"
+msgstr "রিফান্ড"
+
+#: assets/admin/index.js:13
+msgid "Amount (leave blank for full remaining amount)"
+msgstr "অঙ্ক (বাকি পুরো অঙ্কের জন্য খালি রাখুন)"
+
+#: assets/admin/index.js:13
+msgid "Reason (optional)"
+msgstr "কারণ (ঐচ্ছিক)"
+
+#: assets/admin/index.js:13
+msgid "Enter a valid refund amount, or leave it blank for the full remaining amount."
+msgstr "সঠিক রিফান্ডের অঙ্ক লিখুন, অথবা বাকি পুরো অঙ্কের জন্য খালি রাখুন।"
+
+#: assets/admin/index.js:13
+msgid "Refund issued."
+msgstr "রিফান্ড দেওয়া হয়েছে।"
+
+#: assets/admin/index.js:13
+msgid "Processing…"
+msgstr "প্রক্রিয়া চলছে…"
+
+#: assets/admin/index.js:13
+msgid "Issue refund"
+msgstr "রিফান্ড দিন"
+
+#: assets/admin/index.js:13
+msgid "Invoice email resent."
+msgstr "ইনভয়েস ইমেইল আবার পাঠানো হয়েছে।"
+
+#: assets/admin/index.js:13
+msgid "Resend invoice"
+msgstr "ইনভয়েস আবার পাঠান"
+
+#: assets/admin/index.js:13
+msgid "Order unlinked."
+msgstr "অর্ডার বিচ্ছিন্ন করা হয়েছে।"
+
+#: assets/admin/index.js:13
+msgid "Unlink order"
+msgstr "অর্ডার বিচ্ছিন্ন করুন"
+
+#: assets/admin/index.js:13
+msgid "No order linked. Enter a WooCommerce order ID to attach context."
+msgstr "কোনো অর্ডার যুক্ত নেই। তথ্য যুক্ত করতে একটি WooCommerce অর্ডার আইডি লিখুন।"
+
+#: assets/admin/index.js:13
+msgid "Order linked."
+msgstr "অর্ডার যুক্ত হয়েছে।"
+
+#: assets/admin/index.js:13
+msgid "Enter a valid order ID."
+msgstr "সঠিক অর্ডার আইডি লিখুন।"
+
+#: assets/admin/index.js:13
+msgid "Linking…"
+msgstr "যুক্ত হচ্ছে…"
+
+#: assets/admin/index.js:13
+msgid "Link order"
+msgstr "অর্ডার যুক্ত করুন"
+
+#: assets/admin/index.js:13
+msgid "Assigned to"
+msgstr "দায়িত্বে"
+
+#: assets/admin/index.js:13
+msgid "Assignment updated."
+msgstr "দায়িত্ব হালনাগাদ হয়েছে।"
+
+#: assets/admin/index.js:13
+msgid "Priority updated."
+msgstr "অগ্রাধিকার হালনাগাদ হয়েছে।"
+
+#: assets/admin/index.js:13
+msgid "Status updated."
+msgstr "অবস্থা হালনাগাদ হয়েছে।"
+
+#: assets/admin/index.js:13
+msgid "Merge into another ticket…"
+msgstr "অন্য টিকিটের সাথে একত্রিত করুন…"
+
+#: assets/admin/index.js:13
+msgid "Find the ticket this one belongs to"
+msgstr "এই টিকিটটি যে টিকিটের অংশ সেটি খুঁজুন"
+
+#: assets/admin/index.js:13
+msgid "No other tickets found. Try a subject, a name or an email."
+msgstr "অন্য কোনো টিকিট পাওয়া যায়নি। বিষয়, নাম বা ইমেইল দিয়ে চেষ্টা করুন।"
+
+#: assets/admin/index.js:13
+#. translators: 1: this ticket, 2: the ticket it goes into
+#, js-format
+msgid "Move all messages and files of \"%1$s\" into \"%2$s\" and delete \"%1$s\"? This cannot be undone. Nobody is emailed."
+msgstr "\"%1$s\"-এর সব বার্তা ও ফাইল \"%2$s\"-এ সরিয়ে \"%1$s\" মুছে দেবেন? এটি আর ফেরানো যাবে না। কাউকে ইমেইল করা হবে না।"
+
+#: assets/admin/index.js:13
+msgid "Tickets merged."
+msgstr "টিকিট একত্রিত হয়েছে।"
+
+#: assets/admin/index.js:13
+msgid "Merge into this"
+msgstr "এটির সাথে একত্রিত করুন"
+
+#: assets/admin/index.js:13
+msgid "internal"
+msgstr "অভ্যন্তরীণ"
+
+#: assets/admin/index.js:13
+msgid "Split into a new ticket from here…"
+msgstr "এখান থেকে নতুন টিকিটে আলাদা করুন…"
+
+#: assets/admin/index.js:13
+msgid "This message and every message after it move to a new ticket. Nobody is emailed. Subject of the new ticket:"
+msgstr "এই বার্তা ও এর পরের সব বার্তা একটি নতুন টিকিটে যাবে। কাউকে ইমেইল করা হবে না। নতুন টিকিটের বিষয়:"
+
+#: assets/admin/index.js:13
+msgid "Split ticket"
+msgstr "টিকিট আলাদা করুন"
+
+#: assets/admin/index.js:13
+msgid "is too large (max 5 MB)."
+msgstr "অনেক বড় (সর্বোচ্চ ৫ MB)।"
+
+#: assets/admin/index.js:13
+msgid "is not an allowed type (jpg, jpeg, png, gif, webp, pdf, txt)."
+msgstr "অনুমোদিত ধরনের নয় (jpg, jpeg, png, gif, webp, pdf, txt)।"
+
+#: assets/admin/index.js:13
+msgid "Remove file"
+msgstr "ফাইল সরান"
+
+#: assets/admin/index.js:13
+msgid "Internal note (not visible to customer)"
+msgstr "অভ্যন্তরীণ নোট (গ্রাহক দেখবেন না)"
+
+#: assets/admin/index.js:13
+msgid "Reply sent."
+msgstr "উত্তর পাঠানো হয়েছে।"
+
+#: assets/admin/index.js:13
+msgid "Uploading files…"
+msgstr "ফাইল আপলোড হচ্ছে…"
+
+#: assets/admin/index.js:13
+msgid "Sending…"
+msgstr "পাঠানো হচ্ছে…"
+
+#: assets/admin/index.js:13
+msgid "Send reply"
+msgstr "উত্তর পাঠান"
+
+#: assets/admin/index.js:13
+msgid "Attach file"
+msgstr "ফাইল সংযুক্ত করুন"
+
+#: assets/admin/index.js:13
+msgid "Attach"
+msgstr "সংযুক্ত করুন"
+
+#: assets/admin/index.js:13
+msgid "Insert canned reply"
+msgstr "তৈরি উত্তর বসান"
+
+#: assets/admin/index.js:13
+msgid "Insert canned reply…"
+msgstr "তৈরি উত্তর বসান…"
+
+#: assets/admin/index.js:13
+msgid "Widget"
+msgstr "উইজেট"
+
+#: assets/admin/index.js:13
+msgid "Theme-safe launcher with lazy load after interaction — not another always-on chat bubble that taxes every page view."
+msgstr "থিমের সাথে নিরাপদ লঞ্চার, যা ক্লিকের পরেই লোড হয় — প্রতিটি পেজ ভিউয়ে বোঝা বাড়ানো সারাক্ষণ চালু চ্যাট বাবল নয়।"
+
+#: assets/admin/index.js:13
+msgid "Storefront launcher"
+msgstr "স্টোরের লঞ্চার"
+
+#: assets/admin/index.js:13
+msgid "Loads on storefront (skips checkout)"
+msgstr "স্টোরে লোড হয় (চেকআউট বাদে)"
+
+#: assets/admin/index.js:13
+msgid "No frontend assets"
+msgstr "ফ্রন্টএন্ডে কোনো ফাইল নেই"
+
+#: assets/admin/index.js:13
+msgid "Enable support widget"
+msgstr "সাপোর্ট উইজেট চালু করুন"
+
+#: assets/admin/index.js:13
+msgid "When off, Deskovi adds zero scripts on the storefront. When on, a lazy launcher appears (not on cart/checkout)."
+msgstr "বন্ধ থাকলে Deskovi স্টোরে কোনো স্ক্রিপ্ট যোগ করে না। চালু থাকলে একটি লেজি লঞ্চার দেখা যায় (কার্ট/চেকআউটে নয়)।"
+
+#: assets/admin/index.js:13
+msgid "Placement"
+msgstr "অবস্থান"
+
+#: assets/admin/index.js:13
+msgid "Bottom right"
+msgstr "নিচে ডানে"
+
+#: assets/admin/index.js:13
+msgid "Bottom left"
+msgstr "নিচে বাঁয়ে"
+
+#: assets/admin/index.js:13
+msgid "Theme"
+msgstr "থিম"
+
+#: assets/admin/index.js:13
+msgid "System"
+msgstr "সিস্টেম"
+
+#: assets/admin/index.js:13
+msgid "Light"
+msgstr "হালকা"
+
+#: assets/admin/index.js:13
+msgid "Dark"
+msgstr "গাঢ়"
+
+#: assets/admin/index.js:13
+msgid "Launcher button label"
+msgstr "লঞ্চার বাটনের লেখা"
+
+#: assets/admin/index.js:13
+msgid "Leave empty to show an icon-only button. Add a short label like 'Chat with us' if you want text next to the icon."
+msgstr "শুধু আইকনের বাটন দেখাতে খালি রাখুন। আইকনের পাশে লেখা চাইলে 'আমাদের সাথে কথা বলুন'-এর মতো ছোট লেখা দিন।"
+
+#: assets/admin/index.js:13
+msgid "Live behavior"
+msgstr "লাইভ আচরণ"
+
+#: assets/admin/index.js:13
+msgid "Logged-in shoppers and verified guests (order + email OTP) can open tickets. Unread badges poll while the panel is open. Full UI loads only after the launcher is opened; cart/checkout never get the bundle."
+msgstr "লগইন করা ক্রেতা ও যাচাই করা অতিথিরা (অর্ডার + ইমেইল OTP) টিকিট খুলতে পারেন। প্যানেল খোলা থাকলে অপঠিত ব্যাজ নিয়মিত হালনাগাদ হয়। লঞ্চার খোলার পরেই পুরো UI লোড হয়; কার্ট/চেকআউট কখনো এই বান্ডেল পায় না।"
+
+#: assets/admin/index.js:13
+msgid "My Account"
+msgstr "My Account"
+
+#: assets/admin/index.js:13
+msgid "Support tab and \"Get help\" on orders"
+msgstr "সাপোর্ট ট্যাব এবং অর্ডারে \"সাহায্য নিন\""
+
+#: assets/admin/index.js:13
+msgid "Adds a Support tab to WooCommerce My Account where customers see, open and reply to their tickets, and a \"Get help\" button on each order that starts a ticket already linked to it. Works even when the launcher above is off."
+msgstr "WooCommerce My Account-এ একটি সাপোর্ট ট্যাব যোগ করে, যেখানে গ্রাহকেরা তাদের টিকিট দেখেন, খোলেন ও উত্তর দেন, এবং প্রতিটি অর্ডারে একটি \"সাহায্য নিন\" বাটন যোগ করে যা আগে থেকেই সেই অর্ডারের সাথে যুক্ত টিকিট শুরু করে। ওপরের লঞ্চার বন্ধ থাকলেও কাজ করে।"
+
+#: assets/admin/index.js:13
+msgid "To show the same panel on any page, add the \"Deskovi support\" block or the [deskovi_support] shortcode. Use [deskovi_support view=\"new\"] to open the new ticket form first."
+msgstr "যেকোনো পেজে একই প্যানেল দেখাতে \"Deskovi সাপোর্ট\" ব্লক বা [deskovi_support] শর্টকোড যোগ করুন। আগে নতুন টিকিটের ফর্ম খুলতে [deskovi_support view=\"new\"] ব্যবহার করুন।"
+
+#: assets/admin/index.js:13
+msgid "Suggest help articles while the customer writes"
+msgstr "গ্রাহক লেখার সময় সহায়তা নিবন্ধ প্রস্তাব করুন"
+
+#: assets/admin/index.js:13
+msgid "Shows up to three of your published help articles that match the subject (or the start of the message) in the new ticket form, wherever it appears: the launcher, My Account and the support block. Nothing shows until you publish articles under Deskovi → Help center."
+msgstr "নতুন টিকিটের ফর্ম যেখানেই থাকুক — লঞ্চার, My Account ও সাপোর্ট ব্লক — সেখানে বিষয়ের (বা বার্তার শুরুর) সাথে মেলে এমন সর্বোচ্চ তিনটি প্রকাশিত সহায়তা নিবন্ধ দেখায়। Deskovi → সহায়তা কেন্দ্র-এ নিবন্ধ প্রকাশ না করা পর্যন্ত কিছুই দেখা যায় না।"
+
+#: assets/admin/index.js:13
+msgid "Save widget settings"
+msgstr "উইজেট সেটিংস সংরক্ষণ করুন"
+
+#: assets/admin/index.js:13
+msgid "Work"
+msgstr "কাজ"
+
+#: assets/admin/index.js:13
+msgid "Insights"
+msgstr "অন্তর্দৃষ্টি"
+
+#: assets/admin/index.js:13
+msgid "Automate"
+msgstr "অটোমেশন"
+
+#: assets/admin/index.js:13
+msgid "Channels"
+msgstr "চ্যানেল"
+
+#: assets/admin/index.js:13
+msgid "Failed to load Deskovi admin data."
+msgstr "Deskovi অ্যাডমিনের তথ্য লোড করা যায়নি।"
+
+#: assets/admin/index.js:13
+msgid "Widget settings saved."
+msgstr "উইজেট সেটিংস সংরক্ষিত হয়েছে।"
+
+#: assets/admin/index.js:13
+msgid "Privacy settings saved."
+msgstr "গোপনীয়তা সেটিংস সংরক্ষিত হয়েছে।"
+
+#: assets/admin/index.js:13
+msgid "Deskovi sections"
+msgstr "Deskovi-র অংশসমূহ"

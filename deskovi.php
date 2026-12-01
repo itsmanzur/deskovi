@@ -81,6 +81,8 @@ function itsdesk() {
 add_action(
 	'plugins_loaded',
 	static function () {
+		// Bundled translations in /languages. A wordpress.org language pack, when installed, wins.
+		load_plugin_textdomain( 'deskovi', false, dirname( plugin_basename( ITSDESK_FILE ) ) . '/languages' );
 		itsdesk()->init();
 	}
 );
