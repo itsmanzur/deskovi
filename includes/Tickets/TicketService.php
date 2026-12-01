@@ -1034,6 +1034,18 @@ final class TicketService {
 			$out['ids'] = $ids;
 		}
 
+		/**
+		 * Lets an add-on leave tickets out of the admin ticket list (and CSV export), for example
+		 * tickets put aside until later. Return the ids to hide; at most 5,000 are used.
+		 *
+		 * @param array<int, string>   $ids     Ticket ids to leave out (empty by default).
+		 * @param array<string, mixed> $filters The normalised list filters.
+		 */
+		$exclude = apply_filters( 'itsdesk_ticket_exclude_ids', array(), $filters );
+		if ( is_array( $exclude ) && array() !== $exclude ) {
+			$out['exclude_ids'] = $exclude;
+		}
+
 		// An agent limited to their own tickets (see Capabilities::scope_agent_id()) only gets those.
 		$scope = Capabilities::scope_agent_id();
 		if ( $scope > 0 ) {

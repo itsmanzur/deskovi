@@ -70,6 +70,10 @@ export type TicketDetailContext = {
 	refreshTicket: () => void;
 	replyBody: string;
 	setReplyBody: ( value: string | ( ( current: string ) => string ) ) => void;
+	/** Whether the reply box is set to an internal note. Since 1.6.0. */
+	replyInternal?: boolean;
+	/** How many files are waiting to be attached to the reply. Since 1.6.0. */
+	replyFiles?: number;
 };
 
 export type TicketRowContext = {

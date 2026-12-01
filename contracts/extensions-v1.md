@@ -49,6 +49,7 @@ Use your own prefix for options, cron events and tables. Never reuse names start
 | `itsdesk_widget_enqueue_scripts` `( string $handle )` | action | The widget loader (`itsdesk-widget`) and its config are enqueued; enqueue your storefront script here with that handle as a dependency. Fires only where the widget loads (not on cart or checkout, and not when the widget is off). Since 1.4.0. |
 | `itsdesk_ticket_status_changed` `( array $ticket, string $old, string $new )` | action | After a ticket's status really changed: agent action, bulk update, or Deskovi's own transition (an agent reply moves open → pending, a customer reply reopens a resolved ticket). Not fired when the status is set to the value it already had. Since 1.4.0. |
 | `itsdesk_ticket_filter_ids` `( ?array $ids, array $filters )` | filter | Lets an add-on narrow the admin ticket list (and CSV export) to a set of ticket ids using its own filters, which arrive as `$filters['extra']` (the `x[name]=value` request entries, at most 5, plain text). Return `null` to leave the list as it is, an array of ids to keep only those (empty = nothing). Since 1.4.0. |
+| `itsdesk_ticket_exclude_ids` `( array $ids, array $filters )` | filter | Ticket ids to leave out of the admin ticket list and CSV export (at most 5,000), for example tickets an add-on puts aside until later. Return `array()` to hide nothing. Applied together with `itsdesk_ticket_filter_ids`. Since 1.6.0. |
 | `itsdesk_ticket_list_items` `( array $items, array $filters )` | filter | The tickets of one admin list page, so an add-on can add data to each row (for example `tags`). Since 1.4.0. |
 | `itsdesk_tickets_merged` `( array $target, array $source, int $moved )` | action | A ticket was merged into another: its messages and attachments moved to `$target` and `$source` (as it was) is about to be deleted (which then fires `itsdesk_tickets_deleted`). Move the data you keep per ticket here. Since 1.4.0. |
 | `itsdesk_ticket_split` `( array $new, array $original, int $moved )` | action | A ticket was split: the chosen message and everything after it moved to `$new`. No `itsdesk_ticket_created` fires (the customer opened nothing); copy the data you keep per ticket and start your own timers here. Since 1.5.0. |
@@ -114,7 +115,7 @@ Add a card to the Features tab and a guide to the Documentation tab of Docs & Fe
 | `ticket.reply.toolbar` | In the reply action row, after "Insert canned reply" | detail |
 | `ticket.list.rowExtra` | Ticket list row, after the assignee badge | `{ ticket, isOpen }` |
 
-`detail` = `{ ticket, order, currentUser: { id, name, canManageOrders }, busy, onToast, reload, refreshTicket, replyBody, setReplyBody }`. `order` is `null` when no order is linked. `reload()` reloads the ticket list; `refreshTicket()` re-fetches the open ticket.
+`detail` = `{ ticket, order, currentUser: { id, name, canManageOrders }, busy, onToast, reload, refreshTicket, replyBody, setReplyBody, replyInternal, replyFiles }`. `order` is `null` when no order is linked. `reload()` reloads the ticket list; `refreshTicket()` re-fetches the open ticket. `replyInternal` (whether the reply box is set to an internal note) and `replyFiles` (how many files wait to be attached) are new in 1.6.0; treat them as optional.
 
 The ticket list is a narrow card list, not a table: "columns" are row extras.
 

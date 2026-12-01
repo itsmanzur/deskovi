@@ -174,6 +174,14 @@ final class TicketRepository {
 			}
 		}
 
+		if ( ! empty( $args['exclude_ids'] ) ) {
+			$skip = array_slice( array_values( array_filter( array_map( 'strval', (array) $args['exclude_ids'] ) ) ), 0, 5000 );
+			if ( array() !== $skip ) {
+				$where[] = 'id NOT IN (' . implode( ', ', array_fill( 0, count( $skip ), '%s' ) ) . ')';
+				$params  = array_merge( $params, $skip );
+			}
+		}
+
 		return array(
 			'sql'    => $where ? ( 'WHERE ' . implode( ' AND ', $where ) ) : '',
 			'params' => $params,

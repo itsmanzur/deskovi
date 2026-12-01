@@ -747,6 +747,8 @@ export function TicketsScreen( { onToast }: Props ) {
 				refreshTicket: () => openTicket( selected.id ),
 				replyBody,
 				setReplyBody,
+				replyInternal,
+				replyFiles: pendingFiles.length,
 		  }
 		: null;
 
