@@ -128,8 +128,17 @@ final class Frontend {
 			'theme'               => (string) ( $settings['theme'] ?? 'system' ),
 			'launcherLabel'       => (string) ( $settings['launcher_label'] ?? '' ),
 			'assetUrl'            => esc_url_raw( ITSDESK_URL . 'assets/widget/' ),
+			// Help articles suggested in the new ticket form (Itsdesk\Help).
+			'help'                => array(
+				'suggest'  => \Itsdesk\Help\Articles::suggest_in_widget(),
+				'url'      => esc_url_raw( \Itsdesk\Help\Articles::page_url() ),
+				'minChars' => 4,
+			),
 			'i18n'                => array(
 				'support'         => __( 'Support', 'deskovi' ),
+				'helpSuggest'     => __( 'These articles may answer your question', 'deskovi' ),
+				'helpBrowse'      => __( 'Browse all help articles', 'deskovi' ),
+				'helpNewTab'      => __( '(opens in a new tab)', 'deskovi' ),
 				'close'           => __( 'Close', 'deskovi' ),
 				'tickets'         => __( 'Your tickets', 'deskovi' ),
 				'newTicket'       => __( 'New ticket', 'deskovi' ),

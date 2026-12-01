@@ -9,8 +9,9 @@ import {
 	guestStart,
 	isAuthed,
 	replyTicket,
+	searchHelp,
 } from './api';
-import type { Category, FormField, OrderDetail, OrderSummary, Ticket, WidgetConfig } from './types';
+import type { Category, FormField, HelpArticle, OrderDetail, OrderSummary, Ticket, WidgetConfig } from './types';
 import { getSlots, slotApi } from './extensions';
 import type { CreateForm } from './extensions';
 import { panelStyles } from './panel-styles';
@@ -38,6 +39,9 @@ type PanelState = {
 	guestEmail: string;
 	guestCode: string;
 	guestStep: 'form' | 'code';
+	/** Help articles matching what the customer typed, and the words they were found for. */
+	help: HelpArticle[];
+	helpQuery: string;
 };
 
 function t( cfg: WidgetConfig, key: string ): string {
@@ -90,6 +94,16 @@ const inlineStyles = `
 .dk-related{margin:0 0 12px;padding:10px 12px;border:1px solid var(--dk-line);border-radius:10px;background:var(--dk-surface)}
 .dk-related p{margin:0 0 6px}
 .dk-related .dk-ticket{margin-bottom:6px}
+.dk-helpsug:empty{display:none}
+.dk-helpsug{margin:-2px 0 12px;padding:10px 12px;border:1px solid var(--dk-line);border-radius:10px;background:var(--dk-canvas)}
+.dk-helpsug p{margin:0 0 6px;font-weight:600;font-size:13px}
+.dk-helpsug ul{margin:0;padding:0;list-style:none}
+.dk-helpsug li{margin:0 0 8px}
+.dk-helpsug a{color:var(--dk-accent);font-weight:600;text-decoration:none}
+.dk-helpsug a:hover,.dk-helpsug a:focus{text-decoration:underline}
+.dk-helpsug span{display:block;color:var(--dk-muted);font-size:12px}
+.dk-helpsug .dk-helpsug__all{font-size:12px;font-weight:400}
+.dk-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 `;
 
 export type PanelOptions = {
@@ -139,6 +153,8 @@ export function mountPanel(
 		guestEmail: '',
 		guestCode: '',
 		guestStep: 'form',
+		help: [],
+		helpQuery: '',
 	};
 
 	const styleEl = document.createElement( 'style' );
@@ -743,6 +759,7 @@ export function mountPanel(
 					<label>${ esc( t( cfg, 'subject' ) ) }</label>
 					<input type="text" data-field="subject" value="${ esc( state.subject ) }" />
 				</div>
+				<div class="dk-helpsug" data-help-suggest aria-live="polite">${ renderHelp() }</div>
 				<div class="dk-field">
 					<label>${ esc( t( cfg, 'category' ) ) }</label>
 					<select data-field="category">${ catOpts }</select>
@@ -764,6 +781,69 @@ export function mountPanel(
 				}>${ esc( t( cfg, 'create' ) ) }</button>
 			</div>
 		`;
+	}
+
+	/** Articles that may answer the question, while the customer writes it. */
+	function renderHelp(): string {
+		if ( ! state.help.length ) {
+			return '';
+		}
+		const newTab = `<span class="dk-sr"> ${ esc( t( cfg, 'helpNewTab' ) ) }</span>`;
+		const items = state.help
+			.map(
+				( a ) =>
+					`<li><a href="${ esc( a.url ) }" target="_blank" rel="noopener">${ esc( a.title ) }${ newTab }</a>${
+						a.summary ? `<span>${ esc( a.summary ) }</span>` : ''
+					}</li>`
+			)
+			.join( '' );
+		const all = cfg.help?.url
+			? `<a class="dk-helpsug__all" href="${ esc( cfg.help.url ) }" target="_blank" rel="noopener">${ esc( t( cfg, 'helpBrowse' ) ) }${ newTab }</a>`
+			: '';
+		return `<p>${ esc( t( cfg, 'helpSuggest' ) ) }</p><ul>${ items }</ul>${ all }`;
+	}
+
+	// Search once the customer pauses: from the subject, or the start of the message while
+	// there is no subject yet. Only the suggestion box is redrawn, so typing is never interrupted.
+	let helpTimer: ReturnType< typeof setTimeout > | undefined;
+	function scheduleHelp(): void {
+		const help = cfg.help;
+		if ( ! help || ! help.suggest ) {
+			return;
+		}
+		if ( helpTimer ) {
+			clearTimeout( helpTimer );
+		}
+		helpTimer = setTimeout( () => {
+			const min = help.minChars || 4;
+			const subject = state.subject.trim();
+			const body = state.body.trim();
+			const query = subject.length >= min ? subject : body.length >= min * 3 ? body.slice( 0, 80 ) : '';
+			if ( query === state.helpQuery ) {
+				return;
+			}
+			state.helpQuery = query;
+			if ( ! query ) {
+				showHelp( [] );
+				return;
+			}
+			searchHelp( query )
+				.then( ( res ) => {
+					// Ignore an answer that arrives after the customer typed something else.
+					if ( state.helpQuery === query ) {
+						showHelp( Array.isArray( res.articles ) ? res.articles : [] );
+					}
+				} )
+				.catch( () => undefined );
+		}, 450 );
+	}
+
+	function showHelp( articles: HelpArticle[] ): void {
+		state.help = articles;
+		const box = panel.querySelector( '[data-help-suggest]' );
+		if ( box ) {
+			box.innerHTML = renderHelp();
+		}
 	}
 
 	function renderThread(): string {
@@ -993,6 +1073,9 @@ export function mountPanel(
 		if ( key ) {
 			( state as unknown as Record< string, string > )[ key ] = target.value;
 			notifyForm();
+			if ( state.view === 'create' && ( field === 'subject' || field === 'body' ) ) {
+				scheduleHelp();
+			}
 		}
 	} );
 

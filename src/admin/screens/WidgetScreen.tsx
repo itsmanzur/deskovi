@@ -190,6 +190,23 @@ export function WidgetScreen( { initial, onSaved, onError, onToast }: Props ) {
 				</p>
 			</div>
 
+			<div className="itsdesk-card" style={ { marginTop: 16 } }>
+				<div className="itsdesk-card__head">
+					<h3>{ __( 'Help articles', 'deskovi' ) }</h3>
+				</div>
+
+				<Toggle
+					id="itsdesk-help-suggestions"
+					checked={ settings.help_suggestions }
+					label={ __( 'Suggest help articles while the customer writes', 'deskovi' ) }
+					description={ __(
+						'Shows up to three of your published help articles that match the subject (or the start of the message) in the new ticket form, wherever it appears: the launcher, My Account and the support block. Nothing shows until you publish articles under Deskovi → Help center.',
+						'deskovi'
+					) }
+					onChange={ ( help_suggestions ) => setSettings( { ...settings, help_suggestions } ) }
+				/>
+			</div>
+
 			<div className="itsdesk-admin__actions">
 				<button
 					type="button"

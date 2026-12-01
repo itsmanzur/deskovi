@@ -23,6 +23,8 @@ Deskovi adds a self-contained support ticket system to your WooCommerce store. C
 * Bulk status changes and bulk delete on the admin ticket list
 * CSV export of tickets (respects the current search/filter)
 * Canned replies (macros): reusable reply templates with one-click insert and placeholder substitution
+* Help center: help articles grouped by topic, a public help page with search, and a search block for any page
+* Matching help articles suggested in the new ticket form while the customer types
 * Configurable email notifications for ticket events
 * Optional customer chat widget on the storefront
 * Guest email OTP verification for visitors who are not logged in
@@ -61,6 +63,10 @@ Disable the widget from the Deskovi admin settings. When the widget is off, stor
 = Can I put the ticket form on my own Support page? =
 
 Yes. Add the "Deskovi support" block, or the shortcode `[deskovi_support]`, to any page. Logged-in customers see their tickets and can reply; guests can log in or continue with their order number and billing email. Use `[deskovi_support view="new"]` (or "Start on: New ticket form" in the block settings) to open the new-ticket form first. Customers also find the same panel under My Account → Support.
+
+= Can customers find answers themselves? =
+
+Yes. Write help articles under Deskovi → Help articles and group them by topic. Deskovi → Help center creates a public "Help center" page that lists them with a search box (or add the "Deskovi help center" block, or `[deskovi_help]`, to a page of your own). The "Deskovi help search" block puts a search box on any other page. Articles are ordinary WordPress content, so they stay on your site if Deskovi is removed.
 
 = How do privacy requests work? =
 

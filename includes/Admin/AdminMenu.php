@@ -21,7 +21,8 @@ final class AdminMenu {
 	 * Hook menu registration.
 	 */
 	public function register(): void {
-		add_action( 'admin_menu', array( $this, 'add_menu' ) );
+		// Priority 9: before WordPress adds post types shown in this menu (Help articles) at 10.
+		add_action( 'admin_menu', array( $this, 'add_menu' ), 9 );
 	}
 
 	/**

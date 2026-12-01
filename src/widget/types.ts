@@ -12,8 +12,17 @@ export type WidgetConfig = {
 	launcherLabel: string;
 	assetUrl: string;
 	i18n: Record< string, string >;
+	/** Help articles suggested in the new ticket form. */
+	help?: { suggest: boolean; url: string; minChars: number };
 	/** Keys added by add-ons through the `itsdesk_widget_config` filter. */
 	pro?: Record< string, unknown >;
+};
+
+export type HelpArticle = {
+	id: number;
+	title: string;
+	url: string;
+	summary: string;
 };
 
 export type TicketMessage = {

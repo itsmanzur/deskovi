@@ -7,10 +7,21 @@ export type BuiltInScreen =
 	| 'macros'
 	| 'docs'
 	| 'diagnostics'
-	| 'activity';
+	| 'activity'
+	| 'help';
 
 /** Built-in screen ids, or the id of a screen registered by an add-on. */
 export type Screen = BuiltInScreen | ( string & {} );
+
+export type HelpData = {
+	settings: { page_id: number; contact_url: string };
+	page: { id: number; title: string; status: string; url: string; edit_url: string; has_block: boolean } | null;
+	pages: Array< { id: number; title: string } >;
+	counts: { published: number; drafts: number; topics: number };
+	contact_default: string;
+	links: { articles: string; new_article: string; topics: string };
+	can_publish_pages: boolean;
+};
 
 export type TicketAttachment = {
 	id: string;
@@ -114,6 +125,7 @@ export type WidgetSettings = {
 	theme: string;
 	launcher_label: string;
 	account_portal: boolean;
+	help_suggestions: boolean;
 };
 
 export type CannedReply = {

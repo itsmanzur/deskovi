@@ -30,6 +30,8 @@ final class Settings {
 			'launcher_label' => '',
 			// Support tab in WooCommerce My Account and "Get help" on orders. Independent of the launcher.
 			'account_portal' => true,
+			// Help articles that match what the customer types, shown in the new ticket form.
+			'help_suggestions' => true,
 		);
 	}
 
@@ -58,6 +60,10 @@ final class Settings {
 
 		if ( array_key_exists( 'enabled', $input ) ) {
 			$current['enabled'] = (bool) $input['enabled'];
+		}
+
+		if ( array_key_exists( 'help_suggestions', $input ) ) {
+			$current['help_suggestions'] = (bool) $input['help_suggestions'];
 		}
 
 		if ( array_key_exists( 'account_portal', $input ) ) {

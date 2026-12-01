@@ -7,6 +7,7 @@ import { Toast } from './components/Toast';
 import {
 	IconActivity,
 	IconBell,
+	IconBook,
 	IconFileGeneric,
 	IconMark,
 	IconOverview,
@@ -19,6 +20,7 @@ import {
 import { ActivityScreen } from './screens/ActivityScreen';
 import { DiagnosticsScreen } from './screens/DiagnosticsScreen';
 import { DocsScreen } from './screens/DocsScreen';
+import { HelpScreen } from './screens/HelpScreen';
 import { MacrosScreen } from './screens/MacrosScreen';
 import { NotificationsScreen } from './screens/NotificationsScreen';
 import { OverviewScreen } from './screens/OverviewScreen';
@@ -53,6 +55,7 @@ const GROUPS: Array< { id: NavGroup; label: string } > = [
 const BUILT_IN_NAV: NavItem[] = [
 	{ id: 'tickets', label: __( 'Tickets', 'deskovi' ), icon: <IconTicket size={ 17 } />, group: 'work', order: 10 },
 	{ id: 'macros', label: __( 'Canned Replies', 'deskovi' ), icon: <IconQueue size={ 17 } />, group: 'work', order: 20 },
+	{ id: 'help', label: __( 'Help center', 'deskovi' ), icon: <IconBook size={ 17 } />, group: 'work', order: 30 },
 	{ id: 'activity', label: __( 'Activity', 'deskovi' ), icon: <IconActivity size={ 17 } />, group: 'insights', order: 10 },
 	{ id: 'widget', label: __( 'Widget', 'deskovi' ), icon: <IconWidget size={ 17 } />, group: 'channels', order: 10 },
 	{ id: 'notifications', label: __( 'Notifications', 'deskovi' ), icon: <IconBell size={ 17 } />, group: 'settings', order: 10 },
@@ -162,6 +165,9 @@ export function App() {
 				break;
 			case 'notifications':
 				body = <NotificationsScreen onToast={ showToast } />;
+				break;
+			case 'help':
+				body = <HelpScreen onToast={ showToast } />;
 				break;
 			case 'macros':
 				body = <MacrosScreen onToast={ showToast } />;

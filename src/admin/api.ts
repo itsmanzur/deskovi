@@ -7,6 +7,7 @@ import type {
 	DiagnosticsData,
 	FormField,
 	FormFieldConfig,
+	HelpData,
 	NotificationSettings,
 	OrderSnapshot,
 	OverviewData,
@@ -92,6 +93,18 @@ export function saveCategoryConfig( data: {
 	custom: Array< { id?: string; label: string } >;
 } ): Promise< CategoryConfig > {
 	return apiFetch( { path: `${ base }/categories`, method: 'POST', data } );
+}
+
+export function fetchHelp(): Promise< HelpData > {
+	return apiFetch( { path: `${ base }/help` } );
+}
+
+export function saveHelp( data: { page_id: number; contact_url: string } ): Promise< HelpData > {
+	return apiFetch( { path: `${ base }/help`, method: 'POST', data } );
+}
+
+export function createHelpPage(): Promise< HelpData > {
+	return apiFetch( { path: `${ base }/help/page`, method: 'POST' } );
 }
 
 export function fetchFormFields(): Promise< FormFieldConfig > {

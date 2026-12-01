@@ -77,6 +77,13 @@ function freeFeatures(): Card[] {
 			screen: 'macros',
 		},
 		{
+			id: 'help-center',
+			icon: i( Icons.IconBook ),
+			title: __( 'Help center', 'deskovi' ),
+			description: __( 'Write help articles in the WordPress editor, group them by topic and publish a help page with a search box. Matching articles also appear while a customer writes a new ticket.', 'deskovi' ),
+			screen: 'help',
+		},
+		{
 			id: 'attachments',
 			icon: i( Icons.IconPaperclip ),
 			title: __( 'Attachments', 'deskovi' ),
@@ -137,7 +144,7 @@ function freeDocs(): DocsSection[] {
 		{
 			id: 'find-deskovi',
 			title: __( 'Finding your way around', 'deskovi' ),
-			intro: __( 'Open “Deskovi” in the WordPress admin menu. The menu on the left of the Deskovi screen is grouped: Work (Tickets, Canned Replies), Insights (Activity, and Reports with Pro), Automate (Pro), Channels (Widget, and Mailboxes with Pro) and Settings (Notifications, Data & Privacy, Diagnostics, Docs & Features). Overview is the first item.', 'deskovi' ),
+			intro: __( 'Open “Deskovi” in the WordPress admin menu. The menu on the left of the Deskovi screen is grouped: Work (Tickets, Canned Replies, Help center), Insights (Activity, and Reports with Pro), Automate (Pro), Channels (Widget, and Mailboxes with Pro) and Settings (Notifications, Data & Privacy, Diagnostics, Docs & Features). Overview is the first item.', 'deskovi' ),
 		},
 		{
 			id: 'overview',
@@ -157,6 +164,20 @@ function freeDocs(): DocsSection[] {
 				__( 'Write your answer in the reply box. Insert a canned reply from the menu above it if you have one.', 'deskovi' ),
 				__( 'Tick “Internal note (not visible to customer)” for a message only your team should see.', 'deskovi' ),
 				__( 'Click “Send reply”. The customer is emailed if the “Agent reply” notification is on. When an agent replies to an open ticket it moves to Pending; when a customer replies to a resolved ticket it opens again.', 'deskovi' ),
+			],
+		},
+		{
+			id: 'help-articles',
+			title: __( 'Help articles and the help center', 'deskovi' ),
+			intro: __( 'Help articles are answers to common questions that customers can read on your site at any time. They are ordinary WordPress content: anyone who can write posts can write them, and they are kept when Deskovi is removed.', 'deskovi' ),
+			steps: [
+				__( 'Open Deskovi → Help center and click “Create the help center page”, or choose a page of your own that holds the “Deskovi help center” block or the [deskovi_help] shortcode.', 'deskovi' ),
+				__( 'Click “Write an article”. Give it a title, write the answer and pick one or more topics in the sidebar. An excerpt, if you write one, is used as the summary in search results.', 'deskovi' ),
+				__( 'The help page lists every topic with its first five articles, then the articles without a topic, each list in alphabetical order.', 'deskovi' ),
+				__( 'Customers can search titles and text. Put the “Deskovi help search” block anywhere else on your site, for example on the shop or contact page; its results open on the help page.', 'deskovi' ),
+				__( 'While a customer writes a new ticket, up to three articles that match the subject (or the start of the message) appear under it and open in a new tab, so the form is not lost. Switch this off under Widget → Help articles.', 'deskovi' ),
+				__( 'Each article shows a way back to its topic, up to three related articles and a “Contact support” link, which leads to the Support tab in My Account unless you enter another address.', 'deskovi' ),
+				__( 'Articles live at /help-center/article-name/. A developer can change that with the itsdesk_help_article_base filter (then save Settings → Permalinks once).', 'deskovi' ),
 			],
 		},
 		{

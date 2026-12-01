@@ -14,12 +14,15 @@ use Itsdesk\Admin\Capabilities;
 use Itsdesk\Admin\Setup;
 use Itsdesk\Diagnostics\ActivityLogger;
 use Itsdesk\Diagnostics\EnvironmentReport;
+use Itsdesk\Help\Articles as HelpArticles;
+use Itsdesk\Help\Center as HelpCenter;
 use Itsdesk\Privacy\Settings as PrivacySettings;
 use Itsdesk\Tickets\CannedReplies;
 use Itsdesk\Tickets\Categories;
 use Itsdesk\Tickets\FormFields;
 use Itsdesk\Tickets\NotificationSettings;
 use Itsdesk\Tickets\TicketService;
+use Itsdesk\Widget\Account as WidgetAccount;
 use Itsdesk\Widget\Settings as WidgetSettings;
 use WP_Error;
 use WP_REST_Request;
@@ -164,6 +167,33 @@ final class AdminController {
 					'callback'            => array( $this, 'update_categories' ),
 					'permission_callback' => array( $this, 'can_manage' ),
 				),
+			)
+		);
+
+		register_rest_route(
+			self::REST_NAMESPACE,
+			'/help',
+			array(
+				array(
+					'methods'             => WP_REST_Server::READABLE,
+					'callback'            => array( $this, 'get_help' ),
+					'permission_callback' => array( $this, 'can_manage' ),
+				),
+				array(
+					'methods'             => WP_REST_Server::EDITABLE,
+					'callback'            => array( $this, 'update_help' ),
+					'permission_callback' => array( $this, 'can_manage' ),
+				),
+			)
+		);
+
+		register_rest_route(
+			self::REST_NAMESPACE,
+			'/help/page',
+			array(
+				'methods'             => WP_REST_Server::CREATABLE,
+				'callback'            => array( $this, 'create_help_page' ),
+				'permission_callback' => array( $this, 'can_manage' ),
 			)
 		);
 
@@ -534,6 +564,89 @@ final class AdminController {
 		}
 		FormFields::save( $fields );
 		return new WP_REST_Response( $this->form_fields_payload(), 200 );
+	}
+
+	/**
+	 * Help center: settings, counts and where to write articles.
+	 */
+	public function get_help(): WP_REST_Response {
+		return new WP_REST_Response( $this->help_payload(), 200 );
+	}
+
+	/**
+	 * Save the help page and the contact link.
+	 *
+	 * @param WP_REST_Request $request Request.
+	 * @return WP_REST_Response|WP_Error
+	 */
+	public function update_help( WP_REST_Request $request ) {
+		$params = $request->get_json_params() ?: array();
+		$saved  = HelpArticles::save_settings( (int) ( $params['page_id'] ?? 0 ), (string) ( $params['contact_url'] ?? '' ) );
+		if ( is_wp_error( $saved ) ) {
+			return $saved;
+		}
+		return new WP_REST_Response( $this->help_payload(), 200 );
+	}
+
+	/**
+	 * Create a "Help center" page with the block and make it the help page.
+	 *
+	 * @return WP_REST_Response|WP_Error
+	 */
+	public function create_help_page() {
+		if ( ! current_user_can( 'publish_pages' ) ) {
+			return new WP_Error( 'itsdesk_help_page_cap', __( 'You are not allowed to publish pages. Ask an administrator to create the help page.', 'deskovi' ), array( 'status' => 403 ) );
+		}
+		$page_id = HelpArticles::create_page();
+		if ( is_wp_error( $page_id ) ) {
+			return new WP_Error( 'itsdesk_help_page_create', __( 'The help page could not be created. Try again, or create a page with the “Deskovi help center” block yourself.', 'deskovi' ), array( 'status' => 500 ) );
+		}
+		return new WP_REST_Response( $this->help_payload(), 201 );
+	}
+
+	/**
+	 * The help center screen's data.
+	 *
+	 * @return array<string, mixed>
+	 */
+	private function help_payload(): array {
+		$settings = HelpArticles::settings();
+		$page_id  = $settings['page_id'];
+		$page     = null;
+		if ( $page_id > 0 && get_post( $page_id ) ) {
+			$content = (string) get_post_field( 'post_content', $page_id );
+			$page    = array(
+				'id'        => $page_id,
+				'title'     => html_entity_decode( get_the_title( $page_id ), ENT_QUOTES, 'UTF-8' ),
+				'status'    => (string) get_post_status( $page_id ),
+				'url'       => (string) get_permalink( $page_id ),
+				'edit_url'  => (string) get_edit_post_link( $page_id, 'raw' ),
+				'has_block' => has_block( HelpCenter::BLOCK, $content ) || has_shortcode( $content, HelpCenter::SHORTCODE ),
+			);
+		}
+
+		$pages = array();
+		foreach ( get_pages( array( 'sort_column' => 'post_title', 'number' => 200 ) ) ?: array() as $p ) {
+			$pages[] = array(
+				'id'    => (int) $p->ID,
+				'title' => html_entity_decode( get_the_title( $p ), ENT_QUOTES, 'UTF-8' ),
+			);
+		}
+
+		$type = HelpArticles::POST_TYPE;
+		return array(
+			'settings'          => $settings,
+			'page'              => $page,
+			'pages'             => $pages,
+			'counts'            => HelpArticles::counts(),
+			'contact_default'   => WidgetAccount::enabled() ? WidgetAccount::url() : '',
+			'links'             => array(
+				'articles'    => admin_url( 'edit.php?post_type=' . $type ),
+				'new_article' => admin_url( 'post-new.php?post_type=' . $type ),
+				'topics'      => admin_url( 'edit-tags.php?taxonomy=' . HelpArticles::TAXONOMY . '&post_type=' . $type ),
+			),
+			'can_publish_pages' => current_user_can( 'publish_pages' ),
+		);
 	}
 
 	/**

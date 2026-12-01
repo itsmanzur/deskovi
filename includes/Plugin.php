@@ -19,6 +19,7 @@ use Itsdesk\Rest\AdminController;
 use Itsdesk\Rest\GuestController;
 use Itsdesk\Rest\OrderController;
 use Itsdesk\Rest\TicketController;
+use Itsdesk\Rest\HelpController;
 use Itsdesk\Rest\ViewsController;
 use Itsdesk\Tickets\Notifications as TicketNotifications;
 use Itsdesk\Tickets\Schema as TicketSchema;
@@ -73,12 +74,15 @@ final class Plugin {
 		( new AdminController() )->register();
 		( new TicketController() )->register();
 		( new ViewsController() )->register();
+		( new HelpController() )->register();
 		( new TicketNotifications() )->register();
 		( new OrderController() )->register();
 		( new GuestController() )->register();
 		( new WidgetFrontend() )->register();
 		( new WidgetAccount() )->register();
 		( new \Itsdesk\Widget\Embed() )->register();
+		( new \Itsdesk\Help\Articles() )->register();
+		( new \Itsdesk\Help\Center() )->register();
 		( new PersonalData() )->register();
 
 		// Single place add-ons register REST routes, after all of Free's own

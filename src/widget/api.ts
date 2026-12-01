@@ -1,4 +1,4 @@
-import type { Category, FormField, OrderDetail, OrderSummary, Ticket, WidgetConfig } from './types';
+import type { Category, FormField, HelpArticle, OrderDetail, OrderSummary, Ticket, WidgetConfig } from './types';
 
 function cfg(): WidgetConfig {
 	const c = window.itsdeskWidget;
@@ -10,7 +10,12 @@ function cfg(): WidgetConfig {
 
 function join( path: string ): string {
 	const root = cfg().restRoot.replace( /\/?$/, '/' );
-	const clean = path.replace( /^\//, '' );
+	let clean = path.replace( /^\//, '' );
+	// With plain permalinks the root already holds a query (?rest_route=/), so a path's own
+	// query has to continue it.
+	if ( root.includes( '?' ) && clean.includes( '?' ) ) {
+		clean = clean.replace( '?', '&' );
+	}
 	return root + clean;
 }
 
@@ -45,6 +50,11 @@ async function request< T >(
 		throw new Error( String( msg ) );
 	}
 	return data as T;
+}
+
+/** Help articles that may answer the customer's question. */
+export function searchHelp( question: string ): Promise< { articles: HelpArticle[] } > {
+	return request( `itsdesk/v1/help/search?q=${ encodeURIComponent( question ) }` );
 }
 
 /** Generic calls for add-on slots. */

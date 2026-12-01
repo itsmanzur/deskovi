@@ -31,6 +31,8 @@ $itsdesk_options = array(
 	'itsdesk_categories',
 	'itsdesk_form_fields',
 	'itsdesk_team_email',
+	'itsdesk_help',
+	'itsdesk_help_rewrite',
 );
 
 foreach ( $itsdesk_options as $itsdesk_option ) {

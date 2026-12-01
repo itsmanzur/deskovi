@@ -1,0 +1,181 @@
+/* Deskovi help center. Inherits the theme's font and colours; only spacing and borders are set. */
+.dk-help {
+	--dk-help-line: color-mix(in srgb, currentColor 16%, transparent);
+	--dk-help-soft: color-mix(in srgb, currentColor 5%, transparent);
+	--dk-help-muted: color-mix(in srgb, currentColor 70%, transparent);
+	box-sizing: border-box;
+	margin: 0 0 1.5em;
+}
+
+.dk-help *,
+.dk-help *::before,
+.dk-help *::after {
+	box-sizing: border-box;
+}
+
+.dk-help__sr {
+	position: absolute !important;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip: rect(1px, 1px, 1px, 1px);
+	white-space: nowrap;
+}
+
+.dk-help__search {
+	display: flex;
+	gap: 8px;
+	margin: 0 0 1.75em;
+}
+
+.dk-help__search input[type="search"] {
+	flex: 1 1 auto;
+	min-width: 0;
+	padding: 0.7em 0.9em;
+	font: inherit;
+	color: inherit;
+	background: transparent;
+	border: 1px solid var(--dk-help-line);
+	border-radius: 8px;
+}
+
+.dk-help__search input[type="search"]:focus {
+	outline: 2px solid currentColor;
+	outline-offset: 1px;
+}
+
+.dk-help__search button {
+	flex: 0 0 auto;
+	padding: 0.7em 1.2em;
+	font: inherit;
+	cursor: pointer;
+	border-radius: 8px;
+}
+
+.dk-help__topics {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+	gap: 16px;
+	margin: 0 0 1.75em;
+}
+
+.dk-help__topic {
+	padding: 1.1em 1.2em;
+	border: 1px solid var(--dk-help-line);
+	border-radius: 10px;
+}
+
+.dk-help .dk-help__topic-title,
+.dk-help .dk-help__heading {
+	margin: 0 0 0.5em;
+	font-size: 1.15em;
+	line-height: 1.3;
+}
+
+.dk-help__topic-title a {
+	text-decoration: none;
+}
+
+.dk-help__topic-title a:hover,
+.dk-help__topic-title a:focus {
+	text-decoration: underline;
+}
+
+.dk-help .dk-help__topic-desc {
+	margin: 0 0 0.75em;
+	color: var(--dk-help-muted);
+	font-size: 0.92em;
+}
+
+.dk-help .dk-help__list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.dk-help .dk-help__list li {
+	margin: 0;
+	padding: 0.35em 0;
+}
+
+.dk-help .dk-help__list--full li {
+	padding: 0.8em 0;
+	border-bottom: 1px solid var(--dk-help-line);
+}
+
+.dk-help .dk-help__list--full li:last-child {
+	border-bottom: 0;
+}
+
+.dk-help .dk-help__list--full a {
+	font-weight: 600;
+}
+
+.dk-help .dk-help__list p {
+	margin: 0.25em 0 0;
+	color: var(--dk-help-muted);
+	font-size: 0.92em;
+}
+
+.dk-help__more {
+	display: inline-block;
+	margin-top: 0.5em;
+	font-size: 0.92em;
+}
+
+.dk-help__section {
+	margin: 0 0 1.75em;
+}
+
+.dk-help .dk-help__back {
+	margin: 0 0 1em;
+	font-size: 0.92em;
+}
+
+.dk-help .dk-help__empty {
+	color: var(--dk-help-muted);
+}
+
+.dk-help__contact {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	margin-top: 1.5em;
+	padding: 1em 1.2em;
+	background: var(--dk-help-soft);
+	border: 1px solid var(--dk-help-line);
+	border-radius: 10px;
+}
+
+.dk-help .dk-help__contact p {
+	margin: 0;
+}
+
+.dk-help__contact-btn {
+	display: inline-block;
+	padding: 0.55em 1.1em;
+	border: 1px solid currentColor;
+	border-radius: 8px;
+	text-decoration: none;
+	font-weight: 600;
+}
+
+.dk-help__crumbs {
+	margin: 0 0 1.25em;
+	font-size: 0.92em;
+	color: var(--dk-help-muted);
+}
+
+.dk-help--after {
+	margin-top: 2em;
+	padding-top: 1.5em;
+	border-top: 1px solid var(--dk-help-line);
+}
+
+@media (max-width: 480px) {
+	.dk-help__search {
+		flex-direction: column;
+	}
+}
