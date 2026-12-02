@@ -1,0 +1,3177 @@
+# Copyright (C) 2026 Deskovi
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr "Project-Id-Version: Deskovi 1.5.0\nReport-Msgid-Bugs-To: https://wordpress.org/support/plugin/deskovi\nLast-Translator: Deskovi\nLanguage-Team: Deskovi\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPOT-Creation-Date: 2026-12-01T16:44:40+00:00\nPO-Revision-Date: 2026-12-02 00:56+0000\nX-Generator: WP-CLI 2.12.0\nX-Domain: deskovi\nLanguage: fr_FR\nPlural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: deskovi.php
+#: includes/Admin/AdminMenu.php:33
+#: includes/Admin/AdminMenu.php:34
+#: assets/admin/index.js:1
+#: assets/admin/index.js:13
+#. Plugin Name of the plugin
+#. Author of the plugin
+msgid "Deskovi"
+msgstr "Deskovi"
+
+#: deskovi.php
+#. Description of the plugin
+msgid "A local WooCommerce helpdesk: support tickets, order context for agents, and an optional customer chat widget."
+msgstr "Un service d'assistance WooCommerce local : tickets de support, contexte de commande pour les agents et widget de chat optionnel pour les clients."
+
+#: deskovi.php
+#. Author URI of the plugin
+msgid "https://profiles.wordpress.org/getwpkit/"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php:55
+msgid "You do not have permission to access Deskovi."
+msgstr "Vous n'avez pas l'autorisation d'accéder à Deskovi."
+
+#: includes/Admin/Capabilities.php:179
+msgid "Support Agent"
+msgstr "Agent de support"
+
+#: includes/Auth/GuestSession.php:90
+msgid "Order number and a valid billing email are required."
+msgstr "Le numéro de commande et une adresse e-mail de facturation valide sont requis."
+
+#: includes/Auth/GuestSession.php:100
+msgid "Too many verification attempts. Try again later."
+msgstr "Trop de tentatives de vérification. Réessayez plus tard."
+
+#: includes/Auth/GuestSession.php:109
+msgid "WooCommerce is required."
+msgstr "WooCommerce est requis."
+
+#: includes/Auth/GuestSession.php:118
+#: includes/Orders/OrderActions.php:120
+#: includes/Orders/OrderActions.php:124
+#: includes/Orders/OrderContext.php:136
+#: includes/Orders/OrderContext.php:145
+#: includes/Tickets/TicketService.php:1319
+msgid "Order not found."
+msgstr "Commande introuvable."
+
+#: includes/Auth/GuestSession.php:127
+msgid "Email does not match this order."
+msgstr "L'adresse e-mail ne correspond pas à cette commande."
+
+#: includes/Auth/GuestSession.php:145
+#. translators: %s: site name
+#, php-format
+msgid "[%s] Your Deskovi support code"
+msgstr "[%s] Votre code de support Deskovi"
+
+#: includes/Auth/GuestSession.php:150
+#. translators: %s: OTP code
+#, php-format
+msgid "Your one-time support verification code is: %s\n\nIt expires in 10 minutes."
+msgstr "Votre code de vérification de support à usage unique est : %s\n\nIl expire dans 10 minutes."
+
+#: includes/Auth/GuestSession.php:160
+msgid "Guest OTP sent"
+msgstr "OTP invité envoyé"
+
+#: includes/Auth/GuestSession.php:161
+msgid "Guest OTP mail failed (check mail config)"
+msgstr "Échec de l'envoi de l'e-mail OTP invité (vérifiez la configuration des e-mails)"
+
+#: includes/Auth/GuestSession.php:184
+msgid "Invalid verification request."
+msgstr "Demande de vérification non valide."
+
+#: includes/Auth/GuestSession.php:193
+msgid "Verification code expired. Request a new one."
+msgstr "Le code de vérification a expiré. Demandez-en un nouveau."
+
+#: includes/Auth/GuestSession.php:201
+msgid "Incorrect verification code."
+msgstr "Code de vérification incorrect."
+
+#: includes/Auth/GuestSession.php:235
+msgid "Guest session verified"
+msgstr "Session invité vérifiée"
+
+#: includes/Compatibility/WooCommerce.php:61
+msgid "Deskovi requires WooCommerce to be installed and active. Please install and activate WooCommerce to use this connector."
+msgstr "Deskovi nécessite que WooCommerce soit installé et activé. Veuillez installer et activer WooCommerce pour utiliser ce connecteur."
+
+#: includes/Help/Articles.php:66
+#: includes/Help/Articles.php:68
+#: includes/Help/Articles.php:186
+#: includes/Help/Articles.php:187
+msgid "Help topics"
+msgstr "Sujets d'aide"
+
+#: includes/Help/Articles.php:67
+msgid "Help topic"
+msgstr "Sujet d'aide"
+
+#: includes/Help/Articles.php:69
+msgid "All topics"
+msgstr "Tous les sujets"
+
+#: includes/Help/Articles.php:70
+msgid "Edit topic"
+msgstr "Modifier le sujet"
+
+#: includes/Help/Articles.php:71
+msgid "View topic"
+msgstr "Afficher le sujet"
+
+#: includes/Help/Articles.php:72
+msgid "Update topic"
+msgstr "Mettre à jour le sujet"
+
+#: includes/Help/Articles.php:73
+msgid "Add new topic"
+msgstr "Ajouter un sujet"
+
+#: includes/Help/Articles.php:74
+msgid "New topic name"
+msgstr "Nom du nouveau sujet"
+
+#: includes/Help/Articles.php:75
+msgid "Search topics"
+msgstr "Rechercher des sujets"
+
+#: includes/Help/Articles.php:76
+msgid "No topics found."
+msgstr "Aucun sujet trouvé."
+
+#: includes/Help/Articles.php:77
+msgid "&larr; Go to topics"
+msgstr "&larr; Aller aux sujets"
+
+#: includes/Help/Articles.php:96
+#: includes/Help/Articles.php:98
+#: includes/Help/Articles.php:99
+#: assets/admin/index.js:13
+msgid "Help articles"
+msgstr "Articles d'aide"
+
+#: includes/Help/Articles.php:97
+msgid "Help article"
+msgstr "Article d'aide"
+
+#: includes/Help/Articles.php:100
+msgid "Add article"
+msgstr "Ajouter un article"
+
+#: includes/Help/Articles.php:101
+msgid "Add new help article"
+msgstr "Ajouter un article d'aide"
+
+#: includes/Help/Articles.php:102
+msgid "Edit help article"
+msgstr "Modifier l'article d'aide"
+
+#: includes/Help/Articles.php:103
+msgid "New help article"
+msgstr "Nouvel article d'aide"
+
+#: includes/Help/Articles.php:104
+msgid "View help article"
+msgstr "Afficher l'article d'aide"
+
+#: includes/Help/Articles.php:105
+msgid "View help articles"
+msgstr "Afficher les articles d'aide"
+
+#: includes/Help/Articles.php:106
+#: includes/Help/Center.php:303
+msgid "Search help articles"
+msgstr "Rechercher des articles d'aide"
+
+#: includes/Help/Articles.php:107
+#: includes/Help/Center.php:197
+msgid "No help articles yet."
+msgstr "Aucun article d'aide pour le moment."
+
+#: includes/Help/Articles.php:108
+msgid "No help articles in the trash."
+msgstr "Aucun article d'aide dans la corbeille."
+
+#: includes/Help/Articles.php:109
+msgid "Help article published."
+msgstr "Article d'aide publié."
+
+#: includes/Help/Articles.php:110
+msgid "Help article updated."
+msgstr "Article d'aide mis à jour."
+
+#: includes/Help/Articles.php:111
+msgid "Help article scheduled."
+msgstr "Article d'aide programmé."
+
+#: includes/Help/Articles.php:112
+msgid "Help article reverted to draft."
+msgstr "Article d'aide repassé en brouillon."
+
+#: includes/Help/Articles.php:114
+msgid "Answers customers can read before they write to you."
+msgstr "Des réponses que les clients peuvent lire avant de vous écrire."
+
+#: includes/Help/Articles.php:233
+msgid "Choose an existing page for the help center."
+msgstr "Choisissez une page existante pour le centre d'aide."
+
+#: includes/Help/Articles.php:240
+msgid "The contact link must be a web address starting with http:// or https://."
+msgstr "Le lien de contact doit être une adresse web commençant par http:// ou https://."
+
+#: includes/Help/Articles.php:291
+#: includes/Help/Center.php:334
+#: assets/admin/index.js:1
+#: assets/admin/index.js:13
+msgid "Help center"
+msgstr "Centre d'aide"
+
+#: includes/Help/Center.php:66
+#: assets/admin/blocks.js:1
+msgid "Deskovi help center"
+msgstr "Centre d'aide Deskovi"
+
+#: includes/Help/Center.php:78
+#: assets/admin/blocks.js:1
+msgid "Deskovi help search"
+msgstr "Recherche d'aide Deskovi"
+
+#: includes/Help/Center.php:175
+#. translators: %d: number of articles in the topic
+#, php-format
+msgid "See all %d article"
+msgid_plural "See all %d articles"
+msgstr[0] "Voir l'article (%d)"
+msgstr[1] "Voir les %d articles"
+
+#: includes/Help/Center.php:191
+msgid "Other articles"
+msgstr "Autres articles"
+
+#: includes/Help/Center.php:211
+#: includes/Help/Center.php:234
+msgid "← All topics"
+msgstr "← Tous les sujets"
+
+#: includes/Help/Center.php:214
+msgid "This topic was not found."
+msgstr "Ce sujet est introuvable."
+
+#: includes/Help/Center.php:223
+msgid "No articles in this topic yet."
+msgstr "Aucun article dans ce sujet pour le moment."
+
+#: includes/Help/Center.php:240
+#. translators: %s: the customer's search words
+#, php-format
+msgid "No articles match “%s”"
+msgstr "Aucun article ne correspond à « %s »"
+
+#: includes/Help/Center.php:243
+msgid "Try other or fewer words, or browse the topics."
+msgstr "Essayez d'autres mots ou moins de mots, ou parcourez les sujets."
+
+#: includes/Help/Center.php:249
+#. translators: %s: the customer's search words
+#, php-format
+msgid "Results for “%s”"
+msgstr "Résultats pour « %s »"
+
+#: includes/Help/Center.php:304
+msgid "Search help articles…"
+msgstr "Rechercher des articles d'aide…"
+
+#: includes/Help/Center.php:306
+msgid "Search"
+msgstr "Rechercher"
+
+#: includes/Help/Center.php:319
+msgid "Still need help?"
+msgstr "Besoin d'aide ?"
+
+#: includes/Help/Center.php:319
+msgid "Our team is happy to help."
+msgstr "Notre équipe se fera un plaisir de vous aider."
+
+#: includes/Help/Center.php:319
+msgid "Contact support"
+msgstr "Contacter le support"
+
+#: includes/Help/Center.php:344
+msgid "Breadcrumb"
+msgstr "Fil d'Ariane"
+
+#: includes/Help/Center.php:356
+msgid "Related articles"
+msgstr "Articles associés"
+
+#: includes/Orders/OrderActions.php:35
+msgid "Nothing left to refund on this order."
+msgstr "Il n'y a plus rien à rembourser sur cette commande."
+
+#: includes/Orders/OrderActions.php:44
+msgid "Refund amount exceeds what remains on this order."
+msgstr "Le montant du remboursement dépasse ce qui reste sur cette commande."
+
+#: includes/Orders/OrderActions.php:105
+msgid "Order details manually sent to customer (via Deskovi)."
+msgstr "Détails de la commande envoyés manuellement au client (via Deskovi)."
+
+#: includes/Orders/OrderContext.php:53
+msgid "Login required."
+msgstr "Connexion requise."
+
+#: includes/Orders/OrderContext.php:164
+#: includes/Orders/OrderContext.php:176
+msgid "You can only view your own orders."
+msgstr "Vous ne pouvez consulter que vos propres commandes."
+
+#: includes/Privacy/PersonalData.php:40
+msgid "Deskovi is a WooCommerce support ticket plugin. When you contact support, this store stores your ticket (subject, messages, attachments, linked order ID, email) in its own database. Payment card data is never collected by Deskovi. Billing address and phone are shared with support agents only if the store owner enables those privacy toggles. Guests may verify with order number + billing email (one-time code). You can request export or erasure of this data via WordPress tools."
+msgstr "Deskovi est un plugin de tickets de support pour WooCommerce. Lorsque vous contactez le support, cette boutique enregistre votre ticket (objet, messages, pièces jointes, identifiant de la commande liée, e-mail) dans sa propre base de données. Deskovi ne collecte jamais les données de carte de paiement. L'adresse de facturation et le téléphone ne sont partagés avec les agents de support que si le propriétaire de la boutique active ces options de confidentialité. Les invités peuvent se vérifier avec le numéro de commande et l'e-mail de facturation (code à usage unique). Vous pouvez demander l'export ou l'effacement de ces données via les outils de WordPress."
+
+#: includes/Privacy/PersonalData.php:54
+#: includes/Privacy/PersonalData.php:66
+#: includes/Privacy/PersonalData.php:152
+msgid "Deskovi support tickets"
+msgstr "Tickets de support Deskovi"
+
+#: includes/Privacy/PersonalData.php:93
+#: includes/Widget/Frontend.php:145
+#: assets/admin/index.js:13
+msgid "Subject"
+msgstr "Objet"
+
+#: includes/Privacy/PersonalData.php:97
+#: assets/admin/index.js:1
+#: assets/admin/index.js:8
+#: assets/admin/index.js:13
+msgid "Status"
+msgstr "Statut"
+
+#: includes/Privacy/PersonalData.php:101
+msgid "Name"
+msgstr "Nom"
+
+#: includes/Privacy/PersonalData.php:105
+msgid "Email"
+msgstr "E-mail"
+
+#: includes/Privacy/PersonalData.php:109
+#: assets/admin/index.js:13
+msgid "Order ID"
+msgstr "ID de commande"
+
+#: includes/Privacy/PersonalData.php:113
+msgid "Created"
+msgstr "Créé"
+
+#: includes/Privacy/PersonalData.php:132
+#. translators: 1: message author (customer/agent/system), 2: date
+#, php-format
+msgid "Message (%1$s, %2$s)"
+msgstr "Message (%1$s, %2$s)"
+
+#: includes/Privacy/PersonalData.php:145
+msgid "Attachment"
+msgstr "Pièce jointe"
+
+#: includes/Privacy/PersonalData.php:153
+msgid "Support tickets stored on this store."
+msgstr "Tickets de support enregistrés sur cette boutique."
+
+#: includes/Privacy/PersonalData.php:192
+msgid "Deskovi support tickets could not be removed from this store."
+msgstr "Les tickets de support Deskovi n'ont pas pu être supprimés de cette boutique."
+
+#: includes/Privacy/PersonalData.php:204
+#. translators: %d: count
+#, php-format
+msgid "Removed %d Deskovi support ticket(s) from this store."
+msgstr "%d ticket(s) de support Deskovi supprimé(s) de cette boutique."
+
+#: includes/Privacy/Settings.php:74
+msgid "Invalid historical import window."
+msgstr "Période d'import de l'historique non valide."
+
+#: includes/Privacy/Settings.php:87
+msgid "Invalid retention period."
+msgstr "Durée de conservation non valide."
+
+#: includes/Rest/AdminController.php:478
+#: includes/Tickets/CannedReplies.php:115
+msgid "Canned reply not found."
+msgstr "Réponse prédéfinie introuvable."
+
+#: includes/Rest/AdminController.php:520
+msgid "Unknown setup state."
+msgstr "État de configuration inconnu."
+
+#: includes/Rest/AdminController.php:598
+msgid "You are not allowed to publish pages. Ask an administrator to create the help page."
+msgstr "Vous n'êtes pas autorisé à publier des pages. Demandez à un administrateur de créer la page d'aide."
+
+#: includes/Rest/AdminController.php:602
+msgid "The help page could not be created. Try again, or create a page with the “Deskovi help center” block yourself."
+msgstr "La page d'aide n'a pas pu être créée. Réessayez, ou créez vous-même une page avec le bloc « Centre d'aide Deskovi »."
+
+#: includes/Rest/OrderController.php:210
+msgid "You can only view your verified order."
+msgstr "Vous ne pouvez consulter que votre commande vérifiée."
+
+#: includes/Rest/TicketController.php:442
+msgid "You cannot work on that ticket."
+msgstr "Vous ne pouvez pas traiter ce ticket."
+
+#: includes/Rest/TicketController.php:512
+msgid "No tickets selected."
+msgstr "Aucun ticket sélectionné."
+
+#: includes/Rest/TicketController.php:535
+msgid "Invalid bulk action."
+msgstr "Action groupée non valide."
+
+#: includes/Rest/TicketController.php:804
+msgid "That message does not belong to this ticket."
+msgstr "Ce message n'appartient pas à ce ticket."
+
+#: includes/Rest/TicketController.php:812
+#: includes/Tickets/AttachmentService.php:107
+msgid "No file was provided."
+msgstr "Aucun fichier n'a été fourni."
+
+#: includes/Rest/TicketController.php:834
+msgid "Attachment not found."
+msgstr "Pièce jointe introuvable."
+
+#: includes/Rest/TicketController.php:843
+#: includes/Rest/TicketController.php:848
+#: includes/Rest/TicketController.php:853
+msgid "You cannot access this file."
+msgstr "Vous ne pouvez pas accéder à ce fichier."
+
+#: includes/Rest/TicketController.php:858
+msgid "File no longer exists."
+msgstr "Le fichier n'existe plus."
+
+#: includes/Rest/ViewsController.php:103
+msgid "That view does not exist."
+msgstr "Cette vue n'existe pas."
+
+#: includes/Tickets/AttachmentService.php:77
+msgid "No file was uploaded."
+msgstr "Aucun fichier n'a été téléversé."
+
+#: includes/Tickets/AttachmentService.php:81
+msgid "The file failed to upload."
+msgstr "Le téléversement du fichier a échoué."
+
+#: includes/Tickets/AttachmentService.php:117
+#: includes/Tickets/AttachmentService.php:146
+#: includes/Tickets/AttachmentService.php:165
+msgid "Could not save the file."
+msgstr "Impossible d'enregistrer le fichier."
+
+#: includes/Tickets/AttachmentService.php:199
+#. translators: %s: human-readable max size
+#, php-format
+msgid "File exceeds the %s upload limit."
+msgstr "Le fichier dépasse la limite de téléversement de %s."
+
+#: includes/Tickets/AttachmentService.php:230
+msgid "This ticket has reached its attachment limit."
+msgstr "Ce ticket a atteint sa limite de pièces jointes."
+
+#: includes/Tickets/AttachmentService.php:238
+#: includes/Tickets/AttachmentService.php:245
+msgid "This file type is not allowed."
+msgstr "Ce type de fichier n'est pas autorisé."
+
+#: includes/Tickets/AttachmentService.php:263
+msgid "Could not save the uploaded file."
+msgstr "Impossible d'enregistrer le fichier téléversé."
+
+#: includes/Tickets/CannedReplies.php:197
+msgid "Title is required and must be 80 characters or fewer."
+msgstr "Le titre est obligatoire et ne doit pas dépasser 80 caractères."
+
+#: includes/Tickets/CannedReplies.php:216
+msgid "Body is required and must be 2000 characters or fewer."
+msgstr "Le corps est obligatoire et ne doit pas dépasser 2000 caractères."
+
+#: includes/Tickets/Categories.php:31
+msgid "Order question"
+msgstr "Question sur une commande"
+
+#: includes/Tickets/Categories.php:32
+msgid "Shipping / tracking"
+msgstr "Expédition / suivi"
+
+#: includes/Tickets/Categories.php:33
+msgid "Refund / return"
+msgstr "Remboursement / retour"
+
+#: includes/Tickets/Categories.php:34
+msgid "Cancel request"
+msgstr "Demande d'annulation"
+
+#: includes/Tickets/Categories.php:35
+msgid "Product question"
+msgstr "Question sur un produit"
+
+#: includes/Tickets/Categories.php:36
+msgid "Other"
+msgstr "Autre"
+
+#: includes/Tickets/Categories.php:164
+#: assets/admin/index.js:5
+#. translators: %d: maximum number of own categories
+#, php-format,js-format
+msgid "You can add up to %d categories of your own."
+msgstr "Vous pouvez ajouter jusqu'à %d catégories personnalisées."
+
+#: includes/Tickets/Categories.php:171
+msgid "Keep at least one category for customers to choose."
+msgstr "Conservez au moins une catégorie que les clients peuvent choisir."
+
+#: includes/Tickets/FormFields.php:109
+#. translators: %d: maximum number of fields
+#, php-format
+msgid "You can add up to %d fields."
+msgstr "Vous pouvez ajouter jusqu'à %d champs."
+
+#: includes/Tickets/FormFields.php:128
+msgid "Give every field a question."
+msgstr "Donnez une question à chaque champ."
+
+#: includes/Tickets/FormFields.php:132
+msgid "Two fields ask the same question."
+msgstr "Deux champs posent la même question."
+
+#: includes/Tickets/FormFields.php:138
+msgid "Choose a type for every field."
+msgstr "Choisissez un type pour chaque champ."
+
+#: includes/Tickets/FormFields.php:160
+#. translators: 1: field question, 2: maximum number of choices
+#, php-format
+msgid "A dropdown needs between 1 and %2$d choices (\"%1$s\")."
+msgstr "Une liste déroulante nécessite entre 1 et %2$d choix (« %1$s »)."
+
+#: includes/Tickets/FormFields.php:207
+#. translators: %s: field question
+#, php-format
+msgid "The answer to \"%s\" is not valid."
+msgstr "La réponse à « %s » n'est pas valide."
+
+#: includes/Tickets/FormFields.php:219
+#: includes/Widget/Frontend.php:184
+#. translators: %s: field question
+#. translators: %s: question on the ticket form
+#, php-format
+msgid "Please answer \"%s\"."
+msgstr "Veuillez répondre à « %s »."
+
+#: includes/Tickets/FormFields.php:290
+#: includes/Widget/Frontend.php:182
+#: assets/admin/index.js:8
+msgid "Yes"
+msgstr "Oui"
+
+#: includes/Tickets/Notifications.php:73
+#. translators: 1: site name, 2: ticket subject
+#, php-format
+msgid "[%1$s] New support ticket: %2$s"
+msgstr "[%1$s] Nouveau ticket de support : %2$s"
+
+#: includes/Tickets/Notifications.php:80
+#. translators: 1: ticket subject, 2: customer name, 3: customer email, 4: message excerpt, 5: dashboard URL
+#, php-format
+msgid "A new support ticket was opened.\n\nSubject: %1$s\nFrom: %2$s <%3$s>\n\nMessage:\n%4$s\n\nOpen it here: %5$s"
+msgstr "Un nouveau ticket de support a été ouvert.\n\nObjet : %1$s\nDe : %2$s <%3$s>\n\nMessage :\n%4$s\n\nOuvrez-le ici : %5$s"
+
+#: includes/Tickets/Notifications.php:121
+#. translators: %s: ticket subject
+#, php-format
+msgid "Re: %s"
+msgstr "Re : %s"
+
+#: includes/Tickets/Notifications.php:127
+#. translators: 1: message excerpt
+#, php-format
+msgid "You have a new reply on your support ticket.\n\n%1$s\n\nLog back in to view the full reply."
+msgstr "Vous avez une nouvelle réponse sur votre ticket de support.\n\n%1$s\n\nReconnectez-vous pour voir la réponse complète."
+
+#: includes/Tickets/Notifications.php:161
+#. translators: %s: ticket subject
+#, php-format
+msgid "New reply on ticket: %s"
+msgstr "Nouvelle réponse sur le ticket : %s"
+
+#: includes/Tickets/Notifications.php:167
+#. translators: 1: message excerpt, 2: dashboard URL
+#, php-format
+msgid "A customer replied to a support ticket.\n\n%1$s\n\nOpen it here: %2$s"
+msgstr "Un client a répondu à un ticket de support.\n\n%1$s\n\nOuvrez-le ici : %2$s"
+
+#: includes/Tickets/Notifications.php:205
+#. translators: %s: ticket subject
+#, php-format
+msgid "Ticket assigned to you: %s"
+msgstr "Ticket qui vous est assigné : %s"
+
+#: includes/Tickets/Notifications.php:211
+#. translators: 1: ticket subject, 2: dashboard URL
+#, php-format
+msgid "A support ticket was assigned to you.\n\nSubject: %1$s\n\nOpen it here: %2$s"
+msgstr "Un ticket de support vous a été assigné.\n\nObjet : %1$s\n\nOuvrez-le ici : %2$s"
+
+#: includes/Tickets/Notifications.php:282
+#. translators: %s: notification channel id
+#, php-format
+msgid "Notification channel \"%s\" failed"
+msgstr "Le canal de notification « %s » a échoué"
+
+#: includes/Tickets/Notifications.php:392
+#. translators: 1: recipient email, 2: ticket subject
+#, php-format
+msgid "Failed to email %1$s about ticket %2$s"
+msgstr "Échec de l'envoi d'un e-mail à %1$s au sujet du ticket %2$s"
+
+#: includes/Tickets/Notifications.php:405
+#. translators: 1: recipient email, 2: ticket subject
+#, php-format
+msgid "Emailed %1$s about ticket %2$s"
+msgstr "E-mail envoyé à %1$s au sujet du ticket %2$s"
+
+#: includes/Tickets/NotificationSettings.php:46
+msgid "Please enter a valid email address."
+msgstr "Veuillez saisir une adresse e-mail valide."
+
+#: includes/Tickets/SavedViews.php:59
+msgid "Give the view a name."
+msgstr "Donnez un nom à la vue."
+
+#: includes/Tickets/SavedViews.php:64
+msgid "Choose at least one filter before saving a view."
+msgstr "Choisissez au moins un filtre avant d'enregistrer une vue."
+
+#: includes/Tickets/SavedViews.php:69
+msgid "You have reached the maximum number of saved views. Delete one first."
+msgstr "Vous avez atteint le nombre maximal de vues enregistrées. Supprimez-en une d'abord."
+
+#: includes/Tickets/SavedViews.php:73
+msgid "You already have a view with this name."
+msgstr "Vous avez déjà une vue portant ce nom."
+
+#: includes/Tickets/TicketService.php:187
+#: includes/Tickets/TicketService.php:488
+#: includes/Tickets/TicketService.php:535
+#: includes/Tickets/TicketService.php:579
+#: includes/Tickets/TicketService.php:629
+#: includes/Tickets/TicketService.php:676
+#: includes/Tickets/TicketService.php:785
+#: includes/Tickets/TicketService.php:1068
+#: includes/Tickets/TicketService.php:1122
+#: includes/Tickets/TicketService.php:1177
+#: includes/Tickets/TicketService.php:1257
+msgid "Ticket not found."
+msgstr "Ticket introuvable."
+
+#: includes/Tickets/TicketService.php:209
+msgid "You cannot access this ticket."
+msgstr "Vous ne pouvez pas accéder à ce ticket."
+
+#: includes/Tickets/TicketService.php:259
+msgid "Subject and message are required."
+msgstr "L'objet et le message sont obligatoires."
+
+#: includes/Tickets/TicketService.php:267
+msgid "Invalid ticket category."
+msgstr "Catégorie de ticket non valide."
+
+#: includes/Tickets/TicketService.php:285
+msgid "The email address is too long."
+msgstr "L'adresse e-mail est trop longue."
+
+#: includes/Tickets/TicketService.php:296
+msgid "Login or guest verification required to open a ticket."
+msgstr "Une connexion ou une vérification en tant qu'invité est requise pour ouvrir un ticket."
+
+#: includes/Tickets/TicketService.php:304
+msgid "Guest"
+msgstr "Invité"
+
+#: includes/Tickets/TicketService.php:385
+#: includes/Tickets/TicketService.php:911
+msgid "The ticket could not be saved."
+msgstr "Le ticket n'a pas pu être enregistré."
+
+#: includes/Tickets/TicketService.php:394
+#. translators: %s: subject
+#, php-format
+msgid "Ticket created: %s"
+msgstr "Ticket créé : %s"
+
+#: includes/Tickets/TicketService.php:422
+msgid "Reply message is required."
+msgstr "Le message de la réponse est obligatoire."
+
+#: includes/Tickets/TicketService.php:457
+msgid "Reply added to ticket"
+msgstr "Réponse ajoutée au ticket"
+
+#: includes/Tickets/TicketService.php:479
+#: includes/Tickets/TicketService.php:960
+msgid "Invalid ticket status."
+msgstr "Statut de ticket non valide."
+
+#: includes/Tickets/TicketService.php:502
+#. translators: %s: status
+#, php-format
+msgid "Ticket status set to %s"
+msgstr "Statut du ticket défini sur %s"
+
+#: includes/Tickets/TicketService.php:526
+msgid "Invalid ticket priority."
+msgstr "Priorité de ticket non valide."
+
+#: includes/Tickets/TicketService.php:549
+#. translators: %s: priority
+#, php-format
+msgid "Ticket priority set to %s"
+msgstr "Priorité du ticket définie sur %s"
+
+#: includes/Tickets/TicketService.php:573
+msgid "Choose a different ticket to merge into."
+msgstr "Choisissez un autre ticket dans lequel fusionner."
+
+#: includes/Tickets/TicketService.php:615
+#. translators: 1: merged ticket subject, 2: merged ticket id, 3: number of messages moved, 4: agent name
+#, php-format
+msgid "Ticket \"%1$s\" (%2$s) was merged into this one by %4$s. %3$d message was moved here."
+msgid_plural "Ticket \"%1$s\" (%2$s) was merged into this one by %4$s. %3$d messages were moved here."
+msgstr[0] "Le ticket « %1$s » (%2$s) a été fusionné dans celui-ci par %4$s. %3$d message a été déplacé ici."
+msgstr[1] "Le ticket « %1$s » (%2$s) a été fusionné dans celui-ci par %4$s. %3$d messages ont été déplacés ici."
+
+#: includes/Tickets/TicketService.php:619
+#: includes/Tickets/TicketService.php:709
+msgid "an agent"
+msgstr "un agent"
+
+#: includes/Tickets/TicketService.php:649
+#. translators: 1: merged ticket id, 2: target ticket id
+#, php-format
+msgid "Ticket %1$s merged into %2$s"
+msgstr "Ticket %1$s fusionné dans %2$s"
+
+#: includes/Tickets/TicketService.php:688
+msgid "That message is not on this ticket."
+msgstr "Ce message n'est pas dans ce ticket."
+
+#: includes/Tickets/TicketService.php:691
+msgid "Choose a later message: the first message has to stay on this ticket."
+msgstr "Choisissez un message plus récent : le premier message doit rester dans ce ticket."
+
+#: includes/Tickets/TicketService.php:704
+msgid "Choose a message written by the customer or an agent."
+msgstr "Choisissez un message écrit par le client ou par un agent."
+
+#: includes/Tickets/TicketService.php:751
+#. translators: 1: original ticket subject, 2: original ticket id, 3: agent name
+#, php-format
+msgid "Split from ticket \"%1$s\" (%2$s) by %3$s."
+msgstr "Séparé du ticket « %1$s » (%2$s) par %3$s."
+
+#: includes/Tickets/TicketService.php:770
+#. translators: 1: number of messages, 2: new ticket subject, 3: new ticket id, 4: agent name
+#, php-format
+msgid "%1$d message was moved to the new ticket \"%2$s\" (%3$s) by %4$s."
+msgid_plural "%1$d messages were moved to the new ticket \"%2$s\" (%3$s) by %4$s."
+msgstr[0] "%4$s a déplacé %1$d message vers le nouveau ticket « %2$s » (%3$s)."
+msgstr[1] "%4$s a déplacé %1$d messages vers le nouveau ticket « %2$s » (%3$s)."
+
+#: includes/Tickets/TicketService.php:792
+#. translators: 1: original ticket id, 2: new ticket id
+#, php-format
+msgid "Ticket %1$s split, new ticket %2$s"
+msgstr "Ticket %1$s scindé, nouveau ticket %2$s"
+
+#: includes/Tickets/TicketService.php:828
+msgid "An imported ticket needs a unique key."
+msgstr "Un ticket importé nécessite une clé unique."
+
+#: includes/Tickets/TicketService.php:841
+msgid "The customer email address is not valid."
+msgstr "L'adresse e-mail du client n'est pas valide."
+
+#: includes/Tickets/TicketService.php:870
+msgid "An imported ticket needs at least one message."
+msgstr "Un ticket importé nécessite au moins un message."
+
+#: includes/Tickets/TicketService.php:896
+msgid "(no subject)"
+msgstr "(sans objet)"
+
+#: includes/Tickets/TicketService.php:939
+#. translators: %d: number of tickets deleted
+#, php-format
+msgid "%d ticket(s) deleted in bulk"
+msgstr "%d ticket(s) supprimé(s) en lot"
+
+#: includes/Tickets/TicketService.php:987
+#. translators: 1: number of tickets updated, 2: status
+#, php-format
+msgid "%1$d ticket(s) set to %2$s in bulk"
+msgstr "%1$d ticket(s) défini(s) sur %2$s en lot"
+
+#: includes/Tickets/TicketService.php:1079
+msgid "Ticket unassigned"
+msgstr "Ticket désassigné"
+
+#: includes/Tickets/TicketService.php:1088
+msgid "That user is not a support agent."
+msgstr "Cet utilisateur n'est pas un agent de support."
+
+#: includes/Tickets/TicketService.php:1101
+#. translators: %s: agent display name
+#, php-format
+msgid "Ticket assigned to %s"
+msgstr "Ticket assigné à %s"
+
+#: includes/Tickets/TicketService.php:1134
+msgid "Order unlinked from ticket"
+msgstr "Commande dissociée du ticket"
+
+#: includes/Tickets/TicketService.php:1157
+#. translators: %d: order id
+#, php-format
+msgid "Order #%d linked to ticket"
+msgstr "Commande n° %d liée au ticket"
+
+#: includes/Tickets/TicketService.php:1186
+#: includes/Tickets/TicketService.php:1266
+msgid "This ticket has no linked order."
+msgstr "Aucune commande n'est liée à ce ticket."
+
+#: includes/Tickets/TicketService.php:1200
+#. translators: 1: refunded amount, 2: currency code, 3: order id
+#, php-format
+msgid "Refund of %1$s %2$s issued on order #%3$d via the payment gateway."
+msgstr "Remboursement de %1$s %2$s effectué sur la commande n° %3$d via la passerelle de paiement."
+
+#: includes/Tickets/TicketService.php:1207
+#. translators: 1: refunded amount, 2: currency code, 3: order id
+#, php-format
+msgid "Refund of %1$s %2$s recorded on order #%3$d. This order's payment method doesn't support automatic refunds — process the actual payment return manually if one is owed."
+msgstr "Remboursement de %1$s %2$s enregistré sur la commande n° %3$d. Le moyen de paiement de cette commande ne prend pas en charge les remboursements automatiques : effectuez le retour de paiement manuellement si nécessaire."
+
+#: includes/Tickets/TicketService.php:1226
+#. translators: 1: order id, 2: ticket id
+#, php-format
+msgid "Refund issued on order #%1$d from ticket %2$s"
+msgstr "Remboursement effectué sur la commande n° %1$d depuis le ticket %2$s"
+
+#: includes/Tickets/TicketService.php:1282
+#. translators: %s: customer email
+#, php-format
+msgid "Invoice email resent to %s."
+msgstr "E-mail de facture renvoyé à %s."
+
+#: includes/Tickets/TicketService.php:1295
+#. translators: 1: order id, 2: ticket id
+#, php-format
+msgid "Invoice resent for order #%1$d from ticket %2$s"
+msgstr "Facture renvoyée pour la commande n° %1$d depuis le ticket %2$s"
+
+#: includes/Tickets/TicketService.php:1342
+msgid "You can only link your own orders."
+msgstr "Vous ne pouvez lier que vos propres commandes."
+
+#: includes/Widget/Account.php:124
+#: includes/Widget/Account.php:148
+#: includes/Widget/Frontend.php:138
+msgid "Support"
+msgstr "Support"
+
+#: includes/Widget/Account.php:199
+msgid "Get help"
+msgstr "Obtenir de l'aide"
+
+#: includes/Widget/Account.php:222
+msgid "Get help with this order"
+msgstr "Obtenir de l'aide pour cette commande"
+
+#: includes/Widget/Embed.php:51
+msgid "Please turn on JavaScript to see and send support messages."
+msgstr "Veuillez activer JavaScript pour voir et envoyer des messages de support."
+
+#: includes/Widget/Embed.php:101
+#: assets/admin/blocks.js:1
+msgid "Deskovi support"
+msgstr "Support Deskovi"
+
+#: includes/Widget/Frontend.php:139
+msgid "These articles may answer your question"
+msgstr "Ces articles peuvent répondre à votre question"
+
+#: includes/Widget/Frontend.php:140
+msgid "Browse all help articles"
+msgstr "Parcourir tous les articles d'aide"
+
+#: includes/Widget/Frontend.php:141
+msgid "(opens in a new tab)"
+msgstr "(s'ouvre dans un nouvel onglet)"
+
+#: includes/Widget/Frontend.php:142
+msgid "Close"
+msgstr "Fermer"
+
+#: includes/Widget/Frontend.php:143
+msgid "Your tickets"
+msgstr "Vos tickets"
+
+#: includes/Widget/Frontend.php:144
+#: assets/admin/index.js:4
+#: assets/admin/index.js:8
+msgid "New ticket"
+msgstr "Nouveau ticket"
+
+#: includes/Widget/Frontend.php:146
+#: assets/admin/index.js:1
+#: assets/admin/index.js:13
+msgid "Message"
+msgstr "Message"
+
+#: includes/Widget/Frontend.php:147
+#: assets/admin/index.js:8
+#: assets/admin/index.js:13
+msgid "Category"
+msgstr "Catégorie"
+
+#: includes/Widget/Frontend.php:148
+msgid "Related order"
+msgstr "Commande associée"
+
+#: includes/Widget/Frontend.php:149
+msgid "No order"
+msgstr "Aucune commande"
+
+#: includes/Widget/Frontend.php:150
+msgid "Send"
+msgstr "Envoyer"
+
+#: includes/Widget/Frontend.php:151
+#: assets/admin/index.js:13
+msgid "Reply"
+msgstr "Répondre"
+
+#: includes/Widget/Frontend.php:152
+#: assets/admin/index.js:7
+msgid "Back"
+msgstr "Retour"
+
+#: includes/Widget/Frontend.php:153
+#: assets/admin/index.js:5
+#: assets/admin/index.js:7
+#: assets/admin/index.js:12
+msgid "Loading…"
+msgstr "Chargement…"
+
+#: includes/Widget/Frontend.php:154
+msgid "No tickets yet."
+msgstr "Aucun ticket pour le moment."
+
+#: includes/Widget/Frontend.php:155
+msgid "Get support"
+msgstr "Obtenir de l'assistance"
+
+#: includes/Widget/Frontend.php:156
+msgid "Log in, or continue with your order number and billing email."
+msgstr "Connectez-vous, ou continuez avec votre numéro de commande et votre e-mail de facturation."
+
+#: includes/Widget/Frontend.php:157
+msgid "Log in"
+msgstr "Se connecter"
+
+#: includes/Widget/Frontend.php:158
+msgid "Continue with order"
+msgstr "Continuer avec une commande"
+
+#: includes/Widget/Frontend.php:159
+msgid "Order number"
+msgstr "Numéro de commande"
+
+#: includes/Widget/Frontend.php:160
+msgid "Billing email"
+msgstr "E-mail de facturation"
+
+#: includes/Widget/Frontend.php:161
+msgid "Verification code"
+msgstr "Code de vérification"
+
+#: includes/Widget/Frontend.php:162
+msgid "Send code"
+msgstr "Envoyer le code"
+
+#: includes/Widget/Frontend.php:163
+msgid "Verify"
+msgstr "Vérifier"
+
+#: includes/Widget/Frontend.php:164
+msgid "Check your email for a one-time code."
+msgstr "Consultez votre messagerie pour trouver un code à usage unique."
+
+#: includes/Widget/Frontend.php:165
+msgid "Something went wrong. Please try again."
+msgstr "Une erreur s'est produite. Veuillez réessayer."
+
+#: includes/Widget/Frontend.php:166
+#: assets/admin/index.js:13
+msgid "Create ticket"
+msgstr "Créer un ticket"
+
+#: includes/Widget/Frontend.php:167
+#: assets/admin/index.js:1
+#: assets/admin/index.js:7
+#: assets/admin/index.js:8
+#: assets/admin/index.js:11
+msgid "Open"
+msgstr "Ouvert"
+
+#: includes/Widget/Frontend.php:168
+msgid "Unread"
+msgstr "Non lu"
+
+#: includes/Widget/Frontend.php:169
+msgid "Your orders"
+msgstr "Vos commandes"
+
+#: includes/Widget/Frontend.php:170
+msgid "Order details"
+msgstr "Détails de la commande"
+
+#: includes/Widget/Frontend.php:171
+msgid "Tracking"
+msgstr "Suivi"
+
+#: includes/Widget/Frontend.php:172
+msgid "No tracking number yet."
+msgstr "Pas encore de numéro de suivi."
+
+#: includes/Widget/Frontend.php:173
+msgid "View order / invoice"
+msgstr "Voir la commande / la facture"
+
+#: includes/Widget/Frontend.php:174
+msgid "Request return"
+msgstr "Demander un retour"
+
+#: includes/Widget/Frontend.php:175
+msgid "Request cancel"
+msgstr "Demander l'annulation"
+
+#: includes/Widget/Frontend.php:176
+msgid "No recent orders."
+msgstr "Aucune commande récente."
+
+#: includes/Widget/Frontend.php:178
+#. translators: %s: order number
+#, php-format
+msgid "Help with order #%s"
+msgstr "Aide pour la commande n° %s"
+
+#: includes/Widget/Frontend.php:179
+msgid "Earlier tickets about this order"
+msgstr "Tickets précédents concernant cette commande"
+
+#: includes/Widget/Frontend.php:180
+msgid "required"
+msgstr "obligatoire"
+
+#: includes/Widget/Frontend.php:181
+msgid "Choose…"
+msgstr "Choisir…"
+
+#: includes/Widget/Settings.php:79
+msgid "Invalid widget placement."
+msgstr "Emplacement du widget non valide."
+
+#: includes/Widget/Settings.php:92
+msgid "Invalid widget theme."
+msgstr "Thème du widget non valide."
+
+#: assets/admin/blocks.js:1
+msgid "Customers see their tickets, reply and open new ones. Guests can log in or continue with their order number and billing email."
+msgstr "Les clients voient leurs tickets, y répondent et en ouvrent de nouveaux. Les invités peuvent se connecter ou continuer avec leur numéro de commande et leur e-mail de facturation."
+
+#: assets/admin/blocks.js:1
+msgid "support"
+msgstr "support"
+
+#: assets/admin/blocks.js:1
+msgid "tickets"
+msgstr "tickets"
+
+#: assets/admin/blocks.js:1
+msgid "help"
+msgstr "aide"
+
+#: assets/admin/blocks.js:1
+#: assets/admin/index.js:13
+msgid "Settings"
+msgstr "Réglages"
+
+#: assets/admin/blocks.js:1
+msgid "Start on"
+msgstr "Démarrer sur"
+
+#: assets/admin/blocks.js:1
+msgid "Their tickets"
+msgstr "Leurs tickets"
+
+#: assets/admin/blocks.js:1
+msgid "New ticket form"
+msgstr "Formulaire de nouveau ticket"
+
+#: assets/admin/blocks.js:1
+msgid "Shows the new ticket form here on the live page."
+msgstr "Affiche ici le formulaire de nouveau ticket sur la page publique."
+
+#: assets/admin/blocks.js:1
+msgid "Shows the customer's tickets here on the live page."
+msgstr "Affiche ici les tickets du client sur la page publique."
+
+#: assets/admin/blocks.js:1
+msgid "Your help articles grouped by topic, with a search box. Customers can find an answer before they write to you."
+msgstr "Vos articles d'aide regroupés par sujet, avec un champ de recherche. Les clients peuvent trouver une réponse avant de vous écrire."
+
+#: assets/admin/blocks.js:1
+msgid "knowledge base"
+msgstr "base de connaissances"
+
+#: assets/admin/blocks.js:1
+msgid "faq"
+msgstr "faq"
+
+#: assets/admin/blocks.js:1
+msgid "Shows your published help articles by topic, with a search box, on the live page. Write articles under Deskovi → Help articles."
+msgstr "Affiche vos articles d'aide publiés par sujet, avec un champ de recherche, sur la page publique. Rédigez des articles dans Deskovi → Articles d'aide."
+
+#: assets/admin/blocks.js:1
+msgid "A search box for your help articles. Results open on your help center page."
+msgstr "Un champ de recherche pour vos articles d'aide. Les résultats s'ouvrent sur votre page de centre d'aide."
+
+#: assets/admin/blocks.js:1
+msgid "search"
+msgstr "recherche"
+
+#: assets/admin/blocks.js:1
+msgid "Shows a search box on the live page. It needs a help center page, chosen under Deskovi → Help center."
+msgstr "Affiche un champ de recherche sur la page publique. Il nécessite une page de centre d'aide, choisie dans Deskovi → Centre d'aide."
+
+#: assets/admin/index.js:1
+msgid "Dismiss"
+msgstr "Ignorer"
+
+#: assets/admin/index.js:1
+msgid "Failed to load activity."
+msgstr "Échec du chargement de l'activité."
+
+#: assets/admin/index.js:1
+msgid "No activity data."
+msgstr "Aucune donnée d'activité."
+
+#: assets/admin/index.js:1
+#: assets/admin/index.js:13
+msgid "Activity"
+msgstr "Activité"
+
+#: assets/admin/index.js:1
+msgid "A running log of ticket and account events on this site."
+msgstr "Un journal continu des événements de tickets et de comptes sur ce site."
+
+#: assets/admin/index.js:1
+msgid "When"
+msgstr "Quand"
+
+#: assets/admin/index.js:1
+msgid "Type"
+msgstr "Type"
+
+#: assets/admin/index.js:1
+msgid "Event"
+msgstr "Événement"
+
+#: assets/admin/index.js:1
+msgid "Result"
+msgstr "Résultat"
+
+#: assets/admin/index.js:1
+msgid "Failed to load diagnostics."
+msgstr "Échec du chargement du diagnostic."
+
+#: assets/admin/index.js:1
+msgid "Pass"
+msgstr "Réussi"
+
+#: assets/admin/index.js:1
+msgid "OK"
+msgstr "OK"
+
+#: assets/admin/index.js:1
+msgid "Fail"
+msgstr "Échec"
+
+#: assets/admin/index.js:1
+msgid "Info"
+msgstr "Info"
+
+#: assets/admin/index.js:1
+#: assets/admin/index.js:7
+#: assets/admin/index.js:13
+msgid "Diagnostics"
+msgstr "Diagnostic"
+
+#: assets/admin/index.js:1
+msgid "Support-safe environment snapshot. Share intentionally — never automatic full log upload."
+msgstr "Instantané de l'environnement sans risque pour le support. Partagez-le de façon délibérée : jamais d'envoi automatique du journal complet."
+
+#: assets/admin/index.js:1
+msgid "Report copied to clipboard."
+msgstr "Rapport copié dans le presse-papiers."
+
+#: assets/admin/index.js:1
+msgid "Could not copy report."
+msgstr "Impossible de copier le rapport."
+
+#: assets/admin/index.js:1
+msgid "Copy report"
+msgstr "Copier le rapport"
+
+#: assets/admin/index.js:1
+msgid "Diagnostics refreshed."
+msgstr "Diagnostic actualisé."
+
+#: assets/admin/index.js:1
+msgid "Run health check"
+msgstr "Lancer le contrôle d'état"
+
+#: assets/admin/index.js:1
+msgid "Check"
+msgstr "Vérification"
+
+#: assets/admin/index.js:1
+msgid "Value"
+msgstr "Valeur"
+
+#: assets/admin/index.js:1
+msgid "Active theme"
+msgstr "Thème actif"
+
+#: assets/admin/index.js:1
+msgid "Sanitized recent errors"
+msgstr "Erreurs récentes nettoyées"
+
+#: assets/admin/index.js:1
+msgid "No diagnostic errors recorded."
+msgstr "Aucune erreur de diagnostic enregistrée."
+
+#: assets/admin/index.js:1
+msgid "Time"
+msgstr "Heure"
+
+#: assets/admin/index.js:1
+msgid "Code"
+msgstr "Code"
+
+#: assets/admin/index.js:1
+msgid "Email channel"
+msgstr "Canal e-mail"
+
+#: assets/admin/index.js:1
+msgid "Customers write to your support address and the mail becomes a ticket. Your replies go back as email and thread with the customer’s own mail."
+msgstr "Les clients écrivent à votre adresse de support et l'e-mail devient un ticket. Vos réponses repartent par e-mail et s'insèrent dans le fil de l'e-mail du client."
+
+#: assets/admin/index.js:1
+msgid "Gmail / Google Workspace, Microsoft 365 / Outlook or any IMAP mailbox, with your own app, no relay server"
+msgstr "Gmail / Google Workspace, Microsoft 365 / Outlook ou toute boîte IMAP, avec votre propre application, sans serveur relais"
+
+#: assets/admin/index.js:1
+msgid "Replies are matched to the right ticket, quoted history and signatures are removed, attachments are saved"
+msgstr "Les réponses sont associées au bon ticket, l'historique cité et les signatures sont retirés, les pièces jointes sont enregistrées"
+
+#: assets/admin/index.js:1
+msgid "Agents can answer a notification by replying to the email"
+msgstr "Les agents peuvent répondre à une notification en répondant à l'e-mail"
+
+#: assets/admin/index.js:1
+msgid "Automation"
+msgstr "Automatisation"
+
+#: assets/admin/index.js:1
+msgid "Rules that assign, prioritise and annotate tickets for you when something happens."
+msgstr "Des règles qui assignent, priorisent et annotent les tickets à votre place quand un événement se produit."
+
+#: assets/admin/index.js:1
+msgid "Assign to one agent, in turn, or to whoever has the fewest open tickets"
+msgstr "Assigner à un agent, à tour de rôle, ou à celui qui a le moins de tickets ouverts"
+
+#: assets/admin/index.js:1
+msgid "Practice mode shows what a rule would do before it changes anything"
+msgstr "Le mode d'essai montre ce que ferait une règle avant qu'elle ne modifie quoi que ce soit"
+
+#: assets/admin/index.js:1
+msgid "Rules never email customers, refund or delete anything"
+msgstr "Les règles n'envoient jamais d'e-mail aux clients, ne remboursent ni ne suppriment rien"
+
+#: assets/admin/index.js:1
+msgid "Tags"
+msgstr "Étiquettes"
+
+#: assets/admin/index.js:1
+msgid "Put your own labels on tickets and find them again."
+msgstr "Posez vos propres libellés sur les tickets et retrouvez-les."
+
+#: assets/admin/index.js:1
+msgid "Labels such as “vip” or “damaged-item”, shown in the ticket list"
+msgstr "Des libellés comme « vip » ou « article-endommagé », affichés dans la liste des tickets"
+
+#: assets/admin/index.js:1
+msgid "Filter the list by tag, save it as a view, and let automation rules add tags"
+msgstr "Filtrez la liste par étiquette, enregistrez-la comme vue et laissez les règles d'automatisation ajouter des étiquettes"
+
+#: assets/admin/index.js:1
+msgid "Custom fields"
+msgstr "Champs personnalisés"
+
+#: assets/admin/index.js:1
+msgid "Add your own details to tickets, such as the return reason or the carrier."
+msgstr "Ajoutez vos propres informations aux tickets, comme le motif de retour ou le transporteur."
+
+#: assets/admin/index.js:1
+msgid "Text, number, dropdown, checkbox and date fields that only your team sees"
+msgstr "Champs texte, nombre, liste déroulante, case à cocher et date que seule votre équipe voit"
+
+#: assets/admin/index.js:1
+msgid "They move with a merge and are deleted with the ticket"
+msgstr "Ils suivent lors d'une fusion et sont supprimés avec le ticket"
+
+#: assets/admin/index.js:1
+msgid "Roles & permissions"
+msgstr "Rôles et autorisations"
+
+#: assets/admin/index.js:1
+msgid "Decide which role may refund, see reports, set up rules or manage mailboxes."
+msgstr "Décidez quel rôle peut rembourser, voir les rapports, configurer des règles ou gérer les boîtes mail."
+
+#: assets/admin/index.js:1
+msgid "A Support Manager role next to the Support Agent role"
+msgstr "Un rôle Responsable du support à côté du rôle Agent de support"
+
+#: assets/admin/index.js:1
+msgid "One table that shows what every role may do"
+msgstr "Un tableau qui montre ce que chaque rôle peut faire"
+
+#: assets/admin/index.js:1
+msgid "Response times (SLA)"
+msgstr "Délais de réponse (SLA)"
+
+#: assets/admin/index.js:1
+msgid "First-reply and resolution targets per priority, counted in your working hours."
+msgstr "Objectifs de première réponse et de résolution par priorité, comptés dans vos heures de travail."
+
+#: assets/admin/index.js:1
+msgid "Timers on every ticket and a “Needs attention” queue"
+msgstr "Des minuteurs sur chaque ticket et une file « À traiter en priorité »"
+
+#: assets/admin/index.js:1
+msgid "The clock can pause while you wait for the customer"
+msgstr "L'horloge peut se mettre en pause pendant que vous attendez le client"
+
+#: assets/admin/index.js:1
+msgid "One-time warning and breach emails to your team"
+msgstr "E-mails d'avertissement et de dépassement uniques à votre équipe"
+
+#: assets/admin/index.js:1
+msgid "Team tools"
+msgstr "Outils d'équipe"
+
+#: assets/admin/index.js:1
+msgid "Work on tickets together without stepping on each other."
+msgstr "Travaillez ensemble sur les tickets sans vous marcher dessus."
+
+#: assets/admin/index.js:1
+msgid "A notice when a colleague has the same ticket open or is writing a reply"
+msgstr "Un avis quand un collègue a le même ticket ouvert ou rédige une réponse"
+
+#: assets/admin/index.js:1
+msgid "@mentions in internal notes, reply drafts, and handover with a note"
+msgstr "@mentions dans les notes internes, brouillons de réponse et passation avec une note"
+
+#: assets/admin/index.js:1
+msgid "Star and watch tickets, log the time you spend, and work from the keyboard"
+msgstr "Marquez d'une étoile et suivez des tickets, enregistrez le temps passé et travaillez au clavier"
+
+#: assets/admin/index.js:1
+msgid "Order tools"
+msgstr "Outils de commande"
+
+#: assets/admin/index.js:1
+msgid "Do more with the order without leaving the ticket."
+msgstr "Faites davantage avec la commande sans quitter le ticket."
+
+#: assets/admin/index.js:1
+msgid "Refund chosen items or an amount, change the status, cancel, add a note or fix the shipping address"
+msgstr "Remboursez des articles choisis ou un montant, changez le statut, annulez, ajoutez une note ou corrigez l'adresse de livraison"
+
+#: assets/admin/index.js:1
+msgid "A customer card with lifetime value, orders and earlier tickets"
+msgstr "Une fiche client avec valeur vie client, commandes et tickets précédents"
+
+#: assets/admin/index.js:1
+msgid "Send a replacement order or a one-time coupon"
+msgstr "Envoyez une commande de remplacement ou un bon de réduction à usage unique"
+
+#: assets/admin/index.js:1
+msgid "Import tickets"
+msgstr "Importer des tickets"
+
+#: assets/admin/index.js:1
+msgid "Move your history from another helpdesk without emailing a single customer."
+msgstr "Reprenez votre historique depuis un autre service d'assistance sans envoyer d'e-mail à un seul client."
+
+#: assets/admin/index.js:1
+msgid "Bring in a CSV export from Help Scout, Zendesk, Freshdesk and others"
+msgstr "Importez un export CSV de Help Scout, Zendesk, Freshdesk et d'autres"
+
+#: assets/admin/index.js:1
+msgid "Check first, keep the original dates and tags, and never import the same ticket twice"
+msgstr "Vérifiez d'abord, conservez les dates et étiquettes d'origine, et n'importez jamais deux fois le même ticket"
+
+#: assets/admin/index.js:1
+msgid "Connections and API"
+msgstr "Connexions et API"
+
+#: assets/admin/index.js:1
+msgid "Tell the other tools you use what happens in your helpdesk."
+msgstr "Informez les autres outils que vous utilisez de ce qui se passe dans votre service d'assistance."
+
+#: assets/admin/index.js:1
+msgid "Signed webhooks for Zapier, Make or your CRM, and messages to Slack, Discord, Teams or Telegram"
+msgstr "Webhooks signés pour Zapier, Make ou votre CRM, et messages vers Slack, Discord, Teams ou Telegram"
+
+#: assets/admin/index.js:1
+msgid "A REST API with read and write keys, a customer lookup for your CRM, and a hook for your own code"
+msgstr "Une API REST avec des clés de lecture et d'écriture, une recherche de client pour votre CRM et un hook pour votre propre code"
+
+#: assets/admin/index.js:1
+msgid "Self-service"
+msgstr "Libre-service"
+
+#: assets/admin/index.js:1
+msgid "Before a customer sends a ticket, the chat widget shows where their order is and pages of your store that may already answer the question."
+msgstr "Avant qu'un client n'envoie un ticket, le widget de chat montre où en est sa commande et les pages de votre boutique qui répondent peut-être déjà à la question."
+
+#: assets/admin/index.js:1
+msgid "Order status and tracking for the customer’s own order"
+msgstr "Statut et suivi de la commande du client lui-même"
+
+#: assets/admin/index.js:1
+msgid "Suggested public pages, then “Did this answer your question?”"
+msgstr "Pages publiques suggérées, puis « Cela a-t-il répondu à votre question ? »"
+
+#: assets/admin/index.js:1
+msgid "AI assistant"
+msgstr "Assistant IA"
+
+#: assets/admin/index.js:1
+msgid "Order-aware reply drafts, summaries, translation and suggestions inside the ticket, with your own OpenAI or Anthropic key."
+msgstr "Brouillons de réponse tenant compte de la commande, résumés, traduction et suggestions dans le ticket, avec votre propre clé OpenAI ou Anthropic."
+
+#: assets/admin/index.js:1
+msgid "Customer details are masked before anything leaves your site"
+msgstr "Les données du client sont masquées avant que quoi que ce soit ne quitte votre site"
+
+#: assets/admin/index.js:1
+msgid "Drafts only: nothing is sent or changed unless an agent does it"
+msgstr "Brouillons uniquement : rien n'est envoyé ni modifié sans l'action d'un agent"
+
+#: assets/admin/index.js:1
+msgid "Reports and satisfaction"
+msgstr "Rapports et satisfaction"
+
+#: assets/admin/index.js:1
+msgid "How fast you answer, what is waiting, who is busy and how customers feel, plus store views such as tickets per product."
+msgstr "La rapidité de vos réponses, ce qui attend, qui est occupé et ce que ressentent les clients, plus des vues boutique comme les tickets par produit."
+
+#: assets/admin/index.js:1
+msgid "Optional one-click satisfaction survey when a ticket is resolved"
+msgstr "Enquête de satisfaction optionnelle en un clic à la résolution d'un ticket"
+
+#: assets/admin/index.js:1
+msgid "Weekly or monthly summary email and optional deletion of old tickets"
+msgstr "E-mail de synthèse hebdomadaire ou mensuel et suppression optionnelle des anciens tickets"
+
+#: assets/admin/index.js:1
+msgid "Deskovi Pro"
+msgstr "Deskovi Pro"
+
+#: assets/admin/index.js:1
+msgid "A separate add-on for stores with more tickets to handle. It works on top of this plugin and keeps everything on your own site."
+msgstr "Une extension distincte pour les boutiques qui ont plus de tickets à traiter. Elle s'appuie sur ce plugin et garde tout sur votre propre site."
+
+#: assets/admin/index.js:1
+msgid "Learn more"
+msgstr "En savoir plus"
+
+#: assets/admin/index.js:1
+msgid "Pro"
+msgstr "Pro"
+
+#: assets/admin/index.js:1
+msgid "Everything in Deskovi (free) keeps working as it is. Installing Deskovi Pro turns these features on and replaces this page with their settings."
+msgstr "Tout ce qui est dans Deskovi (gratuit) continue de fonctionner tel quel. L'installation de Deskovi Pro active ces fonctions et remplace cette page par leurs réglages."
+
+#: assets/admin/index.js:1
+msgid "Support tickets"
+msgstr "Tickets de support"
+
+#: assets/admin/index.js:1
+msgid "Customers open tickets, logged in or as a verified guest. Every ticket has a conversation, a status (Open, Pending, Resolved, Closed) and optional attachments."
+msgstr "Les clients ouvrent des tickets, connectés ou en tant qu'invités vérifiés. Chaque ticket a une conversation, un statut (Ouvert, En attente, Résolu, Fermé) et des pièces jointes optionnelles."
+
+#: assets/admin/index.js:1
+msgid "Order-aware support"
+msgstr "Support tenant compte de la commande"
+
+#: assets/admin/index.js:1
+msgid "Link a ticket to a WooCommerce order and see its items, total, shipping, status and timeline beside the conversation."
+msgstr "Liez un ticket à une commande WooCommerce et voyez ses articles, son total, la livraison, le statut et la chronologie à côté de la conversation."
+
+#: assets/admin/index.js:1
+msgid "Refunds from a ticket"
+msgstr "Remboursements depuis un ticket"
+
+#: assets/admin/index.js:1
+msgid "Issue a full or partial refund, or resend the order invoice email, without opening the order."
+msgstr "Effectuez un remboursement total ou partiel, ou renvoyez l'e-mail de facture de la commande, sans ouvrir la commande."
+
+#: assets/admin/index.js:1
+msgid "Filters and saved views"
+msgstr "Filtres et vues enregistrées"
+
+#: assets/admin/index.js:1
+msgid "Narrow the ticket list by status, priority, category, assignee or search, and save a combination as a view you can open with one click."
+msgstr "Affinez la liste des tickets par statut, priorité, catégorie, personne assignée ou recherche, et enregistrez une combinaison comme vue que vous ouvrez en un clic."
+
+#: assets/admin/index.js:1
+msgid "Merge duplicate tickets"
+msgstr "Fusionner les tickets en double"
+
+#: assets/admin/index.js:1
+msgid "When a customer writes twice about the same thing, merge one ticket into the other: every message and file moves, and the conversation stays in one place."
+msgstr "Quand un client écrit deux fois à propos de la même chose, fusionnez un ticket dans l'autre : tous les messages et fichiers suivent, et la conversation reste au même endroit."
+
+#: assets/admin/index.js:1
+msgid "Priority and assignment"
+msgstr "Priorité et assignation"
+
+#: assets/admin/index.js:1
+msgid "Mark tickets Low, Normal, High or Urgent, hand them to an agent, and filter by Unassigned or Assigned to me."
+msgstr "Marquez les tickets Basse, Normale, Haute ou Urgente, confiez-les à un agent et filtrez par Non assignés ou Assignés à moi."
+
+#: assets/admin/index.js:1
+msgid "Internal notes"
+msgstr "Notes internes"
+
+#: assets/admin/index.js:1
+msgid "Leave a note only your team can see. It is never shown to the customer and its attachments stay private too."
+msgstr "Laissez une note que seule votre équipe peut voir. Elle n'est jamais montrée au client et ses pièces jointes restent privées aussi."
+
+#: assets/admin/index.js:1
+msgid "Canned replies"
+msgstr "Réponses prédéfinies"
+
+#: assets/admin/index.js:1
+msgid "Save reusable answers with placeholders such as {customer_name} and {order_id}, and insert one with a click."
+msgstr "Enregistrez des réponses réutilisables avec des variables comme {customer_name} et {order_id}, et insérez-en une d'un clic."
+
+#: assets/admin/index.js:1
+msgid "Write help articles in the WordPress editor, group them by topic and publish a help page with a search box. Matching articles also appear while a customer writes a new ticket."
+msgstr "Rédigez des articles d'aide dans l'éditeur WordPress, regroupez-les par sujet et publiez une page d'aide avec un champ de recherche. Les articles correspondants apparaissent aussi pendant qu'un client rédige un nouveau ticket."
+
+#: assets/admin/index.js:1
+msgid "Attachments"
+msgstr "Pièces jointes"
+
+#: assets/admin/index.js:1
+msgid "Customers and agents can attach JPG, PNG, GIF, WebP, PDF and TXT files, up to 5 MB each. Files are served only to people who may see the ticket."
+msgstr "Les clients et les agents peuvent joindre des fichiers JPG, PNG, GIF, WebP, PDF et TXT, jusqu'à 5 Mo chacun. Les fichiers ne sont servis qu'aux personnes autorisées à voir le ticket."
+
+#: assets/admin/index.js:1
+msgid "Bulk actions and CSV export"
+msgstr "Actions groupées et export CSV"
+
+#: assets/admin/index.js:1
+msgid "Change the status of, or delete, many tickets at once. Export the list you are looking at to a spreadsheet."
+msgstr "Changez le statut de nombreux tickets, ou supprimez-les, en une seule fois. Exportez la liste que vous consultez vers un tableur."
+
+#: assets/admin/index.js:1
+msgid "Email notifications"
+msgstr "Notifications par e-mail"
+
+#: assets/admin/index.js:1
+msgid "Switch on or off the emails for a new ticket, a customer reply, an agent reply and an assignment. They are sent by WordPress itself."
+msgstr "Activez ou désactivez les e-mails pour un nouveau ticket, une réponse client, une réponse d'agent et une assignation. Ils sont envoyés par WordPress lui-même."
+
+#: assets/admin/index.js:1
+msgid "Storefront chat widget"
+msgstr "Widget de chat de la boutique"
+
+#: assets/admin/index.js:1
+msgid "A small launcher on your store. It loads only after it is clicked and never on the cart or checkout. Visitors who are not logged in confirm with a code sent to their email."
+msgstr "Un petit lanceur sur votre boutique. Il ne se charge qu'après un clic et jamais sur le panier ni le paiement. Les visiteurs non connectés confirment avec un code envoyé à leur e-mail."
+
+#: assets/admin/index.js:1
+#: assets/admin/index.js:7
+#: assets/admin/index.js:13
+msgid "Overview"
+msgstr "Vue d'ensemble"
+
+#: assets/admin/index.js:1
+msgid "One screen with what is open, pending and unassigned, how long the oldest ticket has been waiting, new tickets per day and the latest tickets."
+msgstr "Un seul écran avec ce qui est ouvert, en attente et non assigné, depuis combien de temps attend le plus ancien ticket, les nouveaux tickets par jour et les derniers tickets."
+
+#: assets/admin/index.js:1
+msgid "Privacy by design"
+msgstr "Confidentialité dès la conception"
+
+#: assets/admin/index.js:1
+msgid "Everything stays in your WordPress database. Choose what order details agents see, and use WordPress’s own export and erase tools for personal data."
+msgstr "Tout reste dans votre base de données WordPress. Choisissez les détails de commande que voient les agents et utilisez les outils d'export et d'effacement de WordPress pour les données personnelles."
+
+#: assets/admin/index.js:1
+msgid "Diagnostics and activity log"
+msgstr "Diagnostic et journal d'activité"
+
+#: assets/admin/index.js:1
+msgid "Health checks for your setup and a log of what Deskovi has done, so a problem is easy to explain and fix."
+msgstr "Des contrôles d'état de votre configuration et un journal de ce que Deskovi a fait, pour qu'un problème soit facile à expliquer et à corriger."
+
+#: assets/admin/index.js:1
+msgid "Built for add-ons"
+msgstr "Conçu pour les extensions"
+
+#: assets/admin/index.js:1
+msgid "Other plugins can add screens, buttons and panels through a documented extension API, without changing Deskovi."
+msgstr "D'autres plugins peuvent ajouter des écrans, boutons et panneaux grâce à une API d'extension documentée, sans modifier Deskovi."
+
+#: assets/admin/index.js:1
+msgid "Finding your way around"
+msgstr "S'y retrouver"
+
+#: assets/admin/index.js:1
+msgid "Open “Deskovi” in the WordPress admin menu. The menu on the left of the Deskovi screen is grouped: Work (Tickets, Canned Replies, Help center), Insights (Activity, and Reports with Pro), Automate (Pro), Channels (Widget, and Mailboxes with Pro) and Settings (Notifications, Data & Privacy, Diagnostics, Docs & Features). Overview is the first item."
+msgstr "Ouvrez « Deskovi » dans le menu d'administration de WordPress. Le menu à gauche de l'écran Deskovi est regroupé : Travail (Tickets, Réponses prédéfinies, Centre d'aide), Analyses (Activité, et Rapports avec Pro), Automatiser (Pro), Canaux (Widget, et Boîtes mail avec Pro) et Réglages (Notifications, Données et confidentialité, Diagnostic, Docs et fonctions). La vue d'ensemble est le premier élément."
+
+#: assets/admin/index.js:1
+msgid "Reading the Overview"
+msgstr "Lire la vue d'ensemble"
+
+#: assets/admin/index.js:1
+msgid "The four numbers at the top are the tickets that need you. Open and Pending count the tickets in those statuses. Unassigned counts the open and pending ones that have no agent, and turns amber when there are any. “Oldest waiting” is how long the longest-waiting ticket has been open. The bars show how many tickets arrived on each of the last 7 days (UTC)."
+msgstr "Les quatre chiffres du haut sont les tickets qui ont besoin de vous. Ouverts et En attente comptent les tickets dans ces statuts. Non assignés compte les tickets ouverts et en attente sans agent, et devient orange quand il y en a. « Plus ancien en attente » est la durée depuis laquelle le ticket qui attend le plus longtemps est ouvert. Les barres montrent combien de tickets sont arrivés chacun des 7 derniers jours (UTC)."
+
+#: assets/admin/index.js:1
+msgid "How customers open a ticket"
+msgstr "Comment les clients ouvrent un ticket"
+
+#: assets/admin/index.js:1
+msgid "Customers use the chat widget on your store. If they are logged in they fill in a short form (subject, category, message, an optional order). If they are not, they enter their email and the order number and confirm with a one-time code sent to that email, so no account is needed."
+msgstr "Les clients utilisent le widget de chat de votre boutique. S'ils sont connectés, ils remplissent un court formulaire (objet, catégorie, message, une commande en option). Sinon, ils saisissent leur e-mail et le numéro de commande et confirment avec un code à usage unique envoyé à cet e-mail, aucun compte n'est donc nécessaire."
+
+#: assets/admin/index.js:1
+msgid "Replying to a ticket"
+msgstr "Répondre à un ticket"
+
+#: assets/admin/index.js:1
+msgid "Open Deskovi → Tickets and click a ticket. The conversation is on the right."
+msgstr "Ouvrez Deskovi → Tickets et cliquez sur un ticket. La conversation est à droite."
+
+#: assets/admin/index.js:1
+msgid "Write your answer in the reply box. Insert a canned reply from the menu above it if you have one."
+msgstr "Écrivez votre réponse dans la zone de réponse. Insérez une réponse prédéfinie depuis le menu au-dessus si vous en avez une."
+
+#: assets/admin/index.js:1
+msgid "Tick “Internal note (not visible to customer)” for a message only your team should see."
+msgstr "Cochez « Note interne (invisible pour le client) » pour un message que seule votre équipe doit voir."
+
+#: assets/admin/index.js:1
+msgid "Click “Send reply”. The customer is emailed if the “Agent reply” notification is on. When an agent replies to an open ticket it moves to Pending; when a customer replies to a resolved ticket it opens again."
+msgstr "Cliquez sur « Envoyer la réponse ». Le client reçoit un e-mail si la notification « Réponse de l'agent » est activée. Quand un agent répond à un ticket ouvert, il passe en En attente ; quand un client répond à un ticket résolu, il se rouvre."
+
+#: assets/admin/index.js:1
+msgid "Help articles and the help center"
+msgstr "Articles d'aide et centre d'aide"
+
+#: assets/admin/index.js:1
+msgid "Help articles are answers to common questions that customers can read on your site at any time. They are ordinary WordPress content: anyone who can write posts can write them, and they are kept when Deskovi is removed."
+msgstr "Les articles d'aide sont des réponses aux questions fréquentes que les clients peuvent lire à tout moment sur votre site. C'est du contenu WordPress ordinaire : toute personne pouvant écrire des articles peut les rédiger, et ils sont conservés si Deskovi est supprimé."
+
+#: assets/admin/index.js:1
+msgid "Open Deskovi → Help center and click “Create the help center page”, or choose a page of your own that holds the “Deskovi help center” block or the [deskovi_help] shortcode."
+msgstr "Ouvrez Deskovi → Centre d'aide et cliquez sur « Créer la page du centre d'aide », ou choisissez une page à vous qui contient le bloc « Centre d'aide Deskovi » ou le shortcode [deskovi_help]."
+
+#: assets/admin/index.js:1
+msgid "Click “Write an article”. Give it a title, write the answer and pick one or more topics in the sidebar. An excerpt, if you write one, is used as the summary in search results."
+msgstr "Cliquez sur « Rédiger un article ». Donnez-lui un titre, écrivez la réponse et choisissez un ou plusieurs sujets dans la colonne latérale. Un extrait, si vous en écrivez un, sert de résumé dans les résultats de recherche."
+
+#: assets/admin/index.js:1
+msgid "The help page lists every topic with its first five articles, then the articles without a topic, each list in alphabetical order."
+msgstr "La page d'aide liste chaque sujet avec ses cinq premiers articles, puis les articles sans sujet, chaque liste par ordre alphabétique."
+
+#: assets/admin/index.js:1
+msgid "Customers can search titles and text. Put the “Deskovi help search” block anywhere else on your site, for example on the shop or contact page; its results open on the help page."
+msgstr "Les clients peuvent rechercher dans les titres et les textes. Placez le bloc « Recherche d'aide Deskovi » ailleurs sur votre site, par exemple sur la boutique ou la page de contact ; ses résultats s'ouvrent sur la page d'aide."
+
+#: assets/admin/index.js:1
+msgid "While a customer writes a new ticket, up to three articles that match the subject (or the start of the message) appear under it and open in a new tab, so the form is not lost. Switch this off under Widget → Help articles."
+msgstr "Pendant qu'un client rédige un nouveau ticket, jusqu'à trois articles correspondant à l'objet (ou au début du message) apparaissent dessous et s'ouvrent dans un nouvel onglet, pour que le formulaire ne soit pas perdu. Désactivez cela dans Widget → Articles d'aide."
+
+#: assets/admin/index.js:1
+msgid "Each article shows a way back to its topic, up to three related articles and a “Contact support” link, which leads to the Support tab in My Account unless you enter another address."
+msgstr "Chaque article montre un chemin de retour vers son sujet, jusqu'à trois articles associés et un lien « Contacter le support », qui mène à l'onglet Support de Mon compte, sauf si vous saisissez une autre adresse."
+
+#: assets/admin/index.js:1
+msgid "Articles live at /help-center/article-name/. A developer can change that with the itsdesk_help_article_base filter (then save Settings → Permalinks once)."
+msgstr "Les articles se trouvent sous /help-center/article-name/. Un développeur peut le changer avec le filtre itsdesk_help_article_base (puis enregistrer Réglages → Permaliens une fois)."
+
+#: assets/admin/index.js:1
+msgid "Above the ticket list, choose a status (including “Open or pending”, which is what still needs work), a priority and a category, use the Unassigned and Assigned to me buttons, or search by subject, name or email. They combine, and the list, the count and Export CSV all follow them."
+msgstr "Au-dessus de la liste des tickets, choisissez un statut (y compris « Ouvert ou en attente », ce qui reste à traiter), une priorité et une catégorie, utilisez les boutons Non assignés et Assignés à moi, ou recherchez par objet, nom ou e-mail. Ils se combinent, et la liste, le compteur et l'export CSV les suivent tous."
+
+#: assets/admin/index.js:1
+msgid "Set the filters you use often, for example status “Open or pending” and priority “Urgent”."
+msgstr "Définissez les filtres que vous utilisez souvent, par exemple le statut « Ouvert ou en attente » et la priorité « Urgente »."
+
+#: assets/admin/index.js:1
+msgid "Click “Save this view”, give it a name and press Enter. It appears as a button above the list."
+msgstr "Cliquez sur « Enregistrer cette vue », donnez-lui un nom et appuyez sur Entrée. Elle apparaît comme un bouton au-dessus de la liste."
+
+#: assets/admin/index.js:1
+msgid "Click a view to apply it again. The × on a view deletes it. Views belong to you: other agents never see or change them, and each agent can keep up to 20."
+msgstr "Cliquez sur une vue pour l'appliquer de nouveau. Le × sur une vue la supprime. Les vues vous appartiennent : les autres agents ne les voient ni ne les modifient jamais, et chaque agent peut en garder jusqu'à 20."
+
+#: assets/admin/index.js:1
+msgid "Add-ons can add their own filters beside the built-in ones (Deskovi Pro adds a tag filter)."
+msgstr "Les extensions peuvent ajouter leurs propres filtres à côté de ceux intégrés (Deskovi Pro ajoute un filtre par étiquette)."
+
+#: assets/admin/index.js:1
+msgid "Merging duplicate tickets"
+msgstr "Fusionner les tickets en double"
+
+#: assets/admin/index.js:1
+msgid "Open the ticket that should go away, click “Merge into another ticket…” under the status buttons, find the ticket it belongs to (the customer’s other tickets are listed first, or search by subject, name or email) and click “Merge into this”. Deskovi asks you to confirm because it cannot be undone."
+msgstr "Ouvrez le ticket qui doit disparaître, cliquez sur « Fusionner dans un autre ticket… » sous les boutons de statut, trouvez le ticket auquel il appartient (les autres tickets du client sont listés en premier, ou recherchez par objet, nom ou e-mail) et cliquez sur « Fusionner dans celui-ci ». Deskovi demande une confirmation car l'opération est irréversible."
+
+#: assets/admin/index.js:1
+msgid "All messages (including internal notes) and attachments move to the ticket you chose, in the order they were written. The merged ticket is deleted."
+msgstr "Tous les messages (y compris les notes internes) et pièces jointes passent dans le ticket choisi, dans l'ordre où ils ont été écrits. Le ticket fusionné est supprimé."
+
+#: assets/admin/index.js:1
+msgid "The ticket that stays keeps its customer and subject. It takes the higher priority, gets the merged ticket’s agent if it had none, and is opened again if it was resolved or closed while the merged ticket was still active."
+msgstr "Le ticket qui reste conserve son client et son objet. Il prend la priorité la plus haute, reçoit l'agent du ticket fusionné s'il n'en avait pas, et est rouvert s'il était résolu ou fermé alors que le ticket fusionné était encore actif."
+
+#: assets/admin/index.js:1
+msgid "An internal note on it records which ticket was merged, when and by whom. Nobody is emailed."
+msgstr "Une note interne indique quel ticket a été fusionné, quand et par qui. Personne ne reçoit d'e-mail."
+
+#: assets/admin/index.js:1
+msgid "Merging tickets of two different customers is allowed, so check the email address before you confirm."
+msgstr "La fusion de tickets de deux clients différents est autorisée, vérifiez donc l'adresse e-mail avant de confirmer."
+
+#: assets/admin/index.js:1
+msgid "Status and priority"
+msgstr "Statut et priorité"
+
+#: assets/admin/index.js:1
+msgid "Use the four buttons under the ticket to set Open, Pending, Resolved or Closed. Pending means you are waiting for the customer. Use the Priority menu (Low, Normal, High, Urgent) to show what needs attention first. Both are saved at once."
+msgstr "Utilisez les quatre boutons sous le ticket pour définir Ouvert, En attente, Résolu ou Fermé. En attente signifie que vous attendez le client. Utilisez le menu Priorité (Basse, Normale, Haute, Urgente) pour montrer ce qui demande de l'attention en premier. Les deux sont enregistrés immédiatement."
+
+#: assets/admin/index.js:1
+msgid "Assigning tickets"
+msgstr "Assigner des tickets"
+
+#: assets/admin/index.js:1
+msgid "Pick an agent in “Assigned to”, or leave it on Unassigned for anyone to take. Above the ticket list, “Unassigned” and “Assigned to me” filter the list. The assigned agent is the one emailed about customer replies. Agents are people who may manage Deskovi (administrators and shop managers by default)."
+msgstr "Choisissez un agent dans « Assigné à », ou laissez sur Non assigné pour que n'importe qui puisse le prendre. Au-dessus de la liste des tickets, « Non assignés » et « Assignés à moi » filtrent la liste. L'agent assigné est celui qui reçoit les e-mails des réponses clients. Les agents sont les personnes autorisées à gérer Deskovi (par défaut les administrateurs et les gestionnaires de boutique)."
+
+#: assets/admin/index.js:1
+msgid "Linking a ticket to an order"
+msgstr "Lier un ticket à une commande"
+
+#: assets/admin/index.js:1
+msgid "If the customer chose an order it is linked already. Otherwise type a WooCommerce order number into “Order ID” and click “Link order”. The ticket then shows the order’s items, total, payment and shipping method and timeline. Billing address and phone only appear if you allowed them under Data & Privacy."
+msgstr "Si le client a choisi une commande, elle est déjà liée. Sinon, saisissez un numéro de commande WooCommerce dans « ID de commande » et cliquez sur « Lier la commande ». Le ticket affiche alors les articles, le total, le mode de paiement et de livraison et la chronologie de la commande. L'adresse de facturation et le téléphone n'apparaissent que si vous les avez autorisés dans Données et confidentialité."
+
+#: assets/admin/index.js:1
+msgid "Issuing a refund or resending an invoice"
+msgstr "Effectuer un remboursement ou renvoyer une facture"
+
+#: assets/admin/index.js:1
+msgid "You need the permission to edit WooCommerce orders. In the linked order card:"
+msgstr "Vous avez besoin de l'autorisation de modifier les commandes WooCommerce. Dans la fiche de la commande liée :"
+
+#: assets/admin/index.js:1
+msgid "Leave the amount empty to refund what is left of the order, or type a smaller amount for a partial refund."
+msgstr "Laissez le montant vide pour rembourser ce qui reste de la commande, ou saisissez un montant inférieur pour un remboursement partiel."
+
+#: assets/admin/index.js:1
+msgid "Add a short reason if you like; it is saved with the refund."
+msgstr "Ajoutez un bref motif si vous le souhaitez ; il est enregistré avec le remboursement."
+
+#: assets/admin/index.js:1
+msgid "Click “Issue refund”. If the payment gateway can refund, the money is returned there; if not, the refund is recorded in WooCommerce and you return the money yourself. A note in the ticket says which happened."
+msgstr "Cliquez sur « Effectuer le remboursement ». Si la passerelle de paiement peut rembourser, l'argent y est restitué ; sinon, le remboursement est enregistré dans WooCommerce et vous restituez l'argent vous-même. Une note dans le ticket indique ce qui s'est passé."
+
+#: assets/admin/index.js:1
+msgid "To send the customer their order email again instead, click “Resend invoice”. No money moves."
+msgstr "Pour renvoyer au client l'e-mail de sa commande à la place, cliquez sur « Renvoyer la facture ». Aucun argent n'est déplacé."
+
+#: assets/admin/index.js:1
+msgid "Click “Attach” under the reply box. Allowed files: JPG, PNG, GIF, WebP, PDF and TXT, up to 5 MB each. Files are checked on upload and are downloadable only by the customer who owns the ticket and by agents. Attachments on internal notes are never visible to the customer."
+msgstr "Cliquez sur « Joindre » sous la zone de réponse. Fichiers autorisés : JPG, PNG, GIF, WebP, PDF et TXT, jusqu'à 5 Mo chacun. Les fichiers sont vérifiés lors du téléversement et ne sont téléchargeables que par le client propriétaire du ticket et par les agents. Les pièces jointes des notes internes ne sont jamais visibles pour le client."
+
+#: assets/admin/index.js:1
+msgid "Answers you give again and again."
+msgstr "Des réponses que vous donnez encore et encore."
+
+#: assets/admin/index.js:1
+msgid "Go to Deskovi → Canned Replies and click “Add canned reply”."
+msgstr "Allez dans Deskovi → Réponses prédéfinies et cliquez sur « Ajouter une réponse prédéfinie »."
+
+#: assets/admin/index.js:1
+msgid "Write a title and the message. Placeholders such as {customer_name} and {order_id} are filled in for the ticket you use it on."
+msgstr "Écrivez un titre et le message. Des variables comme {customer_name} et {order_id} sont remplies pour le ticket où vous l'utilisez."
+
+#: assets/admin/index.js:1
+msgid "In a ticket, choose it from “Insert canned reply”. It is added to your draft, so you can still edit it before sending."
+msgstr "Dans un ticket, choisissez-la dans « Insérer une réponse prédéfinie ». Elle est ajoutée à votre brouillon, vous pouvez donc encore la modifier avant l'envoi."
+
+#: assets/admin/index.js:1
+msgid "Tick the box beside several tickets to change their status or delete them together; deleting also removes their messages and files and cannot be undone. To export, search or filter the list, then click “Export CSV”: the file contains exactly the tickets you are looking at."
+msgstr "Cochez la case à côté de plusieurs tickets pour changer leur statut ou les supprimer ensemble ; la suppression retire aussi leurs messages et fichiers et est irréversible. Pour exporter, recherchez ou filtrez la liste, puis cliquez sur « Exporter en CSV » : le fichier contient exactement les tickets que vous consultez."
+
+#: assets/admin/index.js:1
+msgid "Deskovi → Notifications has four switches: a new ticket (emailed to every agent), a customer reply (to the assigned agent, or all agents if nobody is assigned), an agent reply (to the customer) and an assignment (to the agent). Emails are sent by WordPress, so they need a working mail setup on your server; a mail plugin with SMTP makes delivery more reliable."
+msgstr "Deskovi → Notifications a quatre interrupteurs : un nouveau ticket (e-mail à chaque agent), une réponse client (à l'agent assigné, ou à tous les agents si personne n'est assigné), une réponse d'agent (au client) et une assignation (à l'agent). Les e-mails sont envoyés par WordPress, ils nécessitent donc une configuration de messagerie fonctionnelle sur votre serveur ; un plugin de messagerie avec SMTP rend la distribution plus fiable."
+
+#: assets/admin/index.js:1
+msgid "Setting up the chat widget"
+msgstr "Configurer le widget de chat"
+
+#: assets/admin/index.js:1
+msgid "Deskovi → Widget. Turn on “Enable support widget”, choose the corner (placement), a light or dark theme, and an optional text for the button; leave the text empty for an icon only. The widget does not load on the cart or checkout, and when it is off nothing at all is added to your store. It uses your store’s own font."
+msgstr "Deskovi → Widget. Activez « Activer le widget de support », choisissez le coin (emplacement), un thème clair ou sombre et un texte optionnel pour le bouton ; laissez le texte vide pour une simple icône. Le widget ne se charge pas sur le panier ni le paiement, et quand il est désactivé, rien du tout n'est ajouté à votre boutique. Il utilise la police de votre boutique."
+
+#: assets/admin/index.js:1
+msgid "Privacy and your data"
+msgstr "Confidentialité et vos données"
+
+#: assets/admin/index.js:1
+msgid "Tickets, messages and attachments live in your own WordPress database; Deskovi sends nothing to an outside service. Under Data & Privacy you choose whether agents may see the billing address and phone number, whether to share diagnostics (only with your consent), the historical import window (off by default) and how long synced order context is kept. Deskovi adds a privacy-policy suggestion and works with Tools → Export / Erase Personal Data: an erase request deletes that customer’s tickets, messages and files."
+msgstr "Les tickets, messages et pièces jointes résident dans votre propre base de données WordPress ; Deskovi n'envoie rien à un service extérieur. Dans Données et confidentialité, vous choisissez si les agents peuvent voir l'adresse de facturation et le numéro de téléphone, s'il faut partager les diagnostics (uniquement avec votre accord), la période d'import de l'historique (désactivée par défaut) et la durée de conservation du contexte de commande synchronisé. Deskovi ajoute une suggestion de politique de confidentialité et fonctionne avec Outils → Exporter / Effacer les données personnelles : une demande d'effacement supprime les tickets, messages et fichiers de ce client."
+
+#: assets/admin/index.js:1
+msgid "Diagnostics and the activity log"
+msgstr "Diagnostic et journal d'activité"
+
+#: assets/admin/index.js:1
+msgid "Diagnostics lists the versions of WordPress, WooCommerce and PHP and runs checks on your setup; copy its report when you ask for help. Activity is a short log of what Deskovi did (replies, assignments, refunds, errors). Use these two before contacting support."
+msgstr "Le diagnostic liste les versions de WordPress, WooCommerce et PHP et effectue des contrôles sur votre configuration ; copiez son rapport quand vous demandez de l'aide. L'activité est un court journal de ce que Deskovi a fait (réponses, assignations, remboursements, erreurs). Utilisez ces deux outils avant de contacter le support."
+
+#: assets/admin/index.js:1
+msgid "Who can use Deskovi"
+msgstr "Qui peut utiliser Deskovi"
+
+#: assets/admin/index.js:1
+msgid "Administrators and shop managers get the “manage_itsdesk” permission when the plugin is activated, and they can use every Deskovi screen. Refunds also need the WooCommerce permission to edit orders. To give another role access, add the manage_itsdesk capability to it with a role editor plugin. Customers never see the admin screens."
+msgstr "Les administrateurs et les gestionnaires de boutique reçoivent l'autorisation « manage_itsdesk » à l'activation du plugin, et peuvent utiliser tous les écrans de Deskovi. Les remboursements nécessitent aussi l'autorisation WooCommerce de modifier les commandes. Pour donner l'accès à un autre rôle, ajoutez-lui la capacité manage_itsdesk avec un plugin d'édition de rôles. Les clients ne voient jamais les écrans d'administration."
+
+#: assets/admin/index.js:1
+msgid "For developers: add-ons"
+msgstr "Pour les développeurs : extensions"
+
+#: assets/admin/index.js:1
+msgid "Add-on plugins can hook into tickets, notifications, refunds and the widget, and can add screens, panels and bulk actions to this admin app. The contract is documented in contracts/extensions-v1.md in the plugin, and it is what Deskovi Pro is built on."
+msgstr "Les plugins d'extension peuvent se brancher sur les tickets, les notifications, les remboursements et le widget, et ajouter des écrans, panneaux et actions groupées à cette application d'administration. Le contrat est documenté dans contracts/extensions-v1.md dans le plugin, et c'est sur lui que repose Deskovi Pro."
+
+#: assets/admin/index.js:1
+#: assets/admin/index.js:13
+msgid "Docs & Features"
+msgstr "Docs et fonctions"
+
+#: assets/admin/index.js:1
+msgid "What Deskovi can do and how to set it up. Everything is stored in your own WordPress database; there is no outside account."
+msgstr "Ce que Deskovi sait faire et comment le configurer. Tout est enregistré dans votre propre base de données WordPress ; il n'y a aucun compte externe."
+
+#: assets/admin/index.js:1
+msgid "Features"
+msgstr "Fonctions"
+
+#: assets/admin/index.js:1
+msgid "Documentation"
+msgstr "Documentation"
+
+#: assets/admin/index.js:1
+msgid "Available with Deskovi Pro"
+msgstr "Disponible avec Deskovi Pro"
+
+#: assets/admin/index.js:1
+msgid "Deskovi Pro is a separate add-on. These features turn on when it is installed; they are not part of the free plugin."
+msgstr "Deskovi Pro est une extension distincte. Ces fonctions s'activent quand elle est installée ; elles ne font pas partie du plugin gratuit."
+
+#: assets/admin/index.js:1
+msgid "See what Pro adds"
+msgstr "Voir ce qu'ajoute Pro"
+
+#: assets/admin/index.js:1
+msgid "On this page"
+msgstr "Sur cette page"
+
+#: assets/admin/index.js:1
+msgid "The guides for Deskovi Pro (connecting Gmail or Microsoft 365, automation rules, response times, the AI assistant, reports and more) appear here once the add-on is installed. The features it adds are listed under Features."
+msgstr "Les guides de Deskovi Pro (connexion de Gmail ou Microsoft 365, règles d'automatisation, délais de réponse, assistant IA, rapports et plus) apparaissent ici une fois l'extension installée. Les fonctions qu'elle ajoute sont listées sous Fonctions."
+
+#: assets/admin/index.js:1
+msgid "Write answers to common questions once, so customers can find them before they open a ticket. Articles are written in the usual WordPress editor and grouped by topic."
+msgstr "Rédigez une fois les réponses aux questions fréquentes, pour que les clients les trouvent avant d'ouvrir un ticket. Les articles sont rédigés dans l'éditeur WordPress habituel et regroupés par sujet."
+
+#: assets/admin/index.js:1
+msgid "Articles"
+msgstr "Articles"
+
+#: assets/admin/index.js:2
+#. translators: %d: number of published help articles
+#, js-format
+msgid "%d published article"
+msgid_plural "%d published articles"
+msgstr[0] "%d article publié"
+msgstr[1] "%d articles publiés"
+
+#: assets/admin/index.js:3
+#. translators: %d: number of draft help articles
+#, js-format
+msgid "%d draft"
+msgid_plural "%d drafts"
+msgstr[0] "%d brouillon"
+msgstr[1] "%d brouillons"
+
+#: assets/admin/index.js:4
+#. translators: %d: number of help topics
+#, js-format
+msgid "%d topic"
+msgid_plural "%d topics"
+msgstr[0] "%d sujet"
+msgstr[1] "%d sujets"
+
+#: assets/admin/index.js:4
+msgid "Write an article"
+msgstr "Rédiger un article"
+
+#: assets/admin/index.js:4
+msgid "All articles"
+msgstr "Tous les articles"
+
+#: assets/admin/index.js:4
+msgid "Topics"
+msgstr "Sujets"
+
+#: assets/admin/index.js:4
+msgid "Help center page"
+msgstr "Page du centre d'aide"
+
+#: assets/admin/index.js:4
+msgid "The public page that lists your articles by topic, with a search box. Any page with the “Deskovi help center” block or the [deskovi_help] shortcode works; the “Deskovi help search” block sends its searches here."
+msgstr "La page publique qui liste vos articles par sujet, avec un champ de recherche. Toute page avec le bloc « Centre d'aide Deskovi » ou le shortcode [deskovi_help] convient ; le bloc « Recherche d'aide Deskovi » y envoie ses recherches."
+
+#: assets/admin/index.js:4
+msgid "(no title)"
+msgstr "(sans titre)"
+
+#: assets/admin/index.js:4
+msgid "Edit page"
+msgstr "Modifier la page"
+
+#: assets/admin/index.js:4
+msgid "Not published yet, so customers cannot see it."
+msgstr "Pas encore publiée, les clients ne peuvent donc pas la voir."
+
+#: assets/admin/index.js:4
+msgid "This page does not show the help center yet: add the “Deskovi help center” block to it."
+msgstr "Cette page n'affiche pas encore le centre d'aide : ajoutez-lui le bloc « Centre d'aide Deskovi »."
+
+#: assets/admin/index.js:4
+msgid "The help center page was created and published."
+msgstr "La page du centre d'aide a été créée et publiée."
+
+#: assets/admin/index.js:4
+#: assets/admin/index.js:13
+msgid "Creating…"
+msgstr "Création…"
+
+#: assets/admin/index.js:4
+msgid "Create the help center page"
+msgstr "Créer la page du centre d'aide"
+
+#: assets/admin/index.js:4
+msgid "Or choose a page"
+msgstr "Ou choisissez une page"
+
+#: assets/admin/index.js:4
+msgid "— None —"
+msgstr "— Aucune —"
+
+#: assets/admin/index.js:4
+#. translators: %d: page id
+#, js-format
+msgid "Page #%d"
+msgstr "Page n° %d"
+
+#: assets/admin/index.js:4
+msgid "“Contact support” link"
+msgstr "Lien « Contacter le support »"
+
+#: assets/admin/index.js:4
+msgid "Shown under the help center and every article. Leave empty to use the Support tab in My Account."
+msgstr "Affiché sous le centre d'aide et chaque article. Laissez vide pour utiliser l'onglet Support de Mon compte."
+
+#: assets/admin/index.js:4
+msgid "Shown under the help center and every article. Leave empty to hide it."
+msgstr "Affiché sous le centre d'aide et chaque article. Laissez vide pour le masquer."
+
+#: assets/admin/index.js:4
+msgid "Help center settings saved."
+msgstr "Réglages du centre d'aide enregistrés."
+
+#: assets/admin/index.js:4
+#: assets/admin/index.js:5
+#: assets/admin/index.js:7
+#: assets/admin/index.js:13
+msgid "Saving…"
+msgstr "Enregistrement…"
+
+#: assets/admin/index.js:4
+#: assets/admin/index.js:8
+msgid "Save"
+msgstr "Enregistrer"
+
+#: assets/admin/index.js:4
+#: assets/admin/index.js:13
+msgid "Canned Replies"
+msgstr "Réponses prédéfinies"
+
+#: assets/admin/index.js:4
+msgid "Reusable reply templates agents can insert into the ticket reply composer with one click."
+msgstr "Des modèles de réponse réutilisables que les agents peuvent insérer d'un clic dans la zone de réponse du ticket."
+
+#: assets/admin/index.js:4
+msgid "Add canned reply"
+msgstr "Ajouter une réponse prédéfinie"
+
+#: assets/admin/index.js:4
+msgid "Edit canned reply"
+msgstr "Modifier la réponse prédéfinie"
+
+#: assets/admin/index.js:4
+msgid "New canned reply"
+msgstr "Nouvelle réponse prédéfinie"
+
+#: assets/admin/index.js:4
+msgid "Title"
+msgstr "Titre"
+
+#: assets/admin/index.js:4
+msgid "Body"
+msgstr "Corps"
+
+#: assets/admin/index.js:4
+msgid "Available placeholders: {customer_name}, {customer_email}, {order_id}, {agent_name}"
+msgstr "Variables disponibles : {customer_name}, {customer_email}, {order_id}, {agent_name}"
+
+#: assets/admin/index.js:4
+msgid "Canned reply updated."
+msgstr "Réponse prédéfinie mise à jour."
+
+#: assets/admin/index.js:4
+msgid "Canned reply created."
+msgstr "Réponse prédéfinie créée."
+
+#: assets/admin/index.js:4
+#: assets/admin/index.js:8
+#: assets/admin/index.js:13
+msgid "Cancel"
+msgstr "Annuler"
+
+#: assets/admin/index.js:4
+msgid "No canned replies yet."
+msgstr "Aucune réponse prédéfinie pour le moment."
+
+#: assets/admin/index.js:4
+msgid "Preview"
+msgstr "Aperçu"
+
+#: assets/admin/index.js:4
+msgid "Actions"
+msgstr "Actions"
+
+#: assets/admin/index.js:4
+#: assets/admin/index.js:7
+msgid "Edit"
+msgstr "Modifier"
+
+#: assets/admin/index.js:4
+msgid "Delete this canned reply?"
+msgstr "Supprimer cette réponse prédéfinie ?"
+
+#: assets/admin/index.js:4
+msgid "Canned reply deleted."
+msgstr "Réponse prédéfinie supprimée."
+
+#: assets/admin/index.js:4
+msgid "Deleting…"
+msgstr "Suppression…"
+
+#: assets/admin/index.js:4
+#: assets/admin/index.js:12
+msgid "Delete"
+msgstr "Supprimer"
+
+#: assets/admin/index.js:4
+#: assets/admin/index.js:13
+msgid "Notifications"
+msgstr "Notifications"
+
+#: assets/admin/index.js:4
+msgid "Local email notifications only — sent via wp_mail(), nothing leaves your site."
+msgstr "Notifications par e-mail locales uniquement : envoyées via wp_mail(), rien ne quitte votre site."
+
+#: assets/admin/index.js:4
+msgid "Ticket event emails"
+msgstr "E-mails d'événements de ticket"
+
+#: assets/admin/index.js:4
+msgid "Email every support agent when a customer opens a new ticket."
+msgstr "Envoyer un e-mail à chaque agent de support quand un client ouvre un nouveau ticket."
+
+#: assets/admin/index.js:4
+msgid "Customer reply"
+msgstr "Réponse client"
+
+#: assets/admin/index.js:4
+msgid "Email the assigned agent (or all agents, if unassigned) when a customer replies."
+msgstr "Envoyer un e-mail à l'agent assigné (ou à tous les agents si non assigné) quand un client répond."
+
+#: assets/admin/index.js:4
+msgid "Agent reply"
+msgstr "Réponse de l'agent"
+
+#: assets/admin/index.js:4
+msgid "Email the customer when an agent replies to their ticket."
+msgstr "Envoyer un e-mail au client quand un agent répond à son ticket."
+
+#: assets/admin/index.js:4
+msgid "Ticket assigned"
+msgstr "Ticket assigné"
+
+#: assets/admin/index.js:4
+msgid "Email an agent when a ticket is assigned to them."
+msgstr "Envoyer un e-mail à un agent quand un ticket lui est assigné."
+
+#: assets/admin/index.js:4
+msgid "Also send agent alerts to"
+msgstr "Envoyer aussi les alertes d'agent à"
+
+#: assets/admin/index.js:4
+msgid "Optional. A shared inbox that gets new ticket and reply emails along with the agents. Leave empty for none."
+msgstr "Optionnel. Une boîte partagée qui reçoit les e-mails de nouveaux tickets et de réponses en plus des agents. Laissez vide pour aucune."
+
+#: assets/admin/index.js:4
+msgid "Notification settings saved."
+msgstr "Réglages de notification enregistrés."
+
+#: assets/admin/index.js:4
+msgid "Save notification settings"
+msgstr "Enregistrer les réglages de notification"
+
+#: assets/admin/index.js:4
+msgid "Built in"
+msgstr "Intégrées"
+
+#: assets/admin/index.js:4
+msgid "Your own"
+msgstr "Les vôtres"
+
+#: assets/admin/index.js:4
+msgid "None yet."
+msgstr "Aucune pour le moment."
+
+#: assets/admin/index.js:4
+msgid "Category name"
+msgstr "Nom de la catégorie"
+
+#: assets/admin/index.js:4
+#: assets/admin/index.js:7
+msgid "Remove"
+msgstr "Retirer"
+
+#: assets/admin/index.js:4
+msgid "New category name"
+msgstr "Nom de la nouvelle catégorie"
+
+#: assets/admin/index.js:4
+msgid "For example: Wholesale"
+msgstr "Par exemple : Vente en gros"
+
+#: assets/admin/index.js:4
+msgid "Add"
+msgstr "Ajouter"
+
+#: assets/admin/index.js:5
+msgid "Ticket categories"
+msgstr "Catégories de tickets"
+
+#: assets/admin/index.js:5
+msgid "What customers pick from when they open a ticket. Turning one off keeps it on older tickets."
+msgstr "Ce que les clients choisissent quand ils ouvrent un ticket. Désactiver une catégorie la conserve sur les anciens tickets."
+
+#: assets/admin/index.js:5
+msgid "Categories saved."
+msgstr "Catégories enregistrées."
+
+#: assets/admin/index.js:5
+msgid "Save categories"
+msgstr "Enregistrer les catégories"
+
+#: assets/admin/index.js:5
+msgid "Let customers reach you"
+msgstr "Permettez à vos clients de vous joindre"
+
+#: assets/admin/index.js:5
+msgid "Who gets new ticket emails"
+msgstr "Qui reçoit les e-mails de nouveaux tickets"
+
+#: assets/admin/index.js:5
+msgid "What customers can ask about"
+msgstr "Ce sur quoi les clients peuvent poser des questions"
+
+#: assets/admin/index.js:6
+#. translators: 1: current step, 2: number of steps
+#, js-format
+msgid "Setup · step %1$d of %2$d"
+msgstr "Configuration · étape %1$d sur %2$d"
+
+#: assets/admin/index.js:6
+msgid "Skip setup"
+msgstr "Passer la configuration"
+
+#: assets/admin/index.js:6
+msgid "Show the support button on your store"
+msgstr "Afficher le bouton de support sur votre boutique"
+
+#: assets/admin/index.js:6
+msgid "A small button in the corner of every page except cart and checkout. Customers can also always reach you from My Account → Support."
+msgstr "Un petit bouton dans le coin de chaque page sauf le panier et le paiement. Les clients peuvent aussi toujours vous joindre depuis Mon compte → Support."
+
+#: assets/admin/index.js:7
+#. translators: %d: number of people who can answer tickets
+#, js-format
+msgid "New tickets and replies are emailed to the %d person who can answer tickets."
+msgid_plural "New tickets and replies are emailed to the %d people who can answer tickets."
+msgstr[0] "Les nouveaux tickets et réponses sont envoyés par e-mail à %d personne qui peut répondre aux tickets."
+msgstr[1] "Les nouveaux tickets et réponses sont envoyés par e-mail à %d personnes qui peuvent répondre aux tickets."
+
+#: assets/admin/index.js:7
+msgid "Also send them to (optional)"
+msgstr "Les envoyer aussi à (optionnel)"
+
+#: assets/admin/index.js:7
+msgid "For example a shared support inbox. You can change this later under Notifications."
+msgstr "Par exemple une boîte de support partagée. Vous pourrez le modifier plus tard dans Notifications."
+
+#: assets/admin/index.js:7
+#: assets/admin/index.js:13
+msgid "Next"
+msgstr "Suivant"
+
+#: assets/admin/index.js:7
+msgid "Finish"
+msgstr "Terminer"
+
+#: assets/admin/index.js:7
+msgid "just now"
+msgstr "à l'instant"
+
+#: assets/admin/index.js:7
+#. translators: %d: minutes
+#, js-format
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] "%d minute"
+msgstr[1] "%d minutes"
+
+#: assets/admin/index.js:7
+#. translators: %d: hours
+#, js-format
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d heure"
+msgstr[1] "%d heures"
+
+#: assets/admin/index.js:7
+#. translators: %d: days
+#, js-format
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d jour"
+msgstr[1] "%d jours"
+
+#: assets/admin/index.js:7
+#: assets/admin/index.js:8
+#: assets/admin/index.js:11
+msgid "Pending"
+msgstr "En attente"
+
+#: assets/admin/index.js:7
+#: assets/admin/index.js:8
+#: assets/admin/index.js:11
+msgid "Resolved"
+msgstr "Résolu"
+
+#: assets/admin/index.js:7
+#: assets/admin/index.js:8
+#: assets/admin/index.js:11
+msgid "Closed"
+msgstr "Fermé"
+
+#: assets/admin/index.js:7
+msgid "New tickets per day, last 7 days"
+msgstr "Nouveaux tickets par jour, 7 derniers jours"
+
+#: assets/admin/index.js:7
+msgid "What needs you today."
+msgstr "Ce qui a besoin de vous aujourd'hui."
+
+#: assets/admin/index.js:7
+#: assets/admin/index.js:8
+msgid "Refresh"
+msgstr "Actualiser"
+
+#: assets/admin/index.js:7
+msgid "Open tickets"
+msgstr "Tickets ouverts"
+
+#: assets/admin/index.js:7
+msgid "Customers cannot reach you yet"
+msgstr "Les clients ne peuvent pas encore vous joindre"
+
+#: assets/admin/index.js:7
+msgid "The chat widget is off. Turn it on so customers can write to you from your store."
+msgstr "Le widget de chat est désactivé. Activez-le pour que les clients puissent vous écrire depuis votre boutique."
+
+#: assets/admin/index.js:7
+msgid "Set up the widget"
+msgstr "Configurer le widget"
+
+#: assets/admin/index.js:7
+#. translators: %s: how long
+#, js-format
+msgid "oldest waiting %s"
+msgstr "le plus ancien attend depuis %s"
+
+#: assets/admin/index.js:7
+msgid "nothing waiting"
+msgstr "rien en attente"
+
+#: assets/admin/index.js:7
+msgid "waiting for the customer"
+msgstr "en attente du client"
+
+#: assets/admin/index.js:7
+#: assets/admin/index.js:8
+#: assets/admin/index.js:12
+#: assets/admin/index.js:13
+msgid "Unassigned"
+msgstr "Non assigné"
+
+#: assets/admin/index.js:7
+msgid "nobody owns these yet"
+msgstr "personne n'en est encore responsable"
+
+#: assets/admin/index.js:7
+msgid "everything has an owner"
+msgstr "tout a un responsable"
+
+#: assets/admin/index.js:7
+msgid "New, last 7 days"
+msgstr "Nouveaux, 7 derniers jours"
+
+#: assets/admin/index.js:7
+#. translators: %d: tickets
+#, js-format
+msgid "%d ticket waiting now"
+msgid_plural "%d tickets waiting now"
+msgstr[0] "%d ticket en attente actuellement"
+msgstr[1] "%d tickets en attente actuellement"
+
+#: assets/admin/index.js:7
+msgid "all caught up"
+msgstr "tout est à jour"
+
+#: assets/admin/index.js:7
+msgid "New tickets, last 7 days"
+msgstr "Nouveaux tickets, 7 derniers jours"
+
+#: assets/admin/index.js:7
+msgid "Latest tickets"
+msgstr "Derniers tickets"
+
+#: assets/admin/index.js:7
+msgid "View all"
+msgstr "Tout voir"
+
+#: assets/admin/index.js:7
+msgid "No tickets yet. They show up here as soon as a customer writes in."
+msgstr "Aucun ticket pour le moment. Ils apparaissent ici dès qu'un client écrit."
+
+#: assets/admin/index.js:7
+msgid "Setup and status"
+msgstr "Configuration et état"
+
+#: assets/admin/index.js:7
+msgid "Support widget"
+msgstr "Widget de support"
+
+#: assets/admin/index.js:7
+msgid "Off: customers cannot start a ticket from your store."
+msgstr "Désactivé : les clients ne peuvent pas ouvrir de ticket depuis votre boutique."
+
+#: assets/admin/index.js:7
+#: assets/admin/index.js:13
+msgid "On"
+msgstr "Activé"
+
+#: assets/admin/index.js:7
+#: assets/admin/index.js:13
+msgid "Off"
+msgstr "Désactivé"
+
+#: assets/admin/index.js:7
+msgid "Privacy"
+msgstr "Confidentialité"
+
+#: assets/admin/index.js:7
+#. translators: %d: days
+#, js-format
+msgid "Tickets are kept for %d days."
+msgstr "Les tickets sont conservés pendant %d jours."
+
+#: assets/admin/index.js:7
+msgid "Set"
+msgstr "Défini"
+
+#: assets/admin/index.js:7
+msgid "Order storage"
+msgstr "Stockage des commandes"
+
+#: assets/admin/index.js:7
+msgid "Works with WooCommerce high-performance order storage."
+msgstr "Fonctionne avec le stockage de commandes haute performance de WooCommerce."
+
+#: assets/admin/index.js:7
+msgid "Compatible"
+msgstr "Compatible"
+
+#: assets/admin/index.js:7
+msgid "Everything is stored in your own WordPress database. No outside account is needed."
+msgstr "Tout est enregistré dans votre propre base de données WordPress. Aucun compte externe n'est nécessaire."
+
+#: assets/admin/index.js:7
+#: assets/admin/index.js:13
+msgid "Data & Privacy"
+msgstr "Données et confidentialité"
+
+#: assets/admin/index.js:7
+msgid "Data minimization by default — sync only what agents need. Historical import stays off unless you opt in."
+msgstr "Minimisation des données par défaut : ne synchronisez que ce dont les agents ont besoin. L'import de l'historique reste désactivé tant que vous ne l'activez pas."
+
+#: assets/admin/index.js:7
+msgid "Customer fields"
+msgstr "Champs client"
+
+#: assets/admin/index.js:7
+msgid "Allow billing address sync"
+msgstr "Autoriser la synchronisation de l'adresse de facturation"
+
+#: assets/admin/index.js:7
+msgid "Useful for shipping disputes. Off by default."
+msgstr "Utile pour les litiges de livraison. Désactivé par défaut."
+
+#: assets/admin/index.js:7
+msgid "Allow phone number sync"
+msgstr "Autoriser la synchronisation du numéro de téléphone"
+
+#: assets/admin/index.js:7
+msgid "Only when agents need to call the customer."
+msgstr "Uniquement quand les agents doivent appeler le client."
+
+#: assets/admin/index.js:7
+msgid "Share diagnostics with consent"
+msgstr "Partager les diagnostics avec consentement"
+
+#: assets/admin/index.js:7
+msgid "Sanitized environment data only — never automatic full log upload."
+msgstr "Uniquement des données d'environnement nettoyées : jamais d'envoi automatique du journal complet."
+
+#: assets/admin/index.js:7
+msgid "Historical import"
+msgstr "Import de l'historique"
+
+#: assets/admin/index.js:7
+msgid "Import window"
+msgstr "Période d'import"
+
+#: assets/admin/index.js:7
+msgid "Off (recommended)"
+msgstr "Désactivé (recommandé)"
+
+#: assets/admin/index.js:7
+msgid "Last 30 days"
+msgstr "30 derniers jours"
+
+#: assets/admin/index.js:7
+msgid "Last 60 days"
+msgstr "60 derniers jours"
+
+#: assets/admin/index.js:7
+msgid "Last 90 days"
+msgstr "90 derniers jours"
+
+#: assets/admin/index.js:7
+msgid "Retention"
+msgstr "Conservation"
+
+#: assets/admin/index.js:7
+msgid "Synced context retention (days)"
+msgstr "Conservation du contexte synchronisé (jours)"
+
+#: assets/admin/index.js:7
+msgid "WordPress privacy tools"
+msgstr "Outils de confidentialité de WordPress"
+
+#: assets/admin/index.js:7
+msgid "Deskovi registers a privacy-policy suggestion and ticket export/erase under Tools → Export/Erase Personal Data."
+msgstr "Deskovi enregistre une suggestion de politique de confidentialité et l'export/effacement des tickets dans Outils → Exporter/Effacer les données personnelles."
+
+#: assets/admin/index.js:7
+#: assets/admin/index.js:13
+msgid "Save failed."
+msgstr "Échec de l'enregistrement."
+
+#: assets/admin/index.js:7
+msgid "Save privacy settings"
+msgstr "Enregistrer les réglages de confidentialité"
+
+#: assets/admin/index.js:7
+msgid "Request remote data deletion"
+msgstr "Demander la suppression des données distantes"
+
+#: assets/admin/index.js:7
+msgid "Dropdown"
+msgstr "Liste déroulante"
+
+#: assets/admin/index.js:7
+msgid "Checkbox"
+msgstr "Case à cocher"
+
+#: assets/admin/index.js:7
+msgid "Short text"
+msgstr "Texte court"
+
+#: assets/admin/index.js:7
+msgid "Questions on the ticket form"
+msgstr "Questions du formulaire de ticket"
+
+#: assets/admin/index.js:7
+msgid "Ask for what you always need, such as a phone model or a size. Customers see these on the new ticket form; their answers show at the top of the ticket. Changing a question later does not change answers already given."
+msgstr "Demandez ce dont vous avez toujours besoin, comme un modèle de téléphone ou une taille. Les clients les voient dans le formulaire de nouveau ticket ; leurs réponses s'affichent en haut du ticket. Modifier une question plus tard ne change pas les réponses déjà données."
+
+#: assets/admin/index.js:7
+msgid "No extra questions. The form asks only for a subject, category, order and message."
+msgstr "Aucune question supplémentaire. Le formulaire ne demande qu'un objet, une catégorie, une commande et un message."
+
+#: assets/admin/index.js:7
+msgid "Question"
+msgstr "Question"
+
+#: assets/admin/index.js:7
+msgid "For example: Which phone model?"
+msgstr "Par exemple : quel modèle de téléphone ?"
+
+#: assets/admin/index.js:7
+msgid "Answer type"
+msgstr "Type de réponse"
+
+#: assets/admin/index.js:7
+msgid "Choices, one per line"
+msgstr "Choix, un par ligne"
+
+#: assets/admin/index.js:7
+msgid "Required"
+msgstr "Obligatoire"
+
+#: assets/admin/index.js:7
+msgid "Customers can leave it unticked."
+msgstr "Les clients peuvent la laisser décochée."
+
+#: assets/admin/index.js:7
+msgid "Move up"
+msgstr "Monter"
+
+#: assets/admin/index.js:7
+msgid "Move down"
+msgstr "Descendre"
+
+#: assets/admin/index.js:7
+msgid "Add a question"
+msgstr "Ajouter une question"
+
+#: assets/admin/index.js:7
+msgid "Form fields saved."
+msgstr "Champs du formulaire enregistrés."
+
+#: assets/admin/index.js:7
+msgid "Save questions"
+msgstr "Enregistrer les questions"
+
+#: assets/admin/index.js:8
+#. translators: %d: maximum number of questions
+#, js-format
+msgid "You can add up to %d questions."
+msgstr "Vous pouvez ajouter jusqu'à %d questions."
+
+#: assets/admin/index.js:8
+msgid "Answers from the ticket form"
+msgstr "Réponses du formulaire de ticket"
+
+#: assets/admin/index.js:8
+#: assets/admin/index.js:13
+msgid "Urgent"
+msgstr "Urgente"
+
+#: assets/admin/index.js:8
+#: assets/admin/index.js:13
+msgid "High"
+msgstr "Haute"
+
+#: assets/admin/index.js:8
+#: assets/admin/index.js:13
+msgid "Low"
+msgstr "Basse"
+
+#: assets/admin/index.js:8
+#: assets/admin/index.js:13
+msgid "Normal"
+msgstr "Normale"
+
+#: assets/admin/index.js:8
+msgid "View saved."
+msgstr "Vue enregistrée."
+
+#: assets/admin/index.js:8
+msgid "Ticket split."
+msgstr "Ticket scindé."
+
+#: assets/admin/index.js:8
+#: assets/admin/index.js:13
+msgid "Tickets"
+msgstr "Tickets"
+
+#: assets/admin/index.js:8
+msgid "Tickets are created, replied to, and stored locally in your WordPress database."
+msgstr "Les tickets sont créés, traités et stockés localement dans votre base de données WordPress."
+
+#: assets/admin/index.js:8
+msgid "Search tickets"
+msgstr "Rechercher des tickets"
+
+#: assets/admin/index.js:8
+msgid "Search subject, name, or email…"
+msgstr "Rechercher un objet, un nom ou un e-mail…"
+
+#: assets/admin/index.js:8
+msgid "Export CSV"
+msgstr "Exporter en CSV"
+
+#: assets/admin/index.js:8
+msgid "All"
+msgstr "Tous"
+
+#: assets/admin/index.js:8
+msgid "Assigned to me"
+msgstr "Assignés à moi"
+
+#: assets/admin/index.js:8
+msgid "Any status"
+msgstr "Tous les statuts"
+
+#: assets/admin/index.js:8
+msgid "Open or pending"
+msgstr "Ouverts ou en attente"
+
+#: assets/admin/index.js:8
+#: assets/admin/index.js:13
+msgid "Priority"
+msgstr "Priorité"
+
+#: assets/admin/index.js:8
+msgid "Any priority"
+msgstr "Toutes les priorités"
+
+#: assets/admin/index.js:8
+msgid "Any category"
+msgstr "Toutes les catégories"
+
+#: assets/admin/index.js:8
+msgid "Clear filters"
+msgstr "Effacer les filtres"
+
+#: assets/admin/index.js:8
+#. translators: %s: view name
+#, js-format
+msgid "Delete the view %s"
+msgstr "Supprimer la vue %s"
+
+#: assets/admin/index.js:8
+msgid "Choose a filter first"
+msgstr "Choisissez d'abord un filtre"
+
+#: assets/admin/index.js:8
+msgid "Save this view"
+msgstr "Enregistrer cette vue"
+
+#: assets/admin/index.js:8
+msgid "Name, for example \"Urgent refunds\""
+msgstr "Nom, par exemple « Remboursements urgents »"
+
+#: assets/admin/index.js:9
+#. translators: 1: result count, 2: search query
+#, js-format
+msgid "%1$d result(s) for \"%2$s\""
+msgstr "%1$d résultat(s) pour « %2$s »"
+
+#: assets/admin/index.js:10
+#. translators: %d: total ticket count
+#, js-format
+msgid "%d ticket(s) found"
+msgstr "%d ticket(s) trouvé(s)"
+
+#: assets/admin/index.js:10
+msgid "Select all"
+msgstr "Tout sélectionner"
+
+#: assets/admin/index.js:11
+#. translators: %d: number of selected tickets
+#, js-format
+msgid "%d selected"
+msgstr "%d sélectionné(s)"
+
+#: assets/admin/index.js:11
+msgid "Status updated for selected tickets."
+msgstr "Statut mis à jour pour les tickets sélectionnés."
+
+#: assets/admin/index.js:11
+msgid "Set status…"
+msgstr "Définir le statut…"
+
+#: assets/admin/index.js:12
+#. translators: %d: number of tickets to delete
+#, js-format
+msgid "Delete %d ticket(s)? This can't be undone."
+msgstr "Supprimer %d ticket(s) ? Cette action est irréversible."
+
+#: assets/admin/index.js:12
+msgid "Selected tickets deleted."
+msgstr "Tickets sélectionnés supprimés."
+
+#: assets/admin/index.js:12
+msgid "No tickets match this search/filter."
+msgstr "Aucun ticket ne correspond à cette recherche ou à ce filtre."
+
+#: assets/admin/index.js:12
+msgid "No tickets yet. Create one to test the bridge."
+msgstr "Aucun ticket pour le moment. Créez-en un pour tester la passerelle."
+
+#: assets/admin/index.js:12
+#. translators: %s: ticket subject
+#, js-format
+msgid "Select ticket: %s"
+msgstr "Sélectionner le ticket : %s"
+
+#: assets/admin/index.js:12
+msgid "Prev"
+msgstr "Précédent"
+
+#: assets/admin/index.js:13
+#. translators: 1: current page, 2: total pages
+#, js-format
+msgid "Page %1$d of %2$d"
+msgstr "Page %1$d sur %2$d"
+
+#: assets/admin/index.js:13
+msgid "Order ID (optional)"
+msgstr "ID de commande (optionnel)"
+
+#: assets/admin/index.js:13
+msgid "Ticket created."
+msgstr "Ticket créé."
+
+#: assets/admin/index.js:13
+msgid "Select a ticket or create a new one to exercise the bridge."
+msgstr "Sélectionnez un ticket ou créez-en un nouveau pour tester la passerelle."
+
+#: assets/admin/index.js:13
+msgid "Order context"
+msgstr "Contexte de la commande"
+
+#: assets/admin/index.js:13
+msgid "Order"
+msgstr "Commande"
+
+#: assets/admin/index.js:13
+msgid "Shipping"
+msgstr "Livraison"
+
+#: assets/admin/index.js:13
+msgid "Billing"
+msgstr "Facturation"
+
+#: assets/admin/index.js:13
+msgid "Phone"
+msgstr "Téléphone"
+
+#: assets/admin/index.js:13
+msgid "Address/phone hidden by privacy settings."
+msgstr "Adresse et téléphone masqués par les réglages de confidentialité."
+
+#: assets/admin/index.js:13
+msgid "Hide timeline"
+msgstr "Masquer la chronologie"
+
+#: assets/admin/index.js:13
+msgid "Show timeline"
+msgstr "Afficher la chronologie"
+
+#: assets/admin/index.js:13
+msgid "Refund"
+msgstr "Remboursement"
+
+#: assets/admin/index.js:13
+msgid "Amount (leave blank for full remaining amount)"
+msgstr "Montant (laissez vide pour rembourser tout le reste)"
+
+#: assets/admin/index.js:13
+msgid "Reason (optional)"
+msgstr "Motif (optionnel)"
+
+#: assets/admin/index.js:13
+msgid "Enter a valid refund amount, or leave it blank for the full remaining amount."
+msgstr "Saisissez un montant de remboursement valide, ou laissez vide pour rembourser tout le reste."
+
+#: assets/admin/index.js:13
+msgid "Refund issued."
+msgstr "Remboursement effectué."
+
+#: assets/admin/index.js:13
+msgid "Processing…"
+msgstr "Traitement…"
+
+#: assets/admin/index.js:13
+msgid "Issue refund"
+msgstr "Effectuer le remboursement"
+
+#: assets/admin/index.js:13
+msgid "Invoice email resent."
+msgstr "E-mail de facture renvoyé."
+
+#: assets/admin/index.js:13
+msgid "Resend invoice"
+msgstr "Renvoyer la facture"
+
+#: assets/admin/index.js:13
+msgid "Order unlinked."
+msgstr "Commande dissociée."
+
+#: assets/admin/index.js:13
+msgid "Unlink order"
+msgstr "Dissocier la commande"
+
+#: assets/admin/index.js:13
+msgid "No order linked. Enter a WooCommerce order ID to attach context."
+msgstr "Aucune commande liée. Saisissez un ID de commande WooCommerce pour joindre son contexte."
+
+#: assets/admin/index.js:13
+msgid "Order linked."
+msgstr "Commande liée."
+
+#: assets/admin/index.js:13
+msgid "Enter a valid order ID."
+msgstr "Saisissez un ID de commande valide."
+
+#: assets/admin/index.js:13
+msgid "Linking…"
+msgstr "Liaison…"
+
+#: assets/admin/index.js:13
+msgid "Link order"
+msgstr "Lier la commande"
+
+#: assets/admin/index.js:13
+msgid "Assigned to"
+msgstr "Assigné à"
+
+#: assets/admin/index.js:13
+msgid "Assignment updated."
+msgstr "Assignation mise à jour."
+
+#: assets/admin/index.js:13
+msgid "Priority updated."
+msgstr "Priorité mise à jour."
+
+#: assets/admin/index.js:13
+msgid "Status updated."
+msgstr "Statut mis à jour."
+
+#: assets/admin/index.js:13
+msgid "Merge into another ticket…"
+msgstr "Fusionner dans un autre ticket…"
+
+#: assets/admin/index.js:13
+msgid "Find the ticket this one belongs to"
+msgstr "Trouvez le ticket auquel celui-ci appartient"
+
+#: assets/admin/index.js:13
+msgid "No other tickets found. Try a subject, a name or an email."
+msgstr "Aucun autre ticket trouvé. Essayez un objet, un nom ou un e-mail."
+
+#: assets/admin/index.js:13
+#. translators: 1: this ticket, 2: the ticket it goes into
+#, js-format
+msgid "Move all messages and files of \"%1$s\" into \"%2$s\" and delete \"%1$s\"? This cannot be undone. Nobody is emailed."
+msgstr "Déplacer tous les messages et fichiers de « %1$s » dans « %2$s » et supprimer « %1$s » ? Cette action est irréversible. Personne ne reçoit d'e-mail."
+
+#: assets/admin/index.js:13
+msgid "Tickets merged."
+msgstr "Tickets fusionnés."
+
+#: assets/admin/index.js:13
+msgid "Merge into this"
+msgstr "Fusionner dans celui-ci"
+
+#: assets/admin/index.js:13
+msgid "internal"
+msgstr "interne"
+
+#: assets/admin/index.js:13
+msgid "Split into a new ticket from here…"
+msgstr "Scinder en un nouveau ticket à partir d'ici…"
+
+#: assets/admin/index.js:13
+msgid "This message and every message after it move to a new ticket. Nobody is emailed. Subject of the new ticket:"
+msgstr "Ce message et tous ceux qui le suivent seront déplacés vers un nouveau ticket. Personne ne reçoit d'e-mail. Objet du nouveau ticket :"
+
+#: assets/admin/index.js:13
+msgid "Split ticket"
+msgstr "Scinder le ticket"
+
+#: assets/admin/index.js:13
+msgid "is too large (max 5 MB)."
+msgstr "est trop volumineux (5 Mo maximum)."
+
+#: assets/admin/index.js:13
+msgid "is not an allowed type (jpg, jpeg, png, gif, webp, pdf, txt)."
+msgstr "n'est pas d'un type autorisé (jpg, jpeg, png, gif, webp, pdf, txt)."
+
+#: assets/admin/index.js:13
+msgid "Remove file"
+msgstr "Retirer le fichier"
+
+#: assets/admin/index.js:13
+msgid "Internal note (not visible to customer)"
+msgstr "Note interne (non visible par le client)"
+
+#: assets/admin/index.js:13
+msgid "Reply sent."
+msgstr "Réponse envoyée."
+
+#: assets/admin/index.js:13
+msgid "Uploading files…"
+msgstr "Téléversement des fichiers…"
+
+#: assets/admin/index.js:13
+msgid "Sending…"
+msgstr "Envoi…"
+
+#: assets/admin/index.js:13
+msgid "Send reply"
+msgstr "Envoyer la réponse"
+
+#: assets/admin/index.js:13
+msgid "Attach file"
+msgstr "Joindre un fichier"
+
+#: assets/admin/index.js:13
+msgid "Attach"
+msgstr "Joindre"
+
+#: assets/admin/index.js:13
+msgid "Insert canned reply"
+msgstr "Insérer une réponse prédéfinie"
+
+#: assets/admin/index.js:13
+msgid "Insert canned reply…"
+msgstr "Insérer une réponse prédéfinie…"
+
+#: assets/admin/index.js:13
+msgid "Widget"
+msgstr "Widget"
+
+#: assets/admin/index.js:13
+msgid "Theme-safe launcher with lazy load after interaction — not another always-on chat bubble that taxes every page view."
+msgstr "Lanceur compatible avec tous les thèmes, chargé seulement après interaction : pas une énième bulle de chat toujours active qui alourdit chaque page."
+
+#: assets/admin/index.js:13
+msgid "Storefront launcher"
+msgstr "Lanceur de la boutique"
+
+#: assets/admin/index.js:13
+msgid "Loads on storefront (skips checkout)"
+msgstr "Se charge dans la boutique (sauf au paiement)"
+
+#: assets/admin/index.js:13
+msgid "No frontend assets"
+msgstr "Aucune ressource côté boutique"
+
+#: assets/admin/index.js:13
+msgid "Enable support widget"
+msgstr "Activer le widget de support"
+
+#: assets/admin/index.js:13
+msgid "When off, Deskovi adds zero scripts on the storefront. When on, a lazy launcher appears (not on cart/checkout)."
+msgstr "Désactivé, Deskovi n'ajoute aucun script à la boutique. Activé, un lanceur à chargement différé apparaît (pas sur le panier ni le paiement)."
+
+#: assets/admin/index.js:13
+msgid "Placement"
+msgstr "Emplacement"
+
+#: assets/admin/index.js:13
+msgid "Bottom right"
+msgstr "En bas à droite"
+
+#: assets/admin/index.js:13
+msgid "Bottom left"
+msgstr "En bas à gauche"
+
+#: assets/admin/index.js:13
+msgid "Theme"
+msgstr "Thème"
+
+#: assets/admin/index.js:13
+msgid "System"
+msgstr "Système"
+
+#: assets/admin/index.js:13
+msgid "Light"
+msgstr "Clair"
+
+#: assets/admin/index.js:13
+msgid "Dark"
+msgstr "Sombre"
+
+#: assets/admin/index.js:13
+msgid "Launcher button label"
+msgstr "Libellé du bouton du lanceur"
+
+#: assets/admin/index.js:13
+msgid "Leave empty to show an icon-only button. Add a short label like 'Chat with us' if you want text next to the icon."
+msgstr "Laissez vide pour afficher un bouton avec icône seule. Ajoutez un court libellé comme « Discutez avec nous » si vous voulez du texte à côté de l'icône."
+
+#: assets/admin/index.js:13
+msgid "Live behavior"
+msgstr "Comportement en direct"
+
+#: assets/admin/index.js:13
+msgid "Logged-in shoppers and verified guests (order + email OTP) can open tickets. Unread badges poll while the panel is open. Full UI loads only after the launcher is opened; cart/checkout never get the bundle."
+msgstr "Les clients connectés et les invités vérifiés (commande + code par e-mail) peuvent ouvrir des tickets. Les pastilles de messages non lus sont actualisées tant que le panneau est ouvert. L'interface complète ne se charge qu'à l'ouverture du lanceur ; le panier et le paiement ne reçoivent jamais le bundle."
+
+#: assets/admin/index.js:13
+msgid "My Account"
+msgstr "Mon compte"
+
+#: assets/admin/index.js:13
+msgid "Support tab and \"Get help\" on orders"
+msgstr "Onglet Support et « Obtenir de l'aide » sur les commandes"
+
+#: assets/admin/index.js:13
+msgid "Adds a Support tab to WooCommerce My Account where customers see, open and reply to their tickets, and a \"Get help\" button on each order that starts a ticket already linked to it. Works even when the launcher above is off."
+msgstr "Ajoute un onglet Support à Mon compte WooCommerce, où les clients voient, ouvrent et traitent leurs tickets, ainsi qu'un bouton « Obtenir de l'aide » sur chaque commande qui ouvre un ticket déjà lié à celle-ci. Fonctionne même quand le lanceur ci-dessus est désactivé."
+
+#: assets/admin/index.js:13
+msgid "To show the same panel on any page, add the \"Deskovi support\" block or the [deskovi_support] shortcode. Use [deskovi_support view=\"new\"] to open the new ticket form first."
+msgstr "Pour afficher le même panneau sur n'importe quelle page, ajoutez le bloc « Support Deskovi » ou le shortcode [deskovi_support]. Utilisez [deskovi_support view=\"new\"] pour ouvrir d'abord le formulaire de nouveau ticket."
+
+#: assets/admin/index.js:13
+msgid "Suggest help articles while the customer writes"
+msgstr "Suggérer des articles d'aide pendant que le client écrit"
+
+#: assets/admin/index.js:13
+msgid "Shows up to three of your published help articles that match the subject (or the start of the message) in the new ticket form, wherever it appears: the launcher, My Account and the support block. Nothing shows until you publish articles under Deskovi → Help center."
+msgstr "Affiche jusqu'à trois de vos articles d'aide publiés qui correspondent à l'objet (ou au début du message) dans le formulaire de nouveau ticket, où qu'il apparaisse : le lanceur, Mon compte et le bloc de support. Rien ne s'affiche tant que vous n'avez pas publié d'articles dans Deskovi → Centre d'aide."
+
+#: assets/admin/index.js:13
+msgid "Save widget settings"
+msgstr "Enregistrer les réglages du widget"
+
+#: assets/admin/index.js:13
+msgid "Work"
+msgstr "Travail"
+
+#: assets/admin/index.js:13
+msgid "Insights"
+msgstr "Analyses"
+
+#: assets/admin/index.js:13
+msgid "Automate"
+msgstr "Automatiser"
+
+#: assets/admin/index.js:13
+msgid "Channels"
+msgstr "Canaux"
+
+#: assets/admin/index.js:13
+msgid "Failed to load Deskovi admin data."
+msgstr "Échec du chargement des données d'administration de Deskovi."
+
+#: assets/admin/index.js:13
+msgid "Widget settings saved."
+msgstr "Réglages du widget enregistrés."
+
+#: assets/admin/index.js:13
+msgid "Privacy settings saved."
+msgstr "Réglages de confidentialité enregistrés."
+
+#: assets/admin/index.js:13
+msgid "Deskovi sections"
+msgstr "Sections de Deskovi"
