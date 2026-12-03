@@ -402,12 +402,14 @@ final class Articles {
 		if ( array() === $words ) {
 			return array();
 		}
+		$type = self::suggest_post_type();
 
 		$score = array();
 		foreach ( $words as $word ) {
 			$query = new WP_Query(
 				self::base_query(
 					array(
+						'post_type'      => $type,
 						's'              => $word,
 						'fields'         => 'ids',
 						'posts_per_page' => 20,
@@ -426,7 +428,7 @@ final class Articles {
 		$out = array();
 		foreach ( array_keys( $score ) as $id ) {
 			$post = get_post( $id );
-			if ( ! $post instanceof WP_Post || self::POST_TYPE !== $post->post_type || 'publish' !== $post->post_status || '' !== (string) $post->post_password ) {
+			if ( ! $post instanceof WP_Post || $type !== $post->post_type || 'publish' !== $post->post_status || '' !== (string) $post->post_password ) {
 				unset( $score[ $id ] );
 				continue;
 			}
@@ -485,9 +487,43 @@ final class Articles {
 		if ( empty( $settings['help_suggestions'] ) ) {
 			return false;
 		}
-		$counts = wp_count_posts( self::POST_TYPE );
+		$counts = wp_count_posts( self::suggest_post_type() );
 
 		return (int) ( $counts->publish ?? 0 ) > 0;
+	}
+
+	/**
+	 * The post type that suggestions come from: Deskovi's own articles, unless an add-on points
+	 * them at another knowledge base. An unknown post type is ignored.
+	 */
+	public static function suggest_post_type(): string {
+		/**
+		 * Filters the post type that article suggestions are taken from.
+		 *
+		 * Only published articles without a password are ever suggested. Return a type only if
+		 * its published posts are meant for everyone.
+		 *
+		 * @param string $post_type Default: Deskovi's own article type.
+		 */
+		$type = (string) apply_filters( 'itsdesk_help_suggest_post_type', self::POST_TYPE );
+
+		return self::POST_TYPE === $type || post_type_exists( $type ) ? $type : self::POST_TYPE;
+	}
+
+	/**
+	 * Where "Browse all help articles" in the widget leads. Empty hides the link.
+	 */
+	public static function suggest_browse_url(): string {
+		$type = self::suggest_post_type();
+		$url  = self::POST_TYPE === $type ? self::page_url() : (string) get_post_type_archive_link( $type );
+
+		/**
+		 * Filters the address of the full list of help articles shown under suggestions.
+		 *
+		 * @param string $url  Address, empty when there is none.
+		 * @param string $type Post type the suggestions come from.
+		 */
+		return (string) apply_filters( 'itsdesk_help_suggest_browse_url', $url, $type );
 	}
 
 	/**

@@ -131,7 +131,7 @@ final class Frontend {
 			// Help articles suggested in the new ticket form (Itsdesk\Help).
 			'help'                => array(
 				'suggest'  => \Itsdesk\Help\Articles::suggest_in_widget(),
-				'url'      => esc_url_raw( \Itsdesk\Help\Articles::page_url() ),
+				'url'      => esc_url_raw( \Itsdesk\Help\Articles::suggest_browse_url() ),
 				'minChars' => 4,
 			),
 			'i18n'                => array(
