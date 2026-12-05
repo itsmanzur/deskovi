@@ -173,7 +173,7 @@ The admin screen uses Inter (Latin) and Hind Siliguri (Bengali), both under the 
 == Upgrade Notice ==
 
 = 1.6.0 =
-Adds the My Account Support tab, a help center, your own form questions and four translations. Update Deskovi before updating Deskovi Pro to 1.1.
+Adds the My Account Support tab, a help center, your own form questions and four translations. The My Account Support tab is on by default; you can switch it off under Widget. Update Deskovi before updating Deskovi Pro to 1.1.
 
 = 1.5.0 =
 Adds ticket splitting and the hooks Deskovi Pro 1.0 needs (quiet import, own-tickets-only scope). Update Deskovi before installing Deskovi Pro.
