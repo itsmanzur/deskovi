@@ -1,13 +1,13 @@
 /**
  * Build a clean WordPress.org distributable zip using .distignore.
- * Output: deskovi-1.5.0.zip with root folder `deskovi/`.
+ * Output: deskovi-1.6.0.zip with root folder `deskovi/`.
  */
 const fs = require( 'fs' );
 const path = require( 'path' );
 const { execFileSync } = require( 'child_process' );
 
 const root = path.resolve( __dirname, '..' );
-const version = '1.5.0';
+const version = '1.6.0';
 const slug = 'deskovi';
 const outZip = path.join( root, `${ slug }-${ version }.zip` );
 const distIgnorePath = path.join( root, '.distignore' );
@@ -31,6 +31,14 @@ function isIgnored( relPosix, patterns ) {
 		}
 		// Directory-style: node_modules or node_modules/
 		const clean = pat.replace( /\/$/, '' );
+		// "/src" means the plugin's own top-level folder only, not any folder of that name.
+		if ( clean.startsWith( '/' ) ) {
+			const top = clean.slice( 1 );
+			if ( relPosix === top || relPosix.startsWith( top + '/' ) ) {
+				return true;
+			}
+			continue;
+		}
 		if ( relPosix === clean || relPosix.startsWith( clean + '/' ) ) {
 			return true;
 		}

@@ -215,7 +215,7 @@ final class FormFields {
 					return new WP_Error(
 						'itsdesk_form_field_required',
 						sprintf(
-							/* translators: %s: field question */
+							/* translators: %s: question on the ticket form */
 							__( 'Please answer "%s".', 'deskovi' ),
 							$field['label']
 						),

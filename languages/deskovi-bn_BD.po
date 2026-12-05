@@ -1,7 +1,7 @@
 # Copyright (C) 2026 Deskovi
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
-msgstr "Project-Id-Version: Deskovi 1.5.0\nReport-Msgid-Bugs-To: https://wordpress.org/support/plugin/deskovi\nLast-Translator: Deskovi\nLanguage-Team: Deskovi\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPOT-Creation-Date: 2026-12-01T16:44:40+00:00\nPO-Revision-Date: 2026-12-01 17:00+0000\nX-Generator: WP-CLI 2.12.0\nX-Domain: deskovi\nLanguage: bn_BD\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+msgstr "Project-Id-Version: Deskovi 1.6.0\nReport-Msgid-Bugs-To: https://wordpress.org/support/plugin/deskovi\nLast-Translator: Deskovi\nLanguage-Team: Deskovi\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPOT-Creation-Date: 2026-12-04T03:47:21+00:00\nPO-Revision-Date: 2026-12-01 17:00+0000\nX-Generator: WP-CLI 2.12.0\nX-Domain: deskovi\nLanguage: bn_BD\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: deskovi.php
 #: includes/Admin/AdminMenu.php:33
@@ -567,7 +567,6 @@ msgstr "\"%s\"-এর উত্তরটি সঠিক নয়।"
 
 #: includes/Tickets/FormFields.php:219
 #: includes/Widget/Frontend.php:184
-#. translators: %s: field question
 #. translators: %s: question on the ticket form
 #, php-format
 msgid "Please answer \"%s\"."

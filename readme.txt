@@ -4,7 +4,7 @@ Tags: woocommerce, helpdesk, support, tickets, customer-service
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.5.0
+Stable tag: 1.6.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -25,6 +25,10 @@ Deskovi adds a self-contained support ticket system to your WooCommerce store. C
 * Canned replies (macros): reusable reply templates with one-click insert and placeholder substitution
 * Help center: help articles grouped by topic, a public help page with search, and a search block for any page
 * Matching help articles suggested in the new ticket form while the customer types
+* A Support tab in WooCommerce My Account, "Get help" buttons on orders, and a "Deskovi support" block and shortcode for your own Support page
+* Up to 8 questions of your own on the new ticket form, and your own ticket categories
+* A three-step setup for new stores
+* Bengali, French, German and Spanish translations included
 * Configurable email notifications for ticket events
 * Optional customer chat widget on the storefront
 * Guest email OTP verification for visitors who are not logged in
@@ -68,6 +72,10 @@ Yes. Add the "Deskovi support" block, or the shortcode `[deskovi_support]`, to a
 
 Yes. Write help articles under Deskovi → Help articles and group them by topic. Deskovi → Help center creates a public "Help center" page that lists them with a search box (or add the "Deskovi help center" block, or `[deskovi_help]`, to a page of your own). The "Deskovi help search" block puts a search box on any other page. Articles are ordinary WordPress content, so they stay on your site if Deskovi is removed.
 
+= Who can write help articles? =
+
+Help articles use the same permissions as WordPress posts: anyone who may write posts (administrators, shop managers, editors, authors) can write them, and publishing needs the right to publish posts. A role that only handles tickets cannot; give that person the Editor role as well.
+
 = How do privacy requests work? =
 
 Deskovi hooks into WordPress personal data export and erase tools so ticket-related personal data can be included when a user requests export or erasure.
@@ -93,6 +101,20 @@ https://github.com/itsmanzur/deskovi
 The admin screen uses Inter (Latin) and Hind Siliguri (Bengali), both under the SIL Open Font License 1.1. The licence texts are in assets/fonts/.
 
 == Changelog ==
+
+= 1.6.0 =
+* Support tab in WooCommerce My Account: customers see, open and reply to their tickets there, and each order gets a "Get help" button that starts a ticket about it (and lists open tickets already about that order). On by default, can be switched off under Widget
+* "Deskovi support" block and `[deskovi_support]` shortcode to put the same panel on your own Support page
+* Help center: help articles grouped by topic, a public help page with search, a search block, and `[deskovi_help]`
+* The new ticket form suggests up to three matching help articles while the customer types
+* Your own questions on the new ticket form (up to 8: short text, dropdown or checkbox, optionally required); agents see the answers on the ticket
+* Ticket categories can be switched off, and up to 12 of your own added
+* A three-step setup for new installs (stores already using Deskovi never see it)
+* Notifications: an optional team email address for agent alerts; an invalid address is now reported instead of clearing the saved one
+* Bengali, French, German and Spanish translations
+* For add-ons: `itsdesk_ticket_exclude_ids`, `itsdesk_help_suggest_post_type`, `itsdesk_help_suggest_browse_url`, `itsdesk_form_fields`, `itsdesk_setup_state` and `itsdesk_account_endpoint` filters
+* The database gains one column for form answers; it is added automatically
+* Fix: in the dark theme the heading of the support panel was unreadable, and the main button had too little contrast
 
 = 1.5.0 =
 * Split a ticket: move a message and everything after it into a new ticket for the same customer and order, with an internal note on both; files go with their message and the customer is not emailed
@@ -149,6 +171,9 @@ The admin screen uses Inter (Latin) and Hind Siliguri (Bengali), both under the 
 * Admin diagnostics
 
 == Upgrade Notice ==
+
+= 1.6.0 =
+Adds the My Account Support tab, a help center, your own form questions and four translations. Update Deskovi before updating Deskovi Pro to 1.1.
 
 = 1.5.0 =
 Adds ticket splitting and the hooks Deskovi Pro 1.0 needs (quiet import, own-tickets-only scope). Update Deskovi before installing Deskovi Pro.

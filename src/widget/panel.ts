@@ -104,6 +104,8 @@ const inlineStyles = `
 .dk-helpsug span{display:block;color:var(--dk-muted);font-size:12px}
 .dk-helpsug .dk-helpsug__all{font-size:12px;font-weight:400}
 .dk-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:host([data-theme="dark"]) .dk-head{background:var(--dk-surface);color:var(--dk-ink);border-bottom:1px solid var(--dk-line)}
+:host([data-theme="dark"]) .dk-btn-primary{color:#102a33}
 `;
 
 export type PanelOptions = {
